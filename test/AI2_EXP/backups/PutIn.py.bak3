@@ -1,0 +1,104 @@
+# PutIn.py v4 —— 放置前面向目标保证可见性; openable需开; AI2成功即接受; 幂等
+import math
+import itertools
+from btgym.envs.AI2Thor.exec_lib._base.ATAction import ATAction
+from btgym.behavior_tree import Status
+
+
+class PutIn(ATAction):
+    can_be_expanded = True
+    num_args = 2
+    valid_args = list(itertools.product(ATAction.PICKUPABLE, ATAction.RECEPTACLES))
+
+    @classmethod
+    def get_info(cls, *arg):
+        info = {}
+        pre = {f"IsHolding(self,{arg[0]})", f"IsNear(self,{arg[1]})"}
+        if arg[1] in ATAction.OPENABLE:
+            pre |= {f"IsOpen({arg[1]})"}
+        info["pre"] = pre
+        info["add"] = {f"IsIn({arg[0]},{arg[1]})", "IsHandEmpty(self)"}
+        info["del_set"] = {f"IsHolding(self,{arg[0]})"}
+        info["cost"] = 10
+        return info
+
+    def _physically_ok(self, placed, target, target_name):
+        if placed is None:
+            return False
+        if (placed.get("parentReceptacle") or "").lower().startswith(target_name):
+            return True
+        return not placed.get("isPickedUp")
+
+    def _ensure_visible(self, ctrl, target):
+        if target.get("visible"):
+            return True
+        meta = ctrl.last_event.metadata
+        ag = meta["agent"]["position"]
+        tp = target["position"]
+        dx, dz = tp["x"] - ag["x"], tp["z"] - ag["z"]
+        dist = math.hypot(dx, dz) or 0.5
+        sx, sz = tp["x"] - dx / dist * 0.6, tp["z"] - dz / dist * 0.6
+        yaw = math.degrees(math.atan2(dx, dz)) % 360
+        for horizon in (30, 0, 60):
+            ev = ctrl.step(action="TeleportFull", x=sx, y=ag["y"], z=sz,
+                           rotation=dict(x=0, y=yaw, z=0), horizon=horizon,
+                           standing=True, raise_for_failure=False)
+            if ev.metadata["lastActionSuccess"]:
+                t2 = next((o for o in ctrl.last_event.metadata["objects"]
+                           if o["objectId"] == target["objectId"]), None)
+                if t2 and t2.get("visible"):
+                    return True
+        return False
+
+    def _try_put(self, ctrl, target_id):
+        ev = ctrl.step(action="PutObject", objectId=target_id,
+                       placeStationary=True, raise_for_failure=False)
+        if not ev.metadata["lastActionSuccess"]:
+            print("  [PutIn] PutObject 失败:", ev.metadata.get("errorMessage", "?")[:100])
+        return ev
+
+    def update(self):
+        ctrl = self.env.controller
+        item_name, target_name = self.args[0].lower(), self.args[1].lower()
+
+        meta = ctrl.last_event.metadata["objects"]
+        target = next((o for o in meta if o["objectType"].lower() == target_name), None)
+        placed = next((o for o in meta if o["objectType"].lower() == item_name), None)
+
+        if target is not None and self._physically_ok(placed, target, target_name):
+            self.change_condition_set()          # 已放入: 幂等收尾
+            return Status.RUNNING
+        if target is None:
+            print("  [PutIn] 目标不存在:", target_name)
+            return Status.FAILURE
+
+        if target["openable"] and not target["isOpen"]:
+            print("  [PutIn] 目标未打开:", target_name)
+            return Status.FAILURE
+
+        if not self._ensure_visible(ctrl, target):
+            print("  [PutIn] 无法使目标可见:", target_name)
+            return Status.FAILURE
+        target = next((o for o in ctrl.last_event.metadata["objects"]
+                       if o["objectId"] == target["objectId"]), target)
+
+        ev = self._try_put(ctrl, target["objectId"])
+        ok = ev.metadata["lastActionSuccess"]
+
+        if not ok:
+            ctrl.step(action="RotateRight", raise_for_failure=False)
+            self._ensure_visible(ctrl, target)
+            ev = self._try_put(ctrl, target["objectId"])
+            ok = ev.metadata["lastActionSuccess"]
+
+        if ok:
+            placed = next((o for o in ctrl.last_event.metadata["objects"]
+                           if o["objectType"].lower() == item_name), None)
+            print("  [PutIn] 放入成功 parent=%s y=%.3f" %
+                  (placed.get("parentReceptacle") if placed else None,
+                   placed["position"]["y"] if placed else -1))
+            self.change_condition_set()
+            return Status.RUNNING
+
+        print("  [PutIn] 放入最终失败, 不更新符号状态")
+        return Status.FAILURE

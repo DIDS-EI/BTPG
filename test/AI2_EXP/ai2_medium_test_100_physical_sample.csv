@@ -1,0 +1,17 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+2,IsIn-容器,IsIn_book_microwave & IsClose_microwave,False,❌ 几何不匹配(物体放不进目标),25,False
+35,IsIn-表面,IsIn_vase_cup,False,❌ 几何不匹配(物体放不进目标),25,False
+81,IsIn-表面,IsIn_mug_pan,True,✅ 物理落地,4,False
+45,IsIn-表面,IsIn_mug_pan & IsSwitchedOff_stoveknob,True,✅ 物理落地,4,False
+23,IsOn-叠放,IsOn_pan_floor,True,✅ 物理落地,4,False
+37,IsOn-叠放,IsOn_creditcard_garbagecan & IsOpen_fridge,True,✅ 物理落地,5,False
+61,IsOn-叠放,IsOn_book_coffeemachine,False,❌ 几何不匹配(物体放不进目标),25,False
+86,开关,IsSwitchedOn_lightswitch,True,✅ 物理落地,1,False
+5,开关,IsSwitchedOn_coffeemachine & IsSwitchedOn_coffeemachine,True,✅ 物理落地,2,True
+99,开关,IsSwitchedOn_microwave & IsOpen_fridge,True,✅ 物理落地,3,False
+59,开合,IsOpen_fridge,True,✅ 物理落地,1,True
+51,开合,IsOpen_kettle,True,✅ 物理落地,2,False
+46,开合,IsClose_book,True,✅ 物理落地,1,False
+53,走近,IsNear_self_egg,True,✅ 物理落地(距离0.79m),1,False
+87,走近,IsNear_self_shelf,True,✅ 物理落地(距离0.56m),1,False
+20,走近,IsNear_self_drawer,True,✅ 物理落地(距离0.31m),1,False

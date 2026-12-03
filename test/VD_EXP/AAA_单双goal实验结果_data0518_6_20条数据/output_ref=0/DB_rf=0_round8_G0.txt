@@ -1,0 +1,416 @@
+1
+Environment:
+Instruction:
+Goals:
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+2
+Environment:1
+Instruction:
+Goals:IsClean_fridge
+Optimal Actions:Walk_rag, LeftGrab_rag, Walk_fridge, Wipe_fridge
+Vital Action Predicates:Walk, LeftGrab, Wipe
+Vital Objects:rag, fridge
+
+3
+Environment:1
+Instruction:
+Goals:IsClean_apple
+Optimal Actions:Walk_apple, RightGrab_apple, Walk_faucet, SwitchOn_faucet, Wash_apple
+Vital Action Predicates:Walk, RightGrab, SwitchOn, Wash
+Vital Objects:apple, faucet
+
+4
+Environment:1
+Instruction:
+Goals:IsIn_apple_garbagecan
+Optimal Actions:Walk_apple, LeftGrab_apple, Walk_garbagecan, LeftPutIn_apple_garbagecan
+Vital Action Predicates:Walk, LeftGrab, LeftPutIn
+Vital Objects:apple, garbagecan
+
+5
+Environment:1
+Instruction:
+Goals:IsOpen_window
+Optimal Actions:Walk_window, Open_window
+Vital Action Predicates:Walk, Open
+Vital Objects:window
+
+6
+Environment:1
+Instruction:
+Goals:IsOn_pear_kitchentable
+Optimal Actions:Walk_pear, LeftGrab_pear, Walk_kitchentable, LeftPut_pear_kitchentable
+Vital Action Predicates:Walk, LeftGrab, LeftPut
+Vital Objects:pear, kitchentable
+
+7
+Environment:1
+Instruction:
+Goals:IsCut_pear
+Optimal Actions:Walk_kitchenknife, RightGrab_kitchenknife, Walk_pear, LeftGrab_pear, Cut_pear
+Vital Action Predicates:Walk, RightGrab, LeftGrab, Cut
+Vital Objects:kitchenknife, pear
+
+8
+Environment:1
+Instruction:
+Goals:IsSwitchedOn_faucet
+Optimal Actions:Walk_faucet, SwitchOn_faucet
+Vital Action Predicates:SwitchOn, Walk
+Vital Objects:faucet
+
+9
+Environment:1
+Instruction:
+Goals:IsOn_apple_bed
+Optimal Actions:Walk_apple, RightGrab_apple, Walk_bed, RightPut_apple_bed
+Vital Action Predicates:RightPut, RightGrab, Walk
+Vital Objects:apple, bed
+
+10
+Environment:1
+Instruction:
+Goals:IsNear_self_coffeetable
+Optimal Actions:Walk_coffeetable
+Vital Action Predicates:Walk
+Vital Objects:coffeetable
+
+11
+Environment:1
+Instruction:
+Goals:IsPlugged_tv & IsCut_breadslice
+Optimal Actions:Walk_tv, PlugIn_tv, Walk_breadslice, LeftGrab_breadslice, Walk_kitchenknife, RightGrab_kitchenknife, Cut_breadslice
+Vital Action Predicates:Walk, PlugIn, LeftGrab, RightGrab, Cut
+Vital Objects:tv, breadslice, kitchenknife
+
+12
+Environment:1
+Instruction:
+Goals:IsOpen_washingmachine
+Optimal Actions:Walk_washingmachine, Open_washingmachine
+Vital Action Predicates:Walk, Open
+Vital Objects:washingmachine
+
+13
+Environment:1
+Instruction:
+Goals:IsOn_plate_desk & IsNear_self_cutlets
+Optimal Actions:Walk_plate, LeftGrab_plate, Walk_desk, LeftPut_plate_desk, Walk_cutlets
+Vital Action Predicates:Walk, LeftGrab, LeftPut
+Vital Objects:plate, desk, cutlets
+
+14
+Environment:1
+Instruction:
+Goals:IsOn_rag_bed
+Optimal Actions:Walk_rag, LeftGrab_rag, Walk_bed, LeftPut_rag_bed
+Vital Action Predicates:LeftPut, Walk, LeftGrab
+Vital Objects:rag, bed
+
+15
+Environment:1
+Instruction:
+Goals:IsSwitchedOn_faucet & IsCut_cutlets
+Optimal Actions:Walk_faucet, SwitchOn_faucet, Walk_cutlets, LeftGrab_cutlets, Walk_kitchenknife, RightGrab_kitchenknife, Cut_cutlets
+Vital Action Predicates:RightGrab, Walk, SwitchOn, Cut, LeftGrab
+Vital Objects:faucet, cutlets, kitchenknife
+
+16
+Environment:1
+Instruction:
+Goals:IsPlugged_washingmachine
+Optimal Actions:Walk_washingmachine, PlugIn_washingmachine
+Vital Action Predicates:PlugIn, Walk
+Vital Objects:washingmachine
+
+17
+Environment:1
+Instruction:
+Goals:IsOn_plate_desk & IsOn_kitchenknife_coffeetable
+Optimal Actions:Walk_plate, LeftGrab_plate, Walk_desk, LeftPut_plate_desk, Walk_kitchenknife, LeftGrab_kitchenknife, Walk_coffeetable, LeftPut_kitchenknife_coffeetable
+Vital Action Predicates:LeftPut, Walk, LeftGrab
+Vital Objects:plate, coffeetable, kitchenknife, desk
+
+18
+Environment:1
+Instruction:
+Goals:IsClean_desk
+Optimal Actions:Walk_rag, LeftGrab_rag, Walk_desk, Wipe_desk
+Vital Action Predicates:Wipe, Walk, LeftGrab
+Vital Objects:rag, desk
+
+19
+Environment:1
+Instruction:
+Goals:IsNear_self_faucet & IsClean_pear
+Optimal Actions:Walk_pear, RightGrab_pear, Walk_faucet, SwitchOn_faucet, Wash_pear
+Vital Action Predicates:Walk, RightGrab, SwitchOn, Wash
+Vital Objects:pear, faucet
+
+20
+Environment:1
+Instruction:
+Goals:IsCut_breadslice
+Optimal Actions:Walk_breadslice, LeftGrab_breadslice, Walk_kitchenknife, RightGrab_kitchenknife, Cut_breadslice
+Vital Action Predicates:RightGrab, Walk, LeftGrab, Cut
+Vital Objects:kitchenknife, breadslice
+
+21
+Environment:1
+Instruction:
+Goals:IsOpen_washingmachine & IsClean_tv
+Optimal Actions:Walk_washingmachine, Open_washingmachine, Walk_rag, RightGrab_rag, Walk_tv, Wipe_tv
+Vital Action Predicates:Wipe, RightGrab, Walk, Open
+Vital Objects:rag, washingmachine, tv
+
+22
+Environment:1
+Instruction:
+Goals:IsOn_kitchenknife_bed
+Optimal Actions:Walk_kitchenknife, RightGrab_kitchenknife, Walk_bed, RightPut_kitchenknife_bed
+Vital Action Predicates:RightPut, RightGrab, Walk
+Vital Objects:bed, kitchenknife
+
+23
+Environment:1
+Instruction:
+Goals:IsPlugged_tv
+Optimal Actions:Walk_tv, PlugIn_tv
+Vital Action Predicates:Walk, PlugIn
+Vital Objects:tv
+
+24
+Environment:1
+Instruction:
+Goals:IsCut_apple & IsNear_self_breadslice
+Optimal Actions:Walk_kitchenknife, RightGrab_kitchenknife, Walk_apple, LeftGrab_apple, Walk_breadslice, Cut_apple
+Vital Action Predicates:Walk, RightGrab, LeftGrab, Cut
+Vital Objects:kitchenknife, apple, breadslice
+
+25
+Environment:1
+Instruction:
+Goals:IsOn_cutlets_coffeetable & IsNear_self_pear
+Optimal Actions:Walk_cutlets, LeftGrab_cutlets, Walk_coffeetable, LeftPut_cutlets_coffeetable, Walk_pear
+Vital Action Predicates:LeftPut, Walk, LeftGrab
+Vital Objects:coffeetable, cutlets, pear
+
+26
+Environment:1
+Instruction:
+Goals:IsCut_cutlets
+Optimal Actions:Walk_cutlets, LeftGrab_cutlets, Walk_kitchenknife, RightGrab_kitchenknife, Cut_cutlets
+Vital Action Predicates:RightGrab, Walk, LeftGrab, Cut
+Vital Objects:cutlets, kitchenknife
+
+27
+Environment:1
+Instruction:
+Goals:IsIn_kitchenknife_garbagecan & IsOpen_washingmachine
+Optimal Actions:Walk_kitchenknife, RightGrab_kitchenknife, Walk_garbagecan, RightPutIn_kitchenknife_garbagecan, Walk_washingmachine, Open_washingmachine
+Vital Action Predicates:RightPutIn, RightGrab, Walk, Open
+Vital Objects:garbagecan, washingmachine, kitchenknife
+
+28
+Environment:1
+Instruction:
+Goals:IsClean_tv
+Optimal Actions:Walk_rag, LeftGrab_rag, Walk_tv, Wipe_tv
+Vital Action Predicates:Wipe, Walk, LeftGrab
+Vital Objects:rag, tv
+
+29
+Environment:1
+Instruction:
+Goals:IsOpen_window & IsPlugged_tv
+Optimal Actions:Walk_tv, PlugIn_tv, Walk_window, Open_window
+Vital Action Predicates:Walk, PlugIn, Open
+Vital Objects:tv, window
+
+30
+Environment:1
+Instruction:
+Goals:IsClean_rag
+Optimal Actions:Walk_rag, RightGrab_rag, Walk_faucet, SwitchOn_faucet, Wash_rag
+Vital Action Predicates:Walk, RightGrab, SwitchOn, Wash
+Vital Objects:rag, faucet
+
+31
+Environment:1
+Instruction:
+Goals:IsNear_self_pear & IsSwitchedOn_faucet
+Optimal Actions:Walk_pear, RightGrab_pear, Walk_faucet, SwitchOn_faucet
+Vital Action Predicates:SwitchOn, RightGrab, Walk
+Vital Objects:faucet, pear
+
+32
+Environment:1
+Instruction:
+Goals:IsOn_pear_desk & IsClean_pear
+Optimal Actions:Walk_pear, RightGrab_pear, Walk_faucet, SwitchOn_faucet, Wash_pear, Walk_desk, RightPut_pear_desk
+Vital Action Predicates:Walk, RightGrab, SwitchOn, Wash, RightPut
+Vital Objects:pear, faucet, desk
+
+33
+Environment:1
+Instruction:
+Goals:IsOn_cutlets_desk
+Optimal Actions:Walk_cutlets, LeftGrab_cutlets, Walk_desk, LeftPut_cutlets_desk
+Vital Action Predicates:LeftPut, Walk, LeftGrab
+Vital Objects:cutlets, desk
+
+34
+Environment:1
+Instruction:
+Goals:IsSwitchedOn_tv
+Optimal Actions:Walk_tv, PlugIn_tv, SwitchOn_tv
+Vital Action Predicates:Walk, PlugIn, SwitchOn
+Vital Objects:tv
+
+35
+Environment:1
+Instruction:
+Goals:IsPlugged_fridge
+Optimal Actions:Walk_fridge, PlugIn_fridge
+Vital Action Predicates:PlugIn, Walk
+Vital Objects:fridge
+
+36
+Environment:1
+Instruction:
+Goals:IsCut_breadslice & IsCut_breadslice
+Optimal Actions:Walk_breadslice, LeftGrab_breadslice, Walk_kitchenknife, RightGrab_kitchenknife, Cut_breadslice
+Vital Action Predicates:RightGrab, Walk, LeftGrab, Cut
+Vital Objects:kitchenknife, breadslice
+
+37
+Environment:1
+Instruction:
+Goals:IsIn_kitchenknife_garbagecan
+Optimal Actions:Walk_kitchenknife, LeftGrab_kitchenknife, Walk_garbagecan, LeftPutIn_kitchenknife_garbagecan
+Vital Action Predicates:Walk, LeftGrab, LeftPutIn
+Vital Objects:kitchenknife, garbagecan
+
+38
+Environment:1
+Instruction:
+Goals:IsOn_plate_coffeetable & IsClean_pear
+Optimal Actions:Walk_pear, RightGrab_pear, Walk_faucet, SwitchOn_faucet, Wash_pear, Walk_plate, LeftGrab_plate, Walk_coffeetable, LeftPut_plate_coffeetable
+Vital Action Predicates:Walk, RightGrab, SwitchOn, Wash, LeftGrab, LeftPut
+Vital Objects:pear, faucet, plate, coffeetable
+
+39
+Environment:1
+Instruction:
+Goals:IsIn_apple_fridge & IsClose_fridge
+Optimal Actions:Walk_apple, RightGrab_apple, Walk_fridge, Open_fridge, PlugIn_fridge, RightPutIn_apple_fridge, Close_fridge
+Vital Action Predicates:Walk, RightGrab, Open, PlugIn, RightPutIn, Close
+Vital Objects:apple, fridge
+
+40
+Environment:1
+Instruction:
+Goals:IsPlugged_mouse & IsOn_apple_coffeetable
+Optimal Actions:Walk_mouse, PlugIn_mouse, Walk_apple, LeftGrab_apple, Walk_coffeetable, LeftPut_apple_coffeetable
+Vital Action Predicates:PlugIn, LeftPut, Walk, LeftGrab
+Vital Objects:coffeetable, apple, mouse
+
+41
+Environment:1
+Instruction:
+Goals:IsIn_cutlets_garbagecan & IsSwitchedOn_candle
+Optimal Actions:Walk_cutlets, RightGrab_cutlets, Walk_garbagecan, RightPutIn_cutlets_garbagecan, Walk_candle, SwitchOn_candle
+Vital Action Predicates:Walk, RightGrab, RightPutIn, SwitchOn
+Vital Objects:cutlets, garbagecan, candle
+
+42
+Environment:1
+Instruction:
+Goals:IsSwitchedOn_tv & IsPlugged_mouse
+Optimal Actions:Walk_tv, PlugIn_tv, SwitchOn_tv, Walk_mouse, PlugIn_mouse
+Vital Action Predicates:PlugIn, SwitchOn, Walk
+Vital Objects:tv, mouse
+
+43
+Environment:1
+Instruction:
+Goals:IsIn_pear_garbagecan
+Optimal Actions:Walk_pear, LeftGrab_pear, Walk_garbagecan, LeftPutIn_pear_garbagecan
+Vital Action Predicates:Walk, LeftGrab, LeftPutIn
+Vital Objects:pear, garbagecan
+
+44
+Environment:1
+Instruction:
+Goals:IsNear_self_garbagecan
+Optimal Actions:Walk_garbagecan
+Vital Action Predicates:Walk
+Vital Objects:garbagecan
+
+45
+Environment:1
+Instruction:
+Goals:IsOpen_fridge
+Optimal Actions:Walk_fridge, Open_fridge
+Vital Action Predicates:Walk, Open
+Vital Objects:fridge
+
+46
+Environment:1
+Instruction:
+Goals:IsClean_coffeetable
+Optimal Actions:Walk_coffeetable, RightGrab_rag, Wipe_coffeetable
+Vital Action Predicates:RightGrab, Walk, Wipe
+Vital Objects:rag, coffeetable
+
+47
+Environment:1
+Instruction:
+Goals:IsIn_wine_garbagecan & IsOpen_washingmachine
+Optimal Actions:Walk_wine, LeftGrab_wine, Walk_garbagecan, LeftPutIn_wine_garbagecan, Walk_washingmachine, Open_washingmachine
+Vital Action Predicates:Open, Walk, LeftGrab, LeftPutIn
+Vital Objects:garbagecan, washingmachine, wine
+
+48
+Environment:1
+Instruction:
+Goals:IsSwitchedOn_tv & IsNear_self_breadslice
+Optimal Actions:Walk_tv, PlugIn_tv, SwitchOn_tv, Walk_breadslice
+Vital Action Predicates:Walk, PlugIn, SwitchOn
+Vital Objects:tv, breadslice
+
+49
+Environment:1
+Instruction:
+Goals:IsNear_self_fridge
+Optimal Actions:Walk_fridge
+Vital Action Predicates:Walk
+Vital Objects:fridge
+
+50
+Environment:1
+Instruction:
+Goals:IsNear_self_tv & IsOn_wine_kitchentable
+Optimal Actions:Walk_tv, RightGrab_tv, Walk_kitchentable, RightPut_wine_kitchentable
+Vital Action Predicates:RightPut, RightGrab, Walk
+Vital Objects:tv, kitchentable, wine
+
+51
+Environment:1
+Instruction:
+Goals:IsPlugged_tv & IsOpen_window
+Optimal Actions:Walk_tv, PlugIn_tv, Walk_window, Open_window
+Vital Action Predicates:PlugIn, Walk, Open
+Vital Objects:tv, window
+
+52
+Environment:1
+Instruction:
+Goals:IsOn_breadslice_coffeetable
+Optimal Actions:Walk_breadslice, LeftGrab_breadslice, Walk_coffeetable, LeftPut_breadslice_coffeetable
+Vital Action Predicates:LeftPut, Walk, LeftGrab
+Vital Objects:coffeetable, breadslice
+

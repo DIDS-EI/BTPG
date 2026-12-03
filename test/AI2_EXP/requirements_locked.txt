@@ -1,0 +1,6 @@
+ai2thor==5.0.0
+ImageIO==2.38.0
+imageio-ffmpeg==0.8.1
+numpy==1.26.4
+pandas==2.3.3
+pillow==12.3.0

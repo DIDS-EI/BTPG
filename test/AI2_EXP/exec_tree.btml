@@ -1,0 +1,36 @@
+selector
+    sequence
+        cond IsNear(self,apple)
+        cond IsSwitchedOn(coffeemachine)
+        cond IsSwitchedOn(faucet)
+    sequence
+        cond IsStanding(self)
+        selector
+            selector
+                sequence
+                    cond IsSwitchedOn(faucet)
+                    selector
+                        selector
+                            sequence
+                                cond IsSwitchedOn(coffeemachine)
+                                act Walk(apple)
+                            sequence
+                                cond IsSwitchedOff(coffeemachine)
+                                cond IsHandEmpty(self)
+                                cond IsNear(self,coffeemachine)
+                                act SwitchOn(coffeemachine)
+                        sequence
+                            cond IsSwitchedOff(coffeemachine)
+                            cond IsHandEmpty(self)
+                            act Walk(coffeemachine)
+                sequence
+                    cond IsSwitchedOff(coffeemachine)
+                    cond IsSwitchedOff(faucet)
+                    cond IsNear(self,faucet)
+                    cond IsHandEmpty(self)
+                    act SwitchOn(faucet)
+            sequence
+                cond IsSwitchedOff(coffeemachine)
+                cond IsSwitchedOff(faucet)
+                cond IsHandEmpty(self)
+                act Walk(faucet)

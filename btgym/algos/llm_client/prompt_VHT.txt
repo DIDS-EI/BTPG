@@ -1,0 +1,69 @@
+
+
+[Condition]
+IsNear_self_<ALL>, IsOn_<GRABBABLE>_<SURFACES>, IsIn_<GRABBABLE>_<CONTAINERS>, IsOpen_<CAN_OPEN>, IsClose_<CAN_OPEN>,
+IsSwitchedOn_<HAS_SWITCH>, IsSwitchedOff_<HAS_SWITCH>, IsClean_<ALL>, IsHoldingCleaningTool, IsHoldingKnife,
+IsPlugged_<HAS_PLUG>, IsUnplugged_<HAS_PLUG>, IsCut_<CUTABLE>
+
+
+[Action]
+Walk_<ALL>, RightGrab_<GRABBABLE>, LeftGrab_<GRABBABLE>, RightPut_<GRABBABLE>_<SURFACES>, LeftPut_<GRABBABLE>_<SURFACES>,
+RightPutIn_<GRABBABLE>_<CONTAINERS>, LeftPutIn_<GRABBABLE>_<CONTAINERS>, RightGrabFrom_<GRABBABLE>_<CONTAINERS>, LeftGrabFrom_<GRABBABLE>_<CONTAINERS>,
+Open_<CAN_OPEN>, Close_<CAN_OPEN>, SwitchOn_<HAS_SWITCH>, SwitchOff_<HAS_SWITCH>,
+Wipe_<ALL>, PlugIn_<HAS_PLUG>, PlugOut_<HAS_PLUG>, Cut_<CUTABLE>, Wash_<WASHABLE>
+
+
+[Object]
+<GRABBABLE>=["sundae", "toothpaste", "clothesshirt", "crackers", "pudding", "alcohol", "boardgame", "wallphone","remotecontrol",
+                 "whippedcream", "hanger", "cutlets", "candybar", "wine", "toiletpaper", "slippers", "cereal", "apple","magazine",
+                 "wineglass", "milk", "cupcake", "folder", "wallpictureframe", "cellphone", "coffeepot", "crayons","box",
+                 "fryingpan", "radio", "chips", "cuttingboard", "lime", "mug", "rug", "carrot", "cutleryfork","clothespile",
+                 "notes", "plum", "cookingpot", "toy", "salmon", "peach", "condimentbottle", "hairproduct", "salad","mouse",
+                 "clock", "washingsponge", "bananas", "dishbowl", "oventray", "chocolatesyrup", "creamybuns", "pear","chair",
+                 "condimentshaker", "bellpepper", "paper", "plate", "facecream", "breadslice", "candle", "towelrack","pancake",
+                 "cutleryknife", "milkshake", "dishwashingliquid", "keyboard", "towel", "toothbrush", "book", "juice","waterglass",
+                 "barsoap", "mincedmeat", "clothespants", "chicken", "poundcake", "pillow", "pie",
+                 "rag","duster","papertowel","brush"]
+<SURFACES>=["kitchentable", "towelrack", "bench", "kitchencabinet", "mousemat", "boardgame", "coffeetable","fryingpan",
+                "radio", "cuttingboard", "floor", "tvstand", "bathroomcounter", "oventray", "chair", "kitchencounter","rug",
+                "bookshelf", "nightstand", "cabinet", "desk", "stove", "bed", "sofa", "plate", "bathroomcabinet"]
+<CONTAINERS>=["coffeemaker", "kitchencabinet", "washingmachine", "printer", "toaster", "closet", "box", "microwave",
+                  "dishwasher", "fryingpan", "fridge", "toilet", "garbagecan", "sink", "bookshelf", "nightstand","cabinet",
+                  "stove", "folder", "clothespile", "bathroomcabinet"]
+<HAS_SWITCH>=["coffeemaker", "cellphone", "candle", "faucet", "washingmachine", "printer", "wallphone","remotecontrol",
+                  "computer", "toaster", "microwave", "dishwasher", "clock", "radio", "lightswitch", "fridge",
+                  "tablelamp", "stove", "tv"]
+<CAN_OPEN>=["coffeemaker", "cookingpot", "toothpaste", "coffeepot", "kitchencabinet", "washingmachine", "window","printer",
+                "curtains", "closet", "box", "microwave", "hairproduct", "dishwasher", "radio", "fridge", "toilet","book",
+                "garbagecan", "magazine", "nightstand", "cabinet", "milk", "desk", "stove", "door", "folder",
+                "clothespile", "bathroomcabinet"]
+<HAS_PLUG>=["wallphone", "coffeemaker", "lightswitch", "cellphone", "fridge", "toaster", "tablelamp", "microwave", "tv",
+                "clock", "radio", "washingmachine","mouse", "keyboard", "printer"]
+<CUTABLE> = ["apple","bananas","breadslice", "cutlets","poundcake","pancake","pie","carrot","chicken","lime","salmon", "peach",\
+               "pear","plum"]
+<WASHABLE> = ["apple","bananas","carrot","chicken","lime","salmon", "peach","pear","plum"]
+<ALL>=<GRABBABLE>+<SURFACES>+<<CONTAINERS>+<HAS_SWITCH>+<CAN_OPEN>+<HAS_PLUG>+<CUTABLE>+<WASHABLE>
+
+
+[Examples]
+
+
+[Prompt]
+[Goal] List all predicates representing goals and their optional parameter sets.
+[Action] List all the actions needed to achieve the goals.
+[Predicate] List key predicates used within the actions.
+[Object] List all key objects involved in the actions.
+[Example] Provide several examples of Instruction to Goal mapping and the list of actions, predicates, and objects required to complete the task.
+
+Prompt:
+1. Analyze the given instruction to define specific goals. Begin your response with 'Goals:', and list goals using predicates connected by logical operators (&, |).
+2. List all actions necessary to achieve these goals. Start with 'Actions:', and continue with a comma-separated list of the actions, simply as verbs followed by the objects.
+3. Identify the key predicates involved in these actions. These should be only the action verbs. Begin with 'Key Predicate:', followed by a comma-separated list of these verbs.
+4. List all key objects involved in these actions. These should be only the nouns representing items interacted with during the actions. Begin with 'Key Objects:', followed by a comma-separated list of these nouns.
+
+5. Provide examples that demonstrate how instructions are mapped to goals, actions, key predicates, and key objects. Start each example with 'Example:', ensuring it aligns with the instructed formatting without using brackets or additional headings.
+6. The object can only come from those listed above; if it does not exist, please replace it with the closest one listed above.
+7. Produce directly interpretable predicate logic formulas, omitting any supplementary elucidations.
+8. The format of the answers should refer to the above [Example], with "Goals:", "Actions:". ", "Key Predicates:", "Key Objects:" do not appear [], do not start "[Goals]", "[Actions]", "[Key Predicate]", "[Key Objects]". No line breaks are required.
+
+Now, the given instruction is

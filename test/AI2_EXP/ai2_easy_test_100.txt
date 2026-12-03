@@ -1,0 +1,800 @@
+1
+Environment:1
+Instruction:
+Goals: IsOn_dishsponge_plate
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+2
+Environment:1
+Instruction:
+Goals: IsOpen_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+3
+Environment:1
+Instruction:
+Goals: IsIn_papertowelroll_cup
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+4
+Environment:1
+Instruction:
+Goals: IsOn_pot_stool
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+5
+Environment:1
+Instruction:
+Goals: IsIn_egg_countertop
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+6
+Environment:1
+Instruction:
+Goals: IsOpen_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+7
+Environment:1
+Instruction:
+Goals: IsNear_self_knife
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+8
+Environment:1
+Instruction:
+Goals: IsNear_self_plate
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+9
+Environment:1
+Instruction:
+Goals: IsOn_bottle_sink
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+10
+Environment:1
+Instruction:
+Goals: IsOn_pot_pan
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+11
+Environment:1
+Instruction:
+Goals: IsOpen_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+12
+Environment:1
+Instruction:
+Goals: IsIn_cup_cup
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+13
+Environment:1
+Instruction:
+Goals: IsOn_fork_toaster
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+14
+Environment:1
+Instruction:
+Goals: IsOpen_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+15
+Environment:1
+Instruction:
+Goals: IsOn_peppershaker_garbagecan
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+16
+Environment:1
+Instruction:
+Goals: IsOpen_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+17
+Environment:1
+Instruction:
+Goals: IsNear_self_knife
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+18
+Environment:1
+Instruction:
+Goals: IsIn_creditcard_drawer & IsClose_drawer
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+19
+Environment:1
+Instruction:
+Goals: IsOpen_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+20
+Environment:1
+Instruction:
+Goals: IsIn_winebottle_cup
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+21
+Environment:1
+Instruction:
+Goals: IsNear_self_sink
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+22
+Environment:1
+Instruction:
+Goals: IsIn_vase_floor
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+23
+Environment:1
+Instruction:
+Goals: IsOpen_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+24
+Environment:1
+Instruction:
+Goals: IsOpen_book
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+25
+Environment:1
+Instruction:
+Goals: IsOn_pan_pot
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+26
+Environment:1
+Instruction:
+Goals: IsIn_apple_garbagecan
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+27
+Environment:1
+Instruction:
+Goals: IsIn_kettle_drawer & IsClose_drawer
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+28
+Environment:1
+Instruction:
+Goals: IsOn_bowl_stool
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+29
+Environment:1
+Instruction:
+Goals: IsIn_book_toaster
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+30
+Environment:1
+Instruction:
+Goals: IsOn_potato_cup
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+31
+Environment:1
+Instruction:
+Goals: IsOn_kettle_stoveburner
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+32
+Environment:1
+Instruction:
+Goals: IsOn_creditcard_countertop
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+33
+Environment:1
+Instruction:
+Goals: IsIn_spatula_cabinet & IsClose_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+34
+Environment:1
+Instruction:
+Goals: IsNear_self_stoveburner
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+35
+Environment:1
+Instruction:
+Goals: IsOn_cup_coffeemachine
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+36
+Environment:1
+Instruction:
+Goals: IsNear_self_dishsponge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+37
+Environment:1
+Instruction:
+Goals: IsNear_self_bottle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+38
+Environment:1
+Instruction:
+Goals: IsNear_self_drawer
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+39
+Environment:1
+Instruction:
+Goals: IsNear_self_spoon
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+40
+Environment:1
+Instruction:
+Goals: IsIn_spoon_cabinet & IsClose_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+41
+Environment:1
+Instruction:
+Goals: IsOpen_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+42
+Environment:1
+Instruction:
+Goals: IsNear_self_tomato
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+43
+Environment:1
+Instruction:
+Goals: IsNear_self_vase
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+44
+Environment:1
+Instruction:
+Goals: IsOpen_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+45
+Environment:1
+Instruction:
+Goals: IsOpen_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+46
+Environment:1
+Instruction:
+Goals: IsOn_fork_sink
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+47
+Environment:1
+Instruction:
+Goals: IsOpen_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+48
+Environment:1
+Instruction:
+Goals: IsOpen_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+49
+Environment:1
+Instruction:
+Goals: IsOpen_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+50
+Environment:1
+Instruction:
+Goals: IsOpen_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+51
+Environment:1
+Instruction:
+Goals: IsOn_apple_pot
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+52
+Environment:1
+Instruction:
+Goals: IsOpen_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+53
+Environment:1
+Instruction:
+Goals: IsNear_self_mug
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+54
+Environment:1
+Instruction:
+Goals: IsNear_self_winebottle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+55
+Environment:1
+Instruction:
+Goals: IsOn_butterknife_pan
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+56
+Environment:1
+Instruction:
+Goals: IsIn_mug_stool
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+57
+Environment:1
+Instruction:
+Goals: IsOn_winebottle_bowl
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+58
+Environment:1
+Instruction:
+Goals: IsOpen_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+59
+Environment:1
+Instruction:
+Goals: IsIn_peppershaker_coffeemachine
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+60
+Environment:1
+Instruction:
+Goals: IsNear_self_vase
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+61
+Environment:1
+Instruction:
+Goals: IsOn_creditcard_bowl
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+62
+Environment:1
+Instruction:
+Goals: IsOn_creditcard_coffeemachine
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+63
+Environment:1
+Instruction:
+Goals: IsOpen_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+64
+Environment:1
+Instruction:
+Goals: IsNear_self_pan
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+65
+Environment:1
+Instruction:
+Goals: IsOpen_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+66
+Environment:1
+Instruction:
+Goals: IsIn_potato_stool
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+67
+Environment:1
+Instruction:
+Goals: IsIn_dishsponge_bowl
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+68
+Environment:1
+Instruction:
+Goals: IsIn_saltshaker_garbagecan
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+69
+Environment:1
+Instruction:
+Goals: IsOn_vase_sink
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+70
+Environment:1
+Instruction:
+Goals: IsNear_self_stoveknob
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+71
+Environment:1
+Instruction:
+Goals: IsIn_creditcard_plate
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+72
+Environment:1
+Instruction:
+Goals: IsIn_bread_garbagecan
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+73
+Environment:1
+Instruction:
+Goals: IsOpen_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+74
+Environment:1
+Instruction:
+Goals: IsOn_book_floor
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+75
+Environment:1
+Instruction:
+Goals: IsOpen_drawer
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+76
+Environment:1
+Instruction:
+Goals: IsIn_egg_countertop
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+77
+Environment:1
+Instruction:
+Goals: IsIn_book_microwave & IsClose_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+78
+Environment:1
+Instruction:
+Goals: IsOn_egg_mug
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+79
+Environment:1
+Instruction:
+Goals: IsNear_self_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+80
+Environment:1
+Instruction:
+Goals: IsNear_self_potato
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+81
+Environment:1
+Instruction:
+Goals: IsOn_pan_coffeemachine
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+82
+Environment:1
+Instruction:
+Goals: IsOn_egg_garbagecan
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+83
+Environment:1
+Instruction:
+Goals: IsNear_self_stoveknob
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+84
+Environment:1
+Instruction:
+Goals: IsOn_creditcard_sink
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+85
+Environment:1
+Instruction:
+Goals: IsNear_self_apple
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+86
+Environment:1
+Instruction:
+Goals: IsOpen_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+87
+Environment:1
+Instruction:
+Goals: IsIn_lettuce_coffeemachine
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+88
+Environment:1
+Instruction:
+Goals: IsOpen_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+89
+Environment:1
+Instruction:
+Goals: IsIn_kettle_countertop
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+90
+Environment:1
+Instruction:
+Goals: IsOn_winebottle_plate
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+91
+Environment:1
+Instruction:
+Goals: IsIn_bowl_sink
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+92
+Environment:1
+Instruction:
+Goals: IsIn_potato_cabinet & IsClose_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+93
+Environment:1
+Instruction:
+Goals: IsIn_bowl_floor
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+94
+Environment:1
+Instruction:
+Goals: IsOpen_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+95
+Environment:1
+Instruction:
+Goals: IsNear_self_creditcard
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+96
+Environment:1
+Instruction:
+Goals: IsNear_self_sink
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+97
+Environment:1
+Instruction:
+Goals: IsOpen_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+98
+Environment:1
+Instruction:
+Goals: IsIn_peppershaker_fridge & IsClose_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+99
+Environment:1
+Instruction:
+Goals: IsOpen_drawer
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+100
+Environment:1
+Instruction:
+Goals: IsIn_vase_garbagecan
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+

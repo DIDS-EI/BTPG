@@ -1,0 +1,35 @@
+selector
+    sequence
+        cond IsIn(apple,fridge)
+        cond IsClose(fridge)
+    sequence
+        cond IsNear(self,fridge)
+        selector
+            sequence
+                cond IsOpen(fridge)
+                selector
+                    sequence
+                        cond IsIn(apple,fridge)
+                        act Close(fridge)
+                    sequence
+                        cond IsHolding(self,apple)
+                        act PutIn(apple,fridge)
+            sequence
+                cond IsHolding(self,apple)
+                cond IsClose(fridge)
+                act Open(fridge)
+    sequence
+        cond IsStanding(self)
+        cond IsClose(fridge)
+        selector
+            selector
+                sequence
+                    cond IsHolding(self,apple)
+                    act Walk(fridge)
+                sequence
+                    cond IsNear(self,apple)
+                    cond IsHandEmpty(self)
+                    act Grab(apple)
+            sequence
+                cond IsHandEmpty(self)
+                act Walk(apple)

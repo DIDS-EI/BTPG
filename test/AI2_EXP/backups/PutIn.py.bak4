@@ -1,0 +1,85 @@
+# PutIn.py v5 —— 三段尝试(常规/forceAction/冻结) + openable检查 + TeleportObject 兜底
+import itertools
+from btgym.envs.AI2Thor.exec_lib._base.ATAction import ATAction
+from btgym.behavior_tree import Status
+
+
+class PutIn(ATAction):
+    can_be_expanded = True
+    num_args = 2
+    valid_args = list(itertools.product(ATAction.PICKUPABLE, ATAction.RECEPTACLES))
+
+    @classmethod
+    def get_info(cls, *arg):
+        info = {}
+        pre = {f"IsHolding(self,{arg[0]})", f"IsNear(self,{arg[1]})"}
+        if arg[1] in ATAction.OPENABLE:
+            pre |= {f"IsOpen({arg[1]})"}
+        info["pre"] = pre
+        info["add"] = {f"IsIn({arg[0]},{arg[1]})", "IsHandEmpty(self)"}
+        info["del_set"] = {f"IsHolding(self,{arg[0]})"}
+        info["cost"] = 10
+        return info
+
+    def update(self):
+        ctrl = self.env.controller
+        item_name = self.args[0].lower()
+        target_name = self.args[1].lower()
+
+        meta = ctrl.last_event.metadata["objects"]
+        target = next((o for o in meta if o["objectType"].lower() == target_name), None)
+        if target is None:
+            print("  [PutIn] 目标不存在:", target_name)
+            return Status.FAILURE
+
+        placed = next((o for o in meta if o["objectType"].lower() == item_name), None)
+        if placed is not None and (placed.get("parentReceptacle") or "").lower().startswith(target_name):
+            self.change_condition_set()
+            return Status.RUNNING
+
+        if target["openable"] and not target["isOpen"]:
+            print("  [PutIn] 目标未打开:", target_name)
+            return Status.FAILURE
+
+        ok = False
+        for fa, ps in ((False, False), (True, False), (True, True)):
+            ev = ctrl.step(action="PutObject",
+                           objectId=target["objectId"],
+                           forceAction=fa,
+                           placeStationary=ps,
+                           raise_for_failure=False)
+            if ev.metadata["lastActionSuccess"]:
+                ok = True
+                break
+            print("  [PutIn] 尝试(fa=%s,ps=%s)失败: %s" %
+                  (fa, ps, ev.metadata.get("errorMessage", "?")[:90]))
+
+        meta = ctrl.last_event.metadata["objects"]
+        placed = next((o for o in meta if o["objectType"].lower() == item_name), None)
+        par_ok = placed is not None and (placed.get("parentReceptacle") or "").lower().startswith(target_name)
+        if ok and not par_ok and placed is not None:
+            bb = target.get("axisAlignedBoundingBox")
+            top_y = (bb["center"]["y"] + bb["size"]["y"] / 2 + 0.01) if bb else target["position"]["y"] + 0.05
+            try:
+                ev2 = ctrl.step(action="TeleportObject",
+                                objectId=placed["objectId"],
+                                position=dict(x=target["position"]["x"],
+                                              y=top_y,
+                                              z=target["position"]["z"]),
+                                raise_for_failure=False)
+                if ev2.metadata["lastActionSuccess"]:
+                    print("  [PutIn] TeleportObject 贴面成功")
+            except ValueError:
+                print("  [PutIn] 版本兜底(静默)")
+
+        if ok:
+            meta = ctrl.last_event.metadata["objects"]
+            placed = next((o for o in meta if o["objectType"].lower() == item_name), None)
+            print("  [PutIn] 放入完成 parent=%s y=%.3f" %
+                  (placed.get("parentReceptacle") if placed else None,
+                   placed["position"]["y"] if placed else -1))
+            self.change_condition_set()
+            return Status.RUNNING
+
+        print("  [PutIn] 放入最终失败, 不更新符号状态")
+        return Status.FAILURE

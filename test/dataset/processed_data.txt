@@ -1,0 +1,40 @@
+1
+Environment:1
+Instruction: Put the pear, bananas, and the apple on the kitchentable.
+Goals: IsOn_pear_kitchentable & IsOn_bananas_kitchentable & IsOn_apple_kitchentable
+Optimal Actions: Walk_bananas, RightGrab_bananas, Walk_kitchentable, RightPut_bananas_kitchentable, Walk_apple, LeftGrab_apple, Walk_pear, RightGrab_pear, LeftPut_apple_kitchentable, RightPut_pear_kitchentable
+Vital Action Predicates: Walk, RightGrab, RightPut, LeftGrab, LeftPut
+Vital Objects: bananas, kitchentable, apple, pear
+
+2
+Environment:1
+Instruction: Put the toothpaste, toothbrush, and towel on the bathroomcabinet.
+Goals: IsOn_toothpaste_bathroomcabinet & IsOn_toothbrush_bathroomcabinet & IsOn_towel_bathroomcabinet
+Optimal Actions: Walk_towel, LeftGrab_towel, Walk_bathroomcabinet, LeftPut_towel_bathroomcabinet, Walk_toothpaste, RightGrab_toothpaste, Walk_toothbrush, LeftGrab_toothbrush, RightPut_toothpaste_bathroomcabinet, LeftPut_toothbrush_bathroomcabinet
+Vital Action Predicates: Walk, LeftGrab, LeftPut, RightGrab, RightPut
+Vital Objects: towel, bathroomcabinet, toothpaste, toothbrush
+
+3
+Environment:1
+Instruction: Put the notes, the magazine, and the book on the desk.
+Goals: IsOn_notes_desk & IsOn_magazine_desk & IsOn_book_desk
+Optimal Actions: Walk_notes, LeftGrab_notes, Walk_desk, LeftPut_notes_desk, Walk_book, RightGrab_book, Walk_magazine, LeftGrab_magazine, RightPut_book_desk, LeftPut_magazine_desk
+Vital Action Predicates: Walk, LeftGrab, LeftPut, RightGrab, RightPut
+Vital Objects: notes, desk, book, magazine
+
+4
+Environment:1
+Instruction: Put the washingsponge, dishbowl, the plate, and the dishwashingliquid in the sink.
+Goals: IsIn_washingsponge_sink & IsIn_dishbowl_sink & IsIn_plate_sink & IsIn_dishwashingliquid_sink
+Optimal Actions: Walk_washingsponge, LeftGrab_washingsponge, Walk_dishwashingliquid, RightGrab_dishwashingliquid, Walk_sink, LeftPutIn_washingsponge_sink, RightPutIn_dishwashingliquid_sink, Walk_plate, LeftGrab_plate, Walk_dishbowl, RightGrab_dishbowl, LeftPutIn_plate_sink, RightPutIn_dishbowl_sink
+Vital Action Predicates: Walk, LeftGrab, RightGrab, LeftPutIn, RightPutIn
+Vital Objects: washingsponge, dishwashingliquid, sink, plate, dishbowl
+
+5
+Environment:1
+Instruction: Put the crackers, the pudding, the cupcake, and creamybuns on the kitchencounter.
+Goals: IsOn_crackers_kitchencounter & IsOn_pudding_kitchencounter & IsOn_cupcake_kitchencounter & IsOn_creamybuns_kitchencounter
+Optimal Actions: Walk_pudding, LeftGrab_pudding, Walk_creamybuns, RightGrab_creamybuns, Walk_kitchencounter, LeftPut_pudding_kitchencounter, RightPut_creamybuns_kitchencounter, Walk_cupcake, RightGrab_cupcake, Walk_crackers, LeftGrab_crackers, LeftPut_crackers_kitchencounter, RightPut_cupcake_kitchencounter
+Vital Action Predicates: Walk, LeftGrab, RightGrab, LeftPut, RightPut
+Vital Objects: pudding, creamybuns, kitchencounter, cupcake, crackers
+

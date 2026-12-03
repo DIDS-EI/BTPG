@@ -1,0 +1,53 @@
+1
+Environment:
+Instruction:
+Goals:
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+2
+Environment:1
+Instruction:
+Goals:IsSwitchedOn_tv & IsNear_self_wine
+Optimal Actions:Walk_tv, PlugIn_tv, SwitchOn_tv, Walk_wine
+Vital Action Predicates:Walk, PlugIn, SwitchOn
+Vital Objects:tv, wine
+
+3
+Environment:1
+Instruction:
+Goals:IsPlugged_fridge & IsClean_plate
+Optimal Actions:Walk_rag, RightGrab_rag, Walk_fridge, PlugIn_fridge, Walk_plate, Wipe_plate
+Vital Action Predicates:Walk, RightGrab, PlugIn, Wipe
+Vital Objects:rag, fridge, plate
+
+4
+Environment:1
+Instruction:
+Goals:IsNear_self_bed
+Optimal Actions:Walk_bed
+Vital Action Predicates:Walk
+Vital Objects:bed
+
+[Example]
+Goals:IsNear_self_bed
+OptimalActions:Walk_bed
+VitalActionPredicates:Walk, bed
+
+5
+Environment:1
+Instruction:
+Goals:IsNear_self_rag
+Optimal Actions:Walk_rag
+Vital Action Predicates:Walk
+Vital Objects:rag
+
+6
+Environment:1
+Instruction:
+Goals:IsCut_apple & IsNear_self_rag & IsOpen_kitchencabinet
+Optimal Actions:Walk_kitchenknife, RightGrab_kitchenknife, Walk_kitchencabinet, Open_kitchencabinet, Walk_apple, LeftGrab_apple, Cut_apple, Walk_rag
+Vital Action Predicates:Walk, RightGrab, Open, LeftGrab, Cut
+Vital Objects:kitchenknife, kitchencabinet, apple, rag
+

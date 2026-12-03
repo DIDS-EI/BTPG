@@ -1,0 +1,301 @@
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+MO-VLN/
+GLIP/
+pytorch_model.bin
+*.png
+*.dot
+*.svg
+test/Output/
+simulators/virtualhome/windows/*
+!simulators/virtualhome/windows/.gitkeep
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit llm_test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+#   For a library or package, you might want to ignore these files since the code is
+#   intended to run in multiple environments; otherwise, check them in:
+# .python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# poetry
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+#poetry.lock
+
+# pdm
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+#pdm.lock
+#   pdm stores project-wide configurations in .pdm.toml, but it is recommended to not include it
+#   in version control.
+#   https://pdm.fming.dev/#use-with-ide
+.pdm.toml
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+#  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
+#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
+#  and can be added to the global gitignore or merged into this file.  For a more nuclear
+#  option (not recommended) you can uncomment the following to ignore the entire idea folder.
+.idea/
+/test.py
+
+# antlr tempory files
+.antlr/
+
+# pyc files
+__pycache__/
+test/VD_3_EXP/hard_test_20.txt
+test/VD_3_EXP/DATABASE/0_goal_vectors.index
+test/VD_3_EXP/DATABASE/0_goal_vectors.index
+test/VD_3_EXP/DATABASE/0_goal_vectors.index
+simulators/robowaiter/CafeSimulator/CafeSimulator.exe
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/assimp-vc143-mt.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_atomic-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_chrono-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_filesystem-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_iostreams-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_program_options-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_python39-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_regex-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_system-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_thread-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/D3D12/D3D12Core.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/D3D12/d3d12SDKLayers.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/mujoco.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/OpenImageDenoise.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/RobotProject.exe
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/RobotProject.pdb
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/tbb.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/tbb.pdb
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/tbb12.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Content/Paks/CafeSimulator-Windows.pak
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/CrashReportClient/UECC-Windows-02FD5ACF4ED4111A0DEEFA9D0FB986E6/CrashReportClient.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/CrashReportClient/UECC-Windows-182FFFAD4EECB06A5F85AAA985A5CB35/CrashReportClient.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/CrashReportClient/UECC-Windows-EFBB6E4C413F22E300C9D39DD1F94B4D/CrashReportClient.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Bridge.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Compat.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/ControlRig.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/DatasmithContent.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/DeviceProfiles.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/EditorScriptingUtilities.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Engine.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/EnhancedInput.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/FullBodyIK.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Game.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/GameUserSettings.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/GLTFExporter.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Hardware.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/IKRig.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/InstallBundle.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Metasound.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Niagara.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Paper2D.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/RuntimeOptions.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Scalability.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Synthesis.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/TraceUtilities.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/VariantManagerContent.ini
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/NVIDIA/NVaftermath/Win64/GFSDK_Aftermath_Lib.x64.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/Ogg/Win64/VS2015/libogg_64.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbis_64.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbisfile_64.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64/WinPixEventRuntime.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/Windows/XAudio2_9/x64/xaudio2_9redist.dll
+simulators/robowaiter/CafeSimulator/Engine/Content/SlateDebug/Fonts/LastResort.tps
+simulators/robowaiter/CafeSimulator/Engine/Content/SlateDebug/Fonts/LastResort.ttf
+simulators/robowaiter/CafeSimulator/Engine/Extras/GPUDumpViewer/GPUDumpViewer.html
+simulators/robowaiter/CafeSimulator/Engine/Extras/GPUDumpViewer/OpenGPUDumpViewer.bat
+simulators/robowaiter/CafeSimulator/Engine/Extras/GPUDumpViewer/OpenGPUDumpViewer.sh
+simulators/robowaiter/CafeSimulator/Engine/Extras/Redist/en-us/UEPrereqSetup_x64.exe
+simulators/robowaiter/CafeSimulator/Engine/Saved/Config/Windows/Manifest.ini
+simulators/robowaiter/CafeSimulator/Manifest_DebugFiles_Win64.txt
+simulators/robowaiter/CafeSimulator/Manifest_NonUFSFiles_Win64.txt
+simulators/robowaiter/CafeSimulator/Manifest_UFSFiles_Win64.txt
+simulators/robowaiter/CafeSimulator/CafeSimulator.exe
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/assimp-vc143-mt.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_atomic-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_chrono-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_filesystem-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_iostreams-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_program_options-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_python39-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_regex-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_system-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/boost_thread-mt-x64.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/D3D12/D3D12Core.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/D3D12/d3d12SDKLayers.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/mujoco.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/OpenImageDenoise.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/RobotProject.exe
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/RobotProject.pdb
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/tbb.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/tbb.pdb
+simulators/robowaiter/CafeSimulator/CafeSimulator/Binaries/Win64/tbb12.dll
+simulators/robowaiter/CafeSimulator/CafeSimulator/Content/Paks/CafeSimulator-Windows.pak
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/CrashReportClient/UECC-Windows-02FD5ACF4ED4111A0DEEFA9D0FB986E6/CrashReportClient.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/CrashReportClient/UECC-Windows-182FFFAD4EECB06A5F85AAA985A5CB35/CrashReportClient.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/CrashReportClient/UECC-Windows-EFBB6E4C413F22E300C9D39DD1F94B4D/CrashReportClient.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Bridge.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Compat.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/ControlRig.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/DatasmithContent.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/DeviceProfiles.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/EditorScriptingUtilities.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Engine.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/EnhancedInput.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/FullBodyIK.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Game.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/GameUserSettings.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/GLTFExporter.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Hardware.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/IKRig.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/InstallBundle.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Metasound.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Niagara.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Paper2D.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/RuntimeOptions.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Scalability.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/Synthesis.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/TraceUtilities.ini
+simulators/robowaiter/CafeSimulator/CafeSimulator/Saved/Config/Windows/VariantManagerContent.ini
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/NVIDIA/NVaftermath/Win64/GFSDK_Aftermath_Lib.x64.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/Ogg/Win64/VS2015/libogg_64.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbis_64.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbisfile_64.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64/WinPixEventRuntime.dll
+simulators/robowaiter/CafeSimulator/Engine/Binaries/ThirdParty/Windows/XAudio2_9/x64/xaudio2_9redist.dll
+simulators/robowaiter/CafeSimulator/Engine/Content/SlateDebug/Fonts/LastResort.tps
+simulators/robowaiter/CafeSimulator/Engine/Content/SlateDebug/Fonts/LastResort.ttf
+simulators/robowaiter/CafeSimulator/Engine/Extras/GPUDumpViewer/GPUDumpViewer.html
+simulators/robowaiter/CafeSimulator/Engine/Extras/GPUDumpViewer/OpenGPUDumpViewer.bat
+simulators/robowaiter/CafeSimulator/Engine/Extras/GPUDumpViewer/OpenGPUDumpViewer.sh
+simulators/robowaiter/CafeSimulator/Engine/Extras/Redist/en-us/UEPrereqSetup_x64.exe
+simulators/robowaiter/CafeSimulator/Engine/Saved/Config/Windows/Manifest.ini
+simulators/robowaiter/CafeSimulator/Manifest_DebugFiles_Win64.txt
+simulators/robowaiter/CafeSimulator/Manifest_NonUFSFiles_Win64.txt
+simulators/robowaiter/CafeSimulator/Manifest_UFSFiles_Win64.txt
+/simulators

@@ -1,0 +1,16 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+18,IsIn-表面,IsIn_papertowelroll_coffeemachine,False,❌ 几何不匹配(物体放不进目标),25,False
+75,IsIn-表面,IsIn_spoon_garbagecan & IsClose_microwave,True,✅ 物理落地,4,False
+32,IsIn-表面,IsIn_mug_pot,False,❌ 几何不匹配(物体放不进目标),25,False
+95,IsOn-叠放,IsOn_apple_garbagecan,True,✅ 物理落地,4,False
+42,IsOn-叠放,IsOn_kettle_floor & IsSwitchedOff_faucet,True,✅ 物理落地,4,False
+38,IsOn-叠放,IsOn_statue_toaster,False,❌ 几何不匹配(物体放不进目标),25,False
+12,开关,IsSwitchedOff_stoveknob,True,✅ 物理落地,1,False
+35,开关,IsSwitchedOn_coffeemachine,True,✅ 物理落地,2,True
+58,开关,IsSwitchedOff_microwave,True,✅ 物理落地,1,False
+6,开合,IsClose_book & IsSwitchedOn_lightswitch,True,✅ 物理落地,1,False
+96,开合,IsClose_kettle,True,✅ 物理落地,1,False
+44,开合,IsOpen_kettle,True,✅ 物理落地,2,False
+63,走近,IsNear_self_papertowelroll,True,✅ 物理落地(距离0.82m),1,False
+50,走近,IsNear_self_apple & IsSwitchedOn_coffeemachine & IsSwitchedOn_faucet,True,✅ 物理落地,5,False
+41,走近,IsNear_self_mug & IsOn_potato_toaster,False,❌ 几何不匹配(物体放不进目标),25,False

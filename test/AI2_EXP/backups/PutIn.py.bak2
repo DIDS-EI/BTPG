@@ -1,0 +1,76 @@
+# PutIn.py v3 —— PutObject(objectId=接收容器) 正确语义; openable 需先开; 物理成功才更新符号
+import itertools
+from btgym.envs.AI2Thor.exec_lib._base.ATAction import ATAction
+from btgym.behavior_tree import Status
+
+
+class PutIn(ATAction):
+    can_be_expanded = True
+    num_args = 2
+    valid_args = list(itertools.product(ATAction.PICKUPABLE, ATAction.RECEPTACLES))
+
+    @classmethod
+    def get_info(cls, *arg):
+        info = {}
+        pre = {f"IsHolding(self,{arg[0]})", f"IsNear(self,{arg[1]})"}
+        # 容器可开关(冰箱/柜子等)时, 放入前必须是开的 —— 与 demo 生成的树一致
+        if arg[1] in ATAction.OPENABLE:
+            pre |= {f"IsOpen({arg[1]})"}
+        info["pre"] = pre
+        info["add"] = {f"IsIn({arg[0]},{arg[1]})", "IsHandEmpty(self)"}
+        info["del_set"] = {f"IsHolding(self,{arg[0]})"}
+        info["cost"] = 10
+        return info
+
+    def _try_put(self, ctrl, target_id):
+        ev = ctrl.step(action="PutObject",
+                       objectId=target_id,
+                       placeStationary=True,
+                       raise_for_failure=False)
+        if not ev.metadata["lastActionSuccess"]:
+            print("  [PutIn] PutObject 失败:",
+                  ev.metadata.get("errorMessage", "?")[:120])
+        return ev
+
+    def update(self):
+        ctrl = self.env.controller
+        item_name = self.args[0].lower()
+        target_name = self.args[1].lower()
+
+        meta = ctrl.last_event.metadata["objects"]
+        target = next((o for o in meta if o["objectType"].lower() == target_name), None)
+        if target is None:
+            print("  [PutIn] 目标不存在:", target_name)
+            return Status.FAILURE
+
+        # openable 容器必须开着才能物理放入
+        if target["openable"] and not target["isOpen"]:
+            print("  [PutIn] 目标未打开, 物理放入失败:", target_name)
+            return Status.FAILURE
+
+        # ① 正确语义: objectId = 接收容器
+        ev = self._try_put(ctrl, target["objectId"])
+        ok = ev.metadata["lastActionSuccess"]
+
+        # ② 失败重试: 转身换角度
+        if not ok:
+            ctrl.step(action="RotateRight", raise_for_failure=False)
+            ev = self._try_put(ctrl, target["objectId"])
+            ok = ev.metadata["lastActionSuccess"]
+
+        # ③ 校验物理 parent 关系
+        meta = ctrl.last_event.metadata["objects"]
+        placed = next((o for o in meta if o["objectType"].lower() == item_name), None)
+        on_target = (placed is not None and
+                     (placed.get("parentReceptacle") or "").lower().startswith(target_name))
+
+        if ok and not on_target:
+            print("  [PutIn] PutObject 成功但 parent 未建立(目标:",
+                  target_name, "), 物理真实性存疑")
+
+        if not ok:
+            print("  [PutIn] 放入最终失败, 不更新符号状态")
+            return Status.FAILURE
+
+        self.change_condition_set()
+        return Status.RUNNING

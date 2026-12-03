@@ -1,0 +1,159 @@
+1
+Environment:1
+Instruction: Is it possible to neatly arrange the notes, the magazine, and the book on the desk for reading or working?
+Goals: IsOn_notes_desk & IsOn_magazine_desk & IsOn_book_desk
+Optimal Actions: Walk_magazine, RightGrab_magazine, Walk_desk, RightPut_magazine_desk, Walk_book, RightGrab_book, Walk_desk, RightPut_book_desk, Walk_notes, RightGrab_notes, Walk_desk, RightPut_notes_desk
+Vital Action Predicates: Walk, RightGrab, RightPut
+Vital Objects: magazine, desk, book, notes
+
+2
+Environment:1
+Instruction: 
+Goals: IsCut_apple & IsClean_desk
+Optimal Actions: Walk_kitchenknife, RightGrab_kitchenknife, Walk_rag, LeftGrab_rag, Walk_desk, Wipe_desk, LeftPut_rag_desk, Walk_apple, LeftGrab_apple, Cut_apple
+Vital Action Predicates: Walk, RightGrab, LeftGrab, Wipe, LeftPut, Cut
+Vital Objects: kitchenknife, rag, desk, apple
+
+3
+Environment:1
+Instruction: Wash the apples and plums, slice the apples with the kitchenknife, and place the apples neatly on the cutting board.
+Goals: IsClean_apple & IsClean_plum & IsOn_apple_cuttingboard
+Optimal Actions: Walk_apple, RightGrab_apple, Walk_faucet, SwitchOn_faucet, Wash_apple, Walk_cuttingboard, RightPut_apple_cuttingboard, Walk_plum, RightGrab_plum, Walk_faucet, Wash_plum
+Vital Action Predicates: Walk, RightGrab, SwitchOn, Wash, RightPut
+Vital Objects: apple, faucet, cuttingboard, plum
+
+4
+Environment:1
+Instruction: 
+Goals: IsOpen_window & IsPlugged_dishwasher
+Optimal Actions: Walk_dishwasher, PlugIn_dishwasher, Walk_window, Open_window
+Vital Action Predicates: Walk, PlugIn, Open
+Vital Objects: dishwasher, window
+
+5
+Environment:1
+Instruction: 
+Goals: IsOpen_door & IsCut_peach
+Optimal Actions: Walk_kitchenknife, RightGrab_kitchenknife, Walk_door, Open_door, Walk_peach, LeftGrab_peach, Cut_peach
+Vital Action Predicates: Walk, RightGrab, Open, LeftGrab, Cut
+Vital Objects: kitchenknife, door, peach
+
+6
+Environment:1
+Instruction: Use a brush to clean the remote control, picture frame, and clock, then wipe down the TV stand with a cloth
+Goals: IsClean_tvstand & IsClean_wallpictureframe
+Optimal Actions: Walk_rag, RightGrab_rag, Walk_wallpictureframe, Wipe_wallpictureframe, Walk_tvstand, Wipe_tvstand
+Vital Action Predicates: Walk, RightGrab, Wipe
+Vital Objects: rag, wallpictureframe, tvstand
+
+7
+Environment:1
+Instruction: 
+Goals: IsNear_self_chair & IsOn_pear_kitchentable
+Optimal Actions: Walk_pear, LeftGrab_pear, Walk_kitchentable, LeftPut_pear_kitchentable, Walk_chair
+Vital Action Predicates: Walk, LeftGrab, LeftPut
+Vital Objects: pear, kitchentable, chair
+
+8
+Environment:1
+Instruction: 
+Goals: IsOn_milk_fryingpan & IsOn_cutlets_bookshelf & IsUnplugged_washingmachine
+Optimal Actions: Walk_cutlets, RightGrab_cutlets, Walk_bookshelf, RightPut_cutlets_bookshelf, Walk_milk, LeftGrab_milk, Walk_fryingpan, LeftPut_milk_fryingpan
+Vital Action Predicates: Walk, RightGrab, RightPut, LeftGrab, LeftPut
+Vital Objects: cutlets, bookshelf, milk, fryingpan
+
+9
+Environment:1
+Instruction: 
+Goals: IsClean_clothespants & IsCut_pie
+Optimal Actions: Walk_rag, RightGrab_rag, Walk_clothespants, Wipe_clothespants, Walk_bed, RightPut_rag_bed, Walk_kitchenknife, RightGrab_kitchenknife, Walk_pie, LeftGrab_pie, Cut_pie
+Vital Action Predicates: Walk, RightGrab, Wipe, RightPut, LeftGrab, Cut
+Vital Objects: rag, clothespants, bed, kitchenknife, pie
+
+10
+Environment:1
+Instruction: Turn off the tv, turn on the computer, open the curtains, and make sure the mouse and keyboard are plugged in.
+Goals: IsSwitchedOn_computer & IsPlugged_mouse & IsPlugged_keyboard
+Optimal Actions: Walk_computer, SwitchOn_computer, Walk_mouse, PlugIn_mouse, Walk_keyboard, PlugIn_keyboard
+Vital Action Predicates: Walk, SwitchOn, PlugIn
+Vital Objects: computer, mouse, keyboard
+
+11
+Environment:1
+Instruction: Put the plate and the dishbowl in the dishwasher to clean and turn on the lightswitch.
+Goals: IsIn_plate_dishwasher & IsClose_dishwasher
+Optimal Actions: Walk_dishwasher, PlugIn_dishwasher, Open_dishwasher, Walk_plate, LeftGrab_plate, Walk_dishwasher, LeftPutIn_plate_dishwasher, Close_dishwasher
+Vital Action Predicates: Walk, PlugIn, Open, LeftGrab, LeftPutIn, Close
+Vital Objects: dishwasher, plate
+
+12
+Environment:1
+Instruction: Organize the paper and put it in the folder, then put the book on the desk and open it.
+Goals: IsIn_paper_folder & IsClose_folder
+Optimal Actions: Walk_paper, RightGrab_paper, Walk_folder, Open_folder, RightPutIn_paper_folder, Close_folder
+Vital Action Predicates: Walk, RightGrab, Open, RightPutIn, Close
+Vital Objects: paper, folder
+
+13
+Environment:1
+Instruction: Put the milk in the microwave to heat up and put the breadslice on the kitchentable.
+Goals: IsIn_milk_microwave & IsSwitchedOn_microwave
+Optimal Actions: Walk_milk, RightGrab_milk, Walk_microwave, Open_microwave, PlugIn_microwave, RightPutIn_milk_microwave, Close_microwave, SwitchOn_microwave
+Vital Action Predicates: Walk, RightGrab, Open, PlugIn, RightPutIn, Close, SwitchOn
+Vital Objects: milk, microwave
+
+14
+Environment:1
+Instruction: Put the remotecontrol on the sofa, turn on the TV, and put the clothespants in the closet.
+Goals: IsOn_remotecontrol_sofa & IsSwitchedOn_tv
+Optimal Actions: Walk_tv, PlugIn_tv, SwitchOn_tv, Walk_remotecontrol, RightGrab_remotecontrol, Walk_sofa, RightPut_remotecontrol_sofa
+Vital Action Predicates: Walk, PlugIn, SwitchOn, RightGrab, RightPut
+Vital Objects: tv, remotecontrol, sofa
+
+15
+Environment:1
+Instruction: Put the clothespile in the washingmachine, turn it on, then make sure the cellphone is on and charging.
+Goals: IsSwitchedOn_washingmachine & IsSwitchedOn_cellphone
+Optimal Actions: Walk_cellphone, PlugIn_cellphone, SwitchOn_cellphone, Walk_washingmachine, PlugIn_washingmachine, SwitchOn_washingmachine
+Vital Action Predicates: Walk, PlugIn, SwitchOn
+Vital Objects: cellphone, washingmachine
+
+16
+Environment:1
+Instruction: Put the carrot on the cuttingboard, the barsoap and the facecream on the bathroomcounter, and the candle on the tvstand.
+Goals: IsOn_carrot_cuttingboard & IsOn_barsoap_bathroomcounter & IsOn_facecream_bathroomcounter
+Optimal Actions: Walk_carrot, RightGrab_carrot, Walk_cuttingboard, RightPut_carrot_cuttingboard, Walk_barsoap, RightGrab_barsoap, Walk_facecream, LeftGrab_facecream, Walk_bathroomcounter, RightPut_barsoap_bathroomcounter, LeftPut_facecream_bathroomcounter
+Vital Action Predicates: Walk, RightGrab, RightPut, LeftGrab, LeftPut
+Vital Objects: carrot, cuttingboard, barsoap, facecream, bathroomcounter
+
+17
+Environment:1
+Instruction: Please put the clothesshirt and the clothespants into the clothespile.
+Goals: IsIn_clothesshirt_clothespile & IsIn_clothespants_clothespile & IsClose_clothespile
+Optimal Actions: Walk_clothespile, Open_clothespile, Walk_clothesshirt, RightGrab_clothesshirt, Walk_clothespants, LeftGrab_clothespants, Walk_clothespile, RightPutIn_clothesshirt_clothespile, LeftPutIn_clothespants_clothespile, Close_clothespile
+Vital Action Predicates: Walk, Open, RightGrab, LeftGrab, RightPutIn, LeftPutIn, Close
+Vital Objects: clothespile, clothesshirt, clothespants
+
+18
+Environment:1
+Instruction: 
+Goals: IsOn_fryingpan_sofa & IsIn_barsoap_nightstand
+Optimal Actions: Walk_fryingpan, LeftGrab_fryingpan, Walk_barsoap, RightGrab_barsoap, Walk_sofa, LeftPut_fryingpan_sofa, Walk_nightstand, Open_nightstand, RightPutIn_barsoap_nightstand
+Vital Action Predicates: Walk, LeftGrab, RightGrab, LeftPut, Open, RightPutIn
+Vital Objects: fryingpan, barsoap, sofa, nightstand
+
+19
+Environment:1
+Instruction: 
+Goals: IsNear_self_apple & IsOn_cutlets_desk
+Optimal Actions: Walk_cutlets, LeftGrab_cutlets, Walk_desk, LeftPut_cutlets_desk, Walk_apple
+Vital Action Predicates: Walk, LeftGrab, LeftPut
+Vital Objects: cutlets, desk, apple
+
+20
+Environment:1
+Instruction: 
+Goals: IsPlugged_tv & IsCut_pear
+Optimal Actions: Walk_tv, PlugIn_tv, Walk_kitchenknife, RightGrab_kitchenknife, Walk_pear, LeftGrab_pear, Cut_pear
+Vital Action Predicates: Walk, PlugIn, RightGrab, LeftGrab, Cut
+Vital Objects: tv, kitchenknife, pear

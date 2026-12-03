@@ -1,0 +1,2000 @@
+0
+Environment:1
+Instruction: 
+Goals: IsOn_cereal_floor & IsIn_rag_kitchencabinet & IsClose_kitchencabinet & IsUnplugged_dishwasher
+Optimal Actions: Walk(cereal) RightGrab(cereal) Walk(floor) RightPut(cereal,floor) Walk(rag) RightGrab(rag) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(rag,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab RightPut Open RightPutIn Close
+Vital Objects: cereal floor rag kitchencabinet
+
+1
+Environment:1
+Instruction: 
+Goals: IsOn_barsoap_oventray & IsIn_box_kitchencabinet & IsClose_kitchencabinet
+Optimal Actions: Walk(barsoap) RightGrab(barsoap) Walk(oventray) RightPut(barsoap,oventray) Walk(box) RightGrab(box) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(box,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab RightPut Open RightPutIn Close
+Vital Objects: barsoap oventray box kitchencabinet
+
+2
+Environment:1
+Instruction: 
+Goals: IsIn_apple_kitchencabinet & IsClose_kitchencabinet & IsCut_poundcake & IsUnplugged_fridge
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(kitchencabinet) Open(kitchencabinet) Walk(apple) LeftGrab(apple) LeftPutIn(apple,kitchencabinet) Close(kitchencabinet) Walk(poundcake) LeftGrab(poundcake) Cut(poundcake)
+Vital Action Predicates: Walk RightGrab Open LeftGrab LeftPutIn Close Cut
+Vital Objects: kitchenknife kitchencabinet apple poundcake
+
+3
+Environment:1
+Instruction: 
+Goals: IsSwitchedOff_printer & IsIn_wallpictureframe_kitchencabinet & IsClose_kitchencabinet & IsUnplugged_lightswitch
+Optimal Actions: Walk(wallpictureframe) RightGrab(wallpictureframe) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(wallpictureframe,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab Open RightPutIn Close
+Vital Objects: wallpictureframe kitchencabinet
+
+4
+Environment:1
+Instruction: 
+Goals: IsClean_sink & IsPlugged_toaster & IsSwitchedOn_toaster & IsOn_chips_radio
+Optimal Actions: Walk(chips) LeftGrab(chips) Walk(rag) RightGrab(rag) Walk(radio) LeftPut(chips,radio) Walk(sink) Wipe(sink) Walk(toaster) PlugIn(toaster) SwitchOn(toaster)
+Vital Action Predicates: Walk LeftGrab RightGrab LeftPut Wipe PlugIn SwitchOn
+Vital Objects: chips rag radio sink toaster
+
+5
+Environment:1
+Instruction: 
+Goals: IsOn_clothespile_bathroomcabinet & IsOn_wine_boardgame
+Optimal Actions: Walk(wine) LeftGrab(wine) Walk(clothespile) RightGrab(clothespile) Walk(bathroomcabinet) RightPut(clothespile,bathroomcabinet) Walk(boardgame) LeftPut(wine,boardgame)
+Vital Action Predicates: Walk LeftGrab RightGrab RightPut LeftPut
+Vital Objects: wine clothespile bathroomcabinet boardgame
+
+6
+Environment:1
+Instruction: 
+Goals: IsCut_carrot & IsClean_mousemat & IsOn_pear_coffeetable
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(carrot) LeftGrab(carrot) Walk(mousemat) Wipe(mousemat) RightPut(rag,mousemat) Walk(pear) RightGrab(pear) Walk(coffeetable) RightPut(pear,coffeetable) Walk(kitchenknife) RightGrab(kitchenknife) Cut(carrot)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut Cut
+Vital Objects: rag carrot mousemat pear coffeetable kitchenknife
+
+7
+Environment:1
+Instruction: 
+Goals: IsOn_mincedmeat_mousemat & IsSwitchedOff_cellphone & IsSwitchedOff_printer
+Optimal Actions: Walk(mincedmeat) LeftGrab(mincedmeat) Walk(mousemat) LeftPut(mincedmeat,mousemat)
+Vital Action Predicates: Walk LeftGrab LeftPut
+Vital Objects: mincedmeat mousemat
+
+8
+Environment:1
+Instruction: 
+Goals: IsPlugged_radio & IsSwitchedOn_radio & IsPlugged_coffeemaker & IsSwitchedOn_coffeemaker & IsIn_mug_coffeemaker & IsClose_coffeemaker
+Optimal Actions: Walk(mug) RightGrab(mug) Walk(coffeemaker) Open(coffeemaker) PlugIn(coffeemaker) Walk(radio) PlugIn(radio) SwitchOn(radio) RightPutIn(mug,coffeemaker) Close(coffeemaker) SwitchOn(coffeemaker)
+Vital Action Predicates: Walk RightGrab Open PlugIn SwitchOn RightPutIn Close
+Vital Objects: mug coffeemaker radio
+
+9
+Environment:1
+Instruction: 
+Goals: IsOn_crackers_radio
+Optimal Actions: Walk(crackers) LeftGrab(crackers) Walk(radio) LeftPut(crackers,radio)
+Vital Action Predicates: Walk LeftGrab LeftPut
+Vital Objects: crackers radio
+
+10
+Environment:1
+Instruction: 
+Goals: IsOpen_magazine & IsIn_wallpictureframe_kitchencabinet & IsClose_kitchencabinet & IsClean_tvstand
+Optimal Actions: Walk(wallpictureframe) RightGrab(wallpictureframe) Walk(rag) LeftGrab(rag) Walk(tvstand) Wipe(tvstand) LeftPut(rag,tvstand) Walk(magazine) Open(magazine) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(wallpictureframe,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut Open RightPutIn Close
+Vital Objects: wallpictureframe rag tvstand magazine kitchencabinet
+
+11
+Environment:1
+Instruction: 
+Goals: IsCut_cutlets & IsClose_printer & IsIn_pillow_sink
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(pillow) LeftGrab(pillow) Walk(sink) LeftPutIn(pillow,sink) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab LeftGrab LeftPutIn Cut
+Vital Objects: kitchenknife pillow sink cutlets
+
+12
+Environment:1
+Instruction: 
+Goals: IsOn_chicken_bookshelf & IsPlugged_microwave & IsClean_mousemat
+Optimal Actions: Walk(chicken) RightGrab(chicken) Walk(bookshelf) RightPut(chicken,bookshelf) Walk(rag) RightGrab(rag) Walk(mousemat) Wipe(mousemat) Walk(microwave) PlugIn(microwave)
+Vital Action Predicates: Walk RightGrab RightPut Wipe PlugIn
+Vital Objects: chicken bookshelf rag mousemat microwave
+
+13
+Environment:1
+Instruction: 
+Goals: IsIn_wineglass_box & IsClose_box & IsClean_dishbowl
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(dishbowl) Wipe(dishbowl) Walk(box) Open(box) Walk(wineglass) LeftGrab(wineglass) LeftPutIn(wineglass,box) Close(box)
+Vital Action Predicates: Walk RightGrab Wipe Open LeftGrab LeftPutIn Close
+Vital Objects: rag dishbowl box wineglass
+
+14
+Environment:1
+Instruction: 
+Goals: IsPlugged_microwave & IsClean_papertowel
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(papertowel) Wipe(papertowel) Walk(microwave) PlugIn(microwave)
+Vital Action Predicates: Walk RightGrab Wipe PlugIn
+Vital Objects: rag papertowel microwave
+
+15
+Environment:1
+Instruction: 
+Goals: IsCut_pie & IsClean_kitchencounter
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(pie) LeftGrab(pie) Walk(kitchencounter) Wipe(kitchencounter) RightPut(rag,kitchencounter) Walk(kitchenknife) RightGrab(kitchenknife) Cut(pie)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut Cut
+Vital Objects: rag pie kitchencounter kitchenknife
+
+16
+Environment:1
+Instruction: 
+Goals: IsOn_folder_bench & IsCut_cutlets
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(folder) LeftGrab(folder) Walk(bench) LeftPut(folder,bench) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab LeftGrab LeftPut Cut
+Vital Objects: kitchenknife folder bench cutlets
+
+17
+Environment:1
+Instruction: 
+Goals: IsSwitchedOff_clock & IsCut_lime & IsSwitchedOff_faucet
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(lime) LeftGrab(lime) Cut(lime)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut
+Vital Objects: kitchenknife lime
+
+18
+Environment:1
+Instruction: 
+Goals: IsIn_salmon_fridge & IsClose_fridge & IsPlugged_wallphone & IsSwitchedOn_wallphone & IsCut_carrot
+Optimal Actions: Walk(salmon) RightGrab(salmon) Walk(fridge) PlugIn(fridge) Open(fridge) RightPutIn(salmon,fridge) Walk(kitchenknife) RightGrab(kitchenknife) Close(fridge) Walk(wallphone) PlugIn(wallphone) SwitchOn(wallphone) Walk(carrot) LeftGrab(carrot) Cut(carrot)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn Close SwitchOn LeftGrab Cut
+Vital Objects: salmon fridge kitchenknife wallphone carrot
+
+19
+Environment:1
+Instruction: 
+Goals: IsOn_kitchenknife_rug & IsClean_fridge & IsIn_breadslice_oven & IsClose_oven
+Optimal Actions: Walk(rag) LeftGrab(rag) Walk(kitchenknife) RightGrab(kitchenknife) Walk(fridge) Wipe(fridge) Walk(rug) LeftPut(rag,rug) RightPut(kitchenknife,rug) Walk(breadslice) RightGrab(breadslice) Walk(oven) Open(oven) PlugIn(oven) RightPutIn(breadslice,oven) Close(oven)
+Vital Action Predicates: Walk LeftGrab RightGrab Wipe LeftPut RightPut Open PlugIn RightPutIn Close
+Vital Objects: rag kitchenknife fridge rug breadslice oven
+
+20
+Environment:1
+Instruction: 
+Goals: IsCut_plum & IsCut_bananas & IsIn_carrot_fridge & IsClose_fridge
+Optimal Actions: Walk(carrot) RightGrab(carrot) Walk(fridge) PlugIn(fridge) Open(fridge) RightPutIn(carrot,fridge) Walk(bananas) LeftGrab(bananas) Walk(kitchenknife) RightGrab(kitchenknife) Cut(bananas) LeftPutIn(bananas,fridge) Close(fridge) Walk(plum) LeftGrab(plum) Cut(plum)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn LeftGrab Cut LeftPutIn Close
+Vital Objects: carrot fridge bananas kitchenknife plum
+
+21
+Environment:1
+Instruction: 
+Goals: IsIn_carrot_bookshelf & IsIn_cereal_box & IsClose_box & IsClean_curtains
+Optimal Actions: Walk(carrot) RightGrab(carrot) Walk(rag) LeftGrab(rag) Walk(curtains) Wipe(curtains) Walk(bookshelf) LeftPut(rag,bookshelf) RightPutIn(carrot,bookshelf) Walk(cereal) RightGrab(cereal) Walk(box) Open(box) RightPutIn(cereal,box) Close(box)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut RightPutIn Open Close
+Vital Objects: carrot rag curtains bookshelf cereal box
+
+22
+Environment:1
+Instruction: 
+Goals: IsClean_keyboard & IsIn_whippedcream_kitchencabinet & IsClose_kitchencabinet & IsOn_fryingpan_kitchencounter
+Optimal Actions: Walk(fryingpan) RightGrab(fryingpan) Walk(rag) LeftGrab(rag) Walk(keyboard) Wipe(keyboard) Walk(kitchencounter) RightPut(fryingpan,kitchencounter) Walk(whippedcream) RightGrab(whippedcream) LeftPut(rag,kitchencounter) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(whippedcream,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut LeftPut Open RightPutIn Close
+Vital Objects: fryingpan rag keyboard kitchencounter whippedcream kitchencabinet
+
+23
+Environment:1
+Instruction: 
+Goals: IsCut_pie & IsIn_towel_kitchencabinet & IsClose_kitchencabinet & IsClean_closet
+Optimal Actions: Walk(towel) RightGrab(towel) Walk(rag) LeftGrab(rag) Walk(closet) Wipe(closet) Walk(kitchencabinet) LeftPut(rag,kitchencabinet) Open(kitchencabinet) RightPutIn(towel,kitchencabinet) Walk(kitchenknife) RightGrab(kitchenknife) Close(kitchencabinet) Walk(pie) LeftGrab(pie) Cut(pie)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut Open RightPutIn Close Cut
+Vital Objects: towel rag closet kitchencabinet kitchenknife pie
+
+24
+Environment:1
+Instruction: 
+Goals: IsClean_chicken & IsPlugged_microwave & IsSwitchedOn_microwave & IsCut_apple
+Optimal Actions: Walk(chicken) RightGrab(chicken) Walk(faucet) SwitchOn(faucet) Wash(chicken) Walk(microwave) Open(microwave) PlugIn(microwave) RightPutIn(chicken,microwave) Close(microwave) Walk(kitchenknife) RightGrab(kitchenknife) SwitchOn(microwave) Walk(apple) LeftGrab(apple) Cut(apple)
+Vital Action Predicates: Walk RightGrab SwitchOn Wash Open PlugIn RightPutIn Close LeftGrab Cut
+Vital Objects: chicken faucet microwave kitchenknife apple
+
+25
+Environment:1
+Instruction: 
+Goals: IsOn_sundae_coffeetable & IsIn_candle_kitchencabinet & IsClose_kitchencabinet & IsClean_sink
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(sundae) LeftGrab(sundae) Walk(sink) Wipe(sink) Walk(coffeetable) RightPut(rag,coffeetable) Walk(candle) RightGrab(candle) LeftPut(sundae,coffeetable) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(candle,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut LeftPut Open RightPutIn Close
+Vital Objects: rag sundae sink coffeetable candle kitchencabinet
+
+26
+Environment:1
+Instruction: 
+Goals: IsCut_bellpepper & IsCut_apple & IsClean_garbagecan
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(garbagecan) Open(garbagecan) Wipe(garbagecan) RightPutIn(rag,garbagecan) Walk(apple) LeftGrab(apple) Walk(kitchenknife) RightGrab(kitchenknife) Cut(apple) LeftPutIn(apple,garbagecan) Walk(bellpepper) LeftGrab(bellpepper) Cut(bellpepper)
+Vital Action Predicates: Walk RightGrab Open Wipe RightPutIn LeftGrab Cut LeftPutIn
+Vital Objects: rag garbagecan apple kitchenknife bellpepper
+
+27
+Environment:1
+Instruction: 
+Goals: IsCut_peach & IsPlugged_oven & IsSwitchedOn_oven & IsClean_dishwasher
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(dishwasher) Wipe(dishwasher) Walk(oven) Open(oven) PlugIn(oven) RightPutIn(rag,oven) Walk(peach) LeftGrab(peach) Walk(kitchenknife) RightGrab(kitchenknife) Cut(peach) LeftPutIn(peach,oven) Close(oven) SwitchOn(oven)
+Vital Action Predicates: Walk RightGrab Wipe Open PlugIn RightPutIn LeftGrab Cut LeftPutIn Close SwitchOn
+Vital Objects: rag dishwasher oven peach kitchenknife
+
+28
+Environment:1
+Instruction: 
+Goals: IsOn_candybar_radio & IsIn_barsoap_nightstand & IsClose_nightstand & IsClean_lightswitch
+Optimal Actions: Walk(candybar) RightGrab(candybar) Walk(rag) LeftGrab(rag) Walk(lightswitch) Wipe(lightswitch) Walk(radio) RightPut(candybar,radio) Walk(barsoap) RightGrab(barsoap) LeftPut(rag,radio) Walk(nightstand) Open(nightstand) RightPutIn(barsoap,nightstand) Close(nightstand)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut LeftPut Open RightPutIn Close
+Vital Objects: candybar rag lightswitch radio barsoap nightstand
+
+29
+Environment:1
+Instruction: 
+Goals: IsIn_clothespile_washingmachine & IsClose_washingmachine & IsPlugged_cellphone & IsSwitchedOn_cellphone & IsCut_bananas
+Optimal Actions: Walk(clothespile) RightGrab(clothespile) Walk(washingmachine) PlugIn(washingmachine) Open(washingmachine) RightPutIn(clothespile,washingmachine) Walk(kitchenknife) RightGrab(kitchenknife) Close(washingmachine) Walk(cellphone) PlugIn(cellphone) SwitchOn(cellphone) Walk(bananas) LeftGrab(bananas) Cut(bananas)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn Close SwitchOn LeftGrab Cut
+Vital Objects: clothespile washingmachine kitchenknife cellphone bananas
+
+30
+Environment:1
+Instruction: 
+Goals: IsPlugged_washingmachine & IsCut_lime & IsIn_radio_box & IsClose_box
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(lime) LeftGrab(lime) Cut(lime) Walk(radio) LeftPut(lime,radio) RightPut(kitchenknife,radio) RightGrab(radio) Walk(washingmachine) PlugIn(washingmachine) Walk(box) Open(box) RightPutIn(radio,box) Close(box)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut LeftPut RightPut PlugIn Open RightPutIn Close
+Vital Objects: kitchenknife lime radio washingmachine box
+
+31
+Environment:1
+Instruction: 
+Goals: IsIn_milkshake_coffeemaker & IsClose_coffeemaker & IsClean_carrot & IsClean_crackers
+Optimal Actions: Walk(coffeemaker) Open(coffeemaker) PlugIn(coffeemaker) Walk(rag) LeftGrab(rag) Walk(milkshake) RightGrab(milkshake) Walk(crackers) Wipe(crackers) RightPutIn(milkshake,coffeemaker) Walk(carrot) RightGrab(carrot) LeftPutIn(rag,coffeemaker) Close(coffeemaker) Walk(faucet) SwitchOn(faucet) Wash(carrot)
+Vital Action Predicates: Walk Open PlugIn LeftGrab RightGrab Wipe RightPutIn LeftPutIn Close SwitchOn Wash
+Vital Objects: coffeemaker rag milkshake crackers carrot faucet
+
+32
+Environment:1
+Instruction: 
+Goals: IsIn_chips_box & IsClose_box & IsCut_carrot & IsCut_apple
+Optimal Actions: Walk(chips) RightGrab(chips) Walk(box) Open(box) RightPutIn(chips,box) Walk(apple) LeftGrab(apple) Walk(kitchenknife) RightGrab(kitchenknife) Cut(apple) LeftPutIn(apple,box) Close(box) Walk(carrot) LeftGrab(carrot) Cut(carrot)
+Vital Action Predicates: Walk RightGrab Open RightPutIn LeftGrab Cut LeftPutIn Close
+Vital Objects: chips box apple kitchenknife carrot
+
+33
+Environment:1
+Instruction: 
+Goals: IsCut_cutlets & IsPlugged_coffeemaker & IsClean_hairproduct & IsSwitchedOn_computer
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(computer) SwitchOn(computer) Walk(hairproduct) Wipe(hairproduct) Walk(coffeemaker) Open(coffeemaker) PlugIn(coffeemaker) RightPutIn(rag,coffeemaker) Walk(kitchenknife) RightGrab(kitchenknife) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab SwitchOn Wipe Open PlugIn RightPutIn LeftGrab Cut
+Vital Objects: rag computer hairproduct coffeemaker kitchenknife cutlets
+
+34
+Environment:1
+Instruction: 
+Goals: IsPlugged_mouse & IsIn_pillow_desk & IsClose_desk & IsOpen_curtains & IsClean_towel
+Optimal Actions: Walk(pillow) RightGrab(pillow) Walk(curtains) Open(curtains) Walk(mouse) PlugIn(mouse) Walk(rag) LeftGrab(rag) Walk(towel) Wipe(towel) Walk(desk) LeftPut(rag,desk) Open(desk) RightPutIn(pillow,desk) Close(desk)
+Vital Action Predicates: Walk RightGrab Open PlugIn LeftGrab Wipe LeftPut RightPutIn Close
+Vital Objects: pillow curtains mouse rag towel desk
+
+35
+Environment:1
+Instruction: 
+Goals: IsCut_apple & IsCut_peach & IsIn_plum_fryingpan & IsOpen_magazine
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(peach) LeftGrab(peach) Cut(peach) Walk(fryingpan) LeftPut(peach,fryingpan) Walk(plum) LeftGrab(plum) LeftPutIn(plum,fryingpan) Walk(magazine) Open(magazine) Walk(apple) LeftGrab(apple) Cut(apple)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut LeftPut LeftPutIn Open
+Vital Objects: kitchenknife peach fryingpan plum magazine apple
+
+36
+Environment:1
+Instruction: 
+Goals: IsOn_mincedmeat_tvstand & IsCut_pear & IsClean_toothbrush & IsSwitchedOn_faucet
+Optimal Actions: Walk(faucet) SwitchOn(faucet) Walk(mincedmeat) RightGrab(mincedmeat) Walk(rag) LeftGrab(rag) Walk(toothbrush) Wipe(toothbrush) Walk(tvstand) RightPut(mincedmeat,tvstand) Walk(kitchenknife) RightGrab(kitchenknife) LeftPut(rag,tvstand) Walk(pear) LeftGrab(pear) Cut(pear)
+Vital Action Predicates: Walk SwitchOn RightGrab LeftGrab Wipe RightPut LeftPut Cut
+Vital Objects: faucet mincedmeat rag toothbrush tvstand kitchenknife pear
+
+37
+Environment:1
+Instruction: 
+Goals: IsClean_toaster & IsPlugged_coffeemaker & IsIn_papertowel_bathroomcabinet & IsClose_bathroomcabinet & IsSwitchedOn_stove
+Optimal Actions: Walk(coffeemaker) PlugIn(coffeemaker) Walk(rag) LeftGrab(rag) Walk(papertowel) RightGrab(papertowel) Walk(toaster) Wipe(toaster) Walk(stove) LeftPut(rag,stove) SwitchOn(stove) Walk(bathroomcabinet) Open(bathroomcabinet) RightPutIn(papertowel,bathroomcabinet) Close(bathroomcabinet)
+Vital Action Predicates: Walk PlugIn LeftGrab RightGrab Wipe LeftPut SwitchOn Open RightPutIn Close
+Vital Objects: coffeemaker rag papertowel toaster stove bathroomcabinet
+
+38
+Environment:1
+Instruction: 
+Goals: IsOn_kitchenknife_kitchencounter & IsCut_apple & IsCut_bananas & IsOpen_hairproduct & IsPlugged_printer
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(bananas) LeftGrab(bananas) Cut(bananas) Walk(kitchencounter) LeftPut(bananas,kitchencounter) RightPut(kitchenknife,kitchencounter) Walk(hairproduct) Open(hairproduct) Walk(printer) PlugIn(printer) Walk(apple) LeftGrab(apple) Cut(apple)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut LeftPut RightPut Open PlugIn
+Vital Objects: kitchenknife bananas kitchencounter hairproduct printer apple
+
+39
+Environment:1
+Instruction: 
+Goals: IsCut_bellpepper & IsCut_breadslice & IsPlugged_radio & IsOn_plate_kitchencabinet
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(breadslice) LeftGrab(breadslice) Cut(breadslice) Walk(plate) LeftPut(breadslice,plate) LeftGrab(plate) Walk(kitchencabinet) LeftPut(plate,kitchencabinet) Walk(radio) PlugIn(radio) Walk(bellpepper) LeftGrab(bellpepper) Cut(bellpepper)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut LeftPut PlugIn
+Vital Objects: kitchenknife breadslice plate kitchencabinet radio bellpepper
+
+41
+Environment:1
+Instruction: 
+Goals: IsClean_bench & IsCut_bananas & IsIn_carrot_fridge & IsClose_fridge
+Optimal Actions: Walk(carrot) RightGrab(carrot) Walk(rag) LeftGrab(rag) Walk(bench) Wipe(bench) LeftPut(rag,bench) Walk(fridge) PlugIn(fridge) Open(fridge) RightPutIn(carrot,fridge) Walk(kitchenknife) RightGrab(kitchenknife) Close(fridge) Walk(bananas) LeftGrab(bananas) Cut(bananas)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut PlugIn Open RightPutIn Close Cut
+Vital Objects: carrot rag bench fridge kitchenknife bananas
+
+43
+Environment:1
+Instruction: 
+Goals: IsClean_clothespile & IsSwitchedOn_wallphone & IsPlugged_wallphone & IsSwitchedOn_toaster & IsPlugged_toaster & IsCut_peach
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(wallphone) PlugIn(wallphone) SwitchOn(wallphone) Walk(clothespile) Wipe(clothespile) Walk(toaster) PlugIn(toaster) SwitchOn(toaster) Walk(peach) LeftGrab(peach) RightPutIn(rag,toaster) Walk(kitchenknife) RightGrab(kitchenknife) Cut(peach)
+Vital Action Predicates: Walk RightGrab PlugIn SwitchOn Wipe LeftGrab RightPutIn Cut
+Vital Objects: rag wallphone clothespile toaster peach kitchenknife
+
+45
+Environment:1
+Instruction: 
+Goals: IsOpen_curtains & IsSwitchedOn_printer & IsPlugged_printer & IsCut_bananas & IsOpen_curtains & IsClean_kitchentable
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(rag) LeftGrab(rag) Walk(kitchentable) Wipe(kitchentable) LeftPut(rag,kitchentable) Walk(printer) PlugIn(printer) SwitchOn(printer) Walk(curtains) Open(curtains) Walk(bananas) LeftGrab(bananas) Cut(bananas)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut PlugIn SwitchOn Open Cut
+Vital Objects: kitchenknife rag kitchentable printer curtains bananas
+
+51
+Environment:1
+Instruction: 
+Goals: IsCut_cutlets & IsIn_book_desk & IsClose_desk & IsCut_bellpepper
+Optimal Actions: Walk(book) RightGrab(book) Walk(desk) Open(desk) RightPutIn(book,desk) Walk(bellpepper) LeftGrab(bellpepper) Walk(kitchenknife) RightGrab(kitchenknife) Cut(bellpepper) LeftPut(bellpepper,desk) Close(desk) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab Open RightPutIn LeftGrab Cut LeftPut Close
+Vital Objects: book desk bellpepper kitchenknife cutlets
+
+52
+Environment:1
+Instruction: 
+Goals: IsCut_chicken & IsIn_cuttingboard_garbagecan & IsClose_garbagecan & IsPlugged_coffeemaker
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(chicken) LeftGrab(chicken) Cut(chicken) Walk(cuttingboard) LeftPut(chicken,cuttingboard) RightPut(kitchenknife,cuttingboard) RightGrab(cuttingboard) Walk(coffeemaker) PlugIn(coffeemaker) Walk(garbagecan) Open(garbagecan) RightPutIn(cuttingboard,garbagecan) Close(garbagecan)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut LeftPut RightPut PlugIn Open RightPutIn Close
+Vital Objects: kitchenknife chicken cuttingboard coffeemaker garbagecan
+
+53
+Environment:1
+Instruction: 
+Goals: IsClean_door & IsIn_brush_toilet & IsClose_toilet & IsCut_cutlets
+Optimal Actions: Walk(brush) RightGrab(brush) Walk(toilet) Open(toilet) RightPutIn(brush,toilet) Walk(rag) RightGrab(rag) Walk(kitchenknife) LeftGrab(kitchenknife) Walk(door) Wipe(door) LeftPutIn(kitchenknife,toilet) Close(toilet) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab Open RightPutIn LeftGrab Wipe LeftPutIn Close Cut
+Vital Objects: brush toilet rag kitchenknife door cutlets
+
+54
+Environment:1
+Instruction: 
+Goals: IsPlugged_microwave & IsClean_toothbrush & IsPlugged_mouse & IsIn_paper_kitchencabinet & IsClose_kitchencabinet
+Optimal Actions: Walk(paper) RightGrab(paper) Walk(mouse) PlugIn(mouse) Walk(microwave) PlugIn(microwave) Walk(rag) LeftGrab(rag) Walk(toothbrush) Wipe(toothbrush) Walk(kitchencabinet) LeftPut(rag,kitchencabinet) Open(kitchencabinet) RightPutIn(paper,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab PlugIn LeftGrab Wipe LeftPut Open RightPutIn Close
+Vital Objects: paper mouse microwave rag toothbrush kitchencabinet
+
+55
+Environment:1
+Instruction: 
+Goals: IsClean_papertowel & IsClean_printer & IsOpen_curtains & IsIn_dishbowl_cabinet & IsClose_cabinet
+Optimal Actions: Walk(dishbowl) RightGrab(dishbowl) Walk(curtains) Open(curtains) Walk(rag) LeftGrab(rag) Walk(printer) Wipe(printer) Walk(papertowel) Wipe(papertowel) Walk(cabinet) LeftPut(rag,cabinet) Open(cabinet) RightPutIn(dishbowl,cabinet) Close(cabinet)
+Vital Action Predicates: Walk RightGrab Open LeftGrab Wipe LeftPut RightPutIn Close
+Vital Objects: dishbowl curtains rag printer papertowel cabinet
+
+56
+Environment:1
+Instruction: 
+Goals: IsPlugged_printer & IsOpen_window & IsCut_poundcake & IsSwitchedOn_stove & IsOn_alcohol_coffeetable
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(stove) SwitchOn(stove) Walk(alcohol) LeftGrab(alcohol) Walk(coffeetable) LeftPut(alcohol,coffeetable) Walk(window) Open(window) Walk(printer) PlugIn(printer) Walk(poundcake) LeftGrab(poundcake) Cut(poundcake)
+Vital Action Predicates: Walk RightGrab SwitchOn LeftGrab LeftPut Open PlugIn Cut
+Vital Objects: kitchenknife stove alcohol coffeetable window printer poundcake
+
+58
+Environment:1
+Instruction: 
+Goals: IsClean_bellpepper & IsCut_pear & IsOn_wallphone_cuttingboard & IsOpen_hairproduct
+Optimal Actions: Walk(wallphone) RightGrab(wallphone) Walk(rag) LeftGrab(rag) Walk(bellpepper) Wipe(bellpepper) Walk(cuttingboard) LeftPut(rag,cuttingboard) RightPut(wallphone,cuttingboard) Walk(kitchenknife) RightGrab(kitchenknife) Walk(hairproduct) Open(hairproduct) Walk(pear) LeftGrab(pear) Cut(pear)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut RightPut Open Cut
+Vital Objects: wallphone rag bellpepper cuttingboard kitchenknife hairproduct pear
+
+60
+Environment:1
+Instruction: 
+Goals: IsClean_folder & IsPlugged_toaster & IsOpen_door & IsOpen_hairproduct & IsCut_plum
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(folder) Wipe(folder) Walk(door) Open(door) Walk(hairproduct) Open(hairproduct) Walk(toaster) PlugIn(toaster) RightPutIn(rag,toaster) Walk(kitchenknife) RightGrab(kitchenknife) Walk(plum) LeftGrab(plum) Cut(plum)
+Vital Action Predicates: Walk RightGrab Wipe Open PlugIn RightPutIn LeftGrab Cut
+Vital Objects: rag folder door hairproduct toaster kitchenknife plum
+
+61
+Environment:1
+Instruction: 
+Goals: IsOpen_book & IsIn_sundae_desk & IsClose_desk & IsOpen_hairproduct & IsCut_carrot
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(hairproduct) Open(hairproduct) Walk(book) Open(book) Walk(desk) Open(desk) Walk(sundae) LeftGrab(sundae) LeftPutIn(sundae,desk) Close(desk) Walk(carrot) LeftGrab(carrot) Cut(carrot)
+Vital Action Predicates: Walk RightGrab Open LeftGrab LeftPutIn Close Cut
+Vital Objects: kitchenknife hairproduct book desk sundae carrot
+
+0
+Environment:1
+Instruction: 
+Goals: IsOn_cereal_floor & IsIn_rag_kitchencabinet & IsClose_kitchencabinet & IsUnplugged_dishwasher
+Optimal Actions: Walk(cereal) RightGrab(cereal) Walk(floor) RightPut(cereal,floor) Walk(rag) RightGrab(rag) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(rag,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab RightPut Open RightPutIn Close
+Vital Objects: cereal floor rag kitchencabinet
+
+1
+Environment:1
+Instruction: 
+Goals: IsOn_barsoap_oventray & IsIn_box_kitchencabinet & IsClose_kitchencabinet
+Optimal Actions: Walk(barsoap) RightGrab(barsoap) Walk(oventray) RightPut(barsoap,oventray) Walk(box) RightGrab(box) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(box,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab RightPut Open RightPutIn Close
+Vital Objects: barsoap oventray box kitchencabinet
+
+2
+Environment:1
+Instruction: 
+Goals: IsIn_apple_kitchencabinet & IsClose_kitchencabinet & IsCut_poundcake & IsUnplugged_fridge
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(kitchencabinet) Open(kitchencabinet) Walk(apple) LeftGrab(apple) LeftPutIn(apple,kitchencabinet) Close(kitchencabinet) Walk(poundcake) LeftGrab(poundcake) Cut(poundcake)
+Vital Action Predicates: Walk RightGrab Open LeftGrab LeftPutIn Close Cut
+Vital Objects: kitchenknife kitchencabinet apple poundcake
+
+3
+Environment:1
+Instruction: 
+Goals: IsSwitchedOff_printer & IsIn_wallpictureframe_kitchencabinet & IsClose_kitchencabinet & IsUnplugged_lightswitch
+Optimal Actions: Walk(wallpictureframe) RightGrab(wallpictureframe) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(wallpictureframe,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab Open RightPutIn Close
+Vital Objects: wallpictureframe kitchencabinet
+
+4
+Environment:1
+Instruction: 
+Goals: IsClean_sink & IsPlugged_toaster & IsSwitchedOn_toaster & IsOn_chips_radio
+Optimal Actions: Walk(chips) LeftGrab(chips) Walk(rag) RightGrab(rag) Walk(radio) LeftPut(chips,radio) Walk(sink) Wipe(sink) Walk(toaster) PlugIn(toaster) SwitchOn(toaster)
+Vital Action Predicates: Walk LeftGrab RightGrab LeftPut Wipe PlugIn SwitchOn
+Vital Objects: chips rag radio sink toaster
+
+5
+Environment:1
+Instruction: 
+Goals: IsOn_clothespile_bathroomcabinet & IsOn_wine_boardgame
+Optimal Actions: Walk(wine) LeftGrab(wine) Walk(clothespile) RightGrab(clothespile) Walk(bathroomcabinet) RightPut(clothespile,bathroomcabinet) Walk(boardgame) LeftPut(wine,boardgame)
+Vital Action Predicates: Walk LeftGrab RightGrab RightPut LeftPut
+Vital Objects: wine clothespile bathroomcabinet boardgame
+
+6
+Environment:1
+Instruction: 
+Goals: IsCut_carrot & IsClean_mousemat & IsOn_pear_coffeetable
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(carrot) LeftGrab(carrot) Walk(mousemat) Wipe(mousemat) RightPut(rag,mousemat) Walk(pear) RightGrab(pear) Walk(coffeetable) RightPut(pear,coffeetable) Walk(kitchenknife) RightGrab(kitchenknife) Cut(carrot)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut Cut
+Vital Objects: rag carrot mousemat pear coffeetable kitchenknife
+
+7
+Environment:1
+Instruction: 
+Goals: IsOn_mincedmeat_mousemat & IsSwitchedOff_cellphone & IsSwitchedOff_printer
+Optimal Actions: Walk(mincedmeat) LeftGrab(mincedmeat) Walk(mousemat) LeftPut(mincedmeat,mousemat)
+Vital Action Predicates: Walk LeftGrab LeftPut
+Vital Objects: mincedmeat mousemat
+
+8
+Environment:1
+Instruction: 
+Goals: IsPlugged_radio & IsSwitchedOn_radio & IsPlugged_coffeemaker & IsSwitchedOn_coffeemaker & IsIn_mug_coffeemaker & IsClose_coffeemaker
+Optimal Actions: Walk(mug) RightGrab(mug) Walk(coffeemaker) Open(coffeemaker) PlugIn(coffeemaker) Walk(radio) PlugIn(radio) SwitchOn(radio) RightPutIn(mug,coffeemaker) Close(coffeemaker) SwitchOn(coffeemaker)
+Vital Action Predicates: Walk RightGrab Open PlugIn SwitchOn RightPutIn Close
+Vital Objects: mug coffeemaker radio
+
+9
+Environment:1
+Instruction: 
+Goals: IsOn_crackers_radio
+Optimal Actions: Walk(crackers) LeftGrab(crackers) Walk(radio) LeftPut(crackers,radio)
+Vital Action Predicates: Walk LeftGrab LeftPut
+Vital Objects: crackers radio
+
+0
+Environment:1
+Instruction: 
+Goals: IsOn_cereal_floor & IsIn_rag_kitchencabinet & IsClose_kitchencabinet & IsUnplugged_dishwasher
+Optimal Actions: Walk(cereal) RightGrab(cereal) Walk(floor) RightPut(cereal,floor) Walk(rag) RightGrab(rag) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(rag,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab RightPut Open RightPutIn Close
+Vital Objects: cereal floor rag kitchencabinet
+
+1
+Environment:1
+Instruction: 
+Goals: IsOn_barsoap_oventray & IsIn_box_kitchencabinet & IsClose_kitchencabinet
+Optimal Actions: Walk(barsoap) RightGrab(barsoap) Walk(oventray) RightPut(barsoap,oventray) Walk(box) RightGrab(box) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(box,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab RightPut Open RightPutIn Close
+Vital Objects: barsoap oventray box kitchencabinet
+
+2
+Environment:1
+Instruction: 
+Goals: IsIn_apple_kitchencabinet & IsClose_kitchencabinet & IsCut_poundcake & IsUnplugged_fridge
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(kitchencabinet) Open(kitchencabinet) Walk(apple) LeftGrab(apple) LeftPutIn(apple,kitchencabinet) Close(kitchencabinet) Walk(poundcake) LeftGrab(poundcake) Cut(poundcake)
+Vital Action Predicates: Walk RightGrab Open LeftGrab LeftPutIn Close Cut
+Vital Objects: kitchenknife kitchencabinet apple poundcake
+
+3
+Environment:1
+Instruction: 
+Goals: IsSwitchedOff_printer & IsIn_wallpictureframe_kitchencabinet & IsClose_kitchencabinet & IsUnplugged_lightswitch
+Optimal Actions: Walk(wallpictureframe) RightGrab(wallpictureframe) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(wallpictureframe,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab Open RightPutIn Close
+Vital Objects: wallpictureframe kitchencabinet
+
+4
+Environment:1
+Instruction: 
+Goals: IsClean_sink & IsPlugged_toaster & IsSwitchedOn_toaster & IsOn_chips_radio
+Optimal Actions: Walk(chips) LeftGrab(chips) Walk(rag) RightGrab(rag) Walk(radio) LeftPut(chips,radio) Walk(sink) Wipe(sink) Walk(toaster) PlugIn(toaster) SwitchOn(toaster)
+Vital Action Predicates: Walk LeftGrab RightGrab LeftPut Wipe PlugIn SwitchOn
+Vital Objects: chips rag radio sink toaster
+
+5
+Environment:1
+Instruction: 
+Goals: IsOn_clothespile_bathroomcabinet & IsOn_wine_boardgame
+Optimal Actions: Walk(wine) LeftGrab(wine) Walk(clothespile) RightGrab(clothespile) Walk(bathroomcabinet) RightPut(clothespile,bathroomcabinet) Walk(boardgame) LeftPut(wine,boardgame)
+Vital Action Predicates: Walk LeftGrab RightGrab RightPut LeftPut
+Vital Objects: wine clothespile bathroomcabinet boardgame
+
+6
+Environment:1
+Instruction: 
+Goals: IsCut_carrot & IsClean_mousemat & IsOn_pear_coffeetable
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(carrot) LeftGrab(carrot) Walk(mousemat) Wipe(mousemat) RightPut(rag,mousemat) Walk(pear) RightGrab(pear) Walk(coffeetable) RightPut(pear,coffeetable) Walk(kitchenknife) RightGrab(kitchenknife) Cut(carrot)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut Cut
+Vital Objects: rag carrot mousemat pear coffeetable kitchenknife
+
+7
+Environment:1
+Instruction: 
+Goals: IsOn_mincedmeat_mousemat & IsSwitchedOff_cellphone & IsSwitchedOff_printer
+Optimal Actions: Walk(mincedmeat) LeftGrab(mincedmeat) Walk(mousemat) LeftPut(mincedmeat,mousemat)
+Vital Action Predicates: Walk LeftGrab LeftPut
+Vital Objects: mincedmeat mousemat
+
+8
+Environment:1
+Instruction: 
+Goals: IsPlugged_radio & IsSwitchedOn_radio & IsPlugged_coffeemaker & IsSwitchedOn_coffeemaker & IsIn_mug_coffeemaker & IsClose_coffeemaker
+Optimal Actions: Walk(mug) RightGrab(mug) Walk(coffeemaker) Open(coffeemaker) PlugIn(coffeemaker) Walk(radio) PlugIn(radio) SwitchOn(radio) RightPutIn(mug,coffeemaker) Close(coffeemaker) SwitchOn(coffeemaker)
+Vital Action Predicates: Walk RightGrab Open PlugIn SwitchOn RightPutIn Close
+Vital Objects: mug coffeemaker radio
+
+9
+Environment:1
+Instruction: 
+Goals: IsOn_crackers_radio
+Optimal Actions: Walk(crackers) LeftGrab(crackers) Walk(radio) LeftPut(crackers,radio)
+Vital Action Predicates: Walk LeftGrab LeftPut
+Vital Objects: crackers radio
+
+10
+Environment:1
+Instruction: 
+Goals: IsOpen_magazine & IsIn_wallpictureframe_kitchencabinet & IsClose_kitchencabinet & IsClean_tvstand
+Optimal Actions: Walk(wallpictureframe) RightGrab(wallpictureframe) Walk(rag) LeftGrab(rag) Walk(tvstand) Wipe(tvstand) LeftPut(rag,tvstand) Walk(magazine) Open(magazine) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(wallpictureframe,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut Open RightPutIn Close
+Vital Objects: wallpictureframe rag tvstand magazine kitchencabinet
+
+11
+Environment:1
+Instruction: 
+Goals: IsCut_cutlets & IsClose_printer & IsIn_pillow_sink
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(pillow) LeftGrab(pillow) Walk(sink) LeftPutIn(pillow,sink) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab LeftGrab LeftPutIn Cut
+Vital Objects: kitchenknife pillow sink cutlets
+
+12
+Environment:1
+Instruction: 
+Goals: IsOn_chicken_bookshelf & IsPlugged_microwave & IsClean_mousemat
+Optimal Actions: Walk(chicken) RightGrab(chicken) Walk(bookshelf) RightPut(chicken,bookshelf) Walk(rag) RightGrab(rag) Walk(mousemat) Wipe(mousemat) Walk(microwave) PlugIn(microwave)
+Vital Action Predicates: Walk RightGrab RightPut Wipe PlugIn
+Vital Objects: chicken bookshelf rag mousemat microwave
+
+13
+Environment:1
+Instruction: 
+Goals: IsIn_wineglass_box & IsClose_box & IsClean_dishbowl
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(dishbowl) Wipe(dishbowl) Walk(box) Open(box) Walk(wineglass) LeftGrab(wineglass) LeftPutIn(wineglass,box) Close(box)
+Vital Action Predicates: Walk RightGrab Wipe Open LeftGrab LeftPutIn Close
+Vital Objects: rag dishbowl box wineglass
+
+14
+Environment:1
+Instruction: 
+Goals: IsPlugged_microwave & IsClean_papertowel
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(papertowel) Wipe(papertowel) Walk(microwave) PlugIn(microwave)
+Vital Action Predicates: Walk RightGrab Wipe PlugIn
+Vital Objects: rag papertowel microwave
+
+15
+Environment:1
+Instruction: 
+Goals: IsCut_pie & IsClean_kitchencounter
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(pie) LeftGrab(pie) Walk(kitchencounter) Wipe(kitchencounter) RightPut(rag,kitchencounter) Walk(kitchenknife) RightGrab(kitchenknife) Cut(pie)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut Cut
+Vital Objects: rag pie kitchencounter kitchenknife
+
+16
+Environment:1
+Instruction: 
+Goals: IsOn_folder_bench & IsCut_cutlets
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(folder) LeftGrab(folder) Walk(bench) LeftPut(folder,bench) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab LeftGrab LeftPut Cut
+Vital Objects: kitchenknife folder bench cutlets
+
+17
+Environment:1
+Instruction: 
+Goals: IsSwitchedOff_clock & IsCut_lime & IsSwitchedOff_faucet
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(lime) LeftGrab(lime) Cut(lime)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut
+Vital Objects: kitchenknife lime
+
+18
+Environment:1
+Instruction: 
+Goals: IsIn_salmon_fridge & IsClose_fridge & IsPlugged_wallphone & IsSwitchedOn_wallphone & IsCut_carrot
+Optimal Actions: Walk(salmon) RightGrab(salmon) Walk(fridge) PlugIn(fridge) Open(fridge) RightPutIn(salmon,fridge) Walk(kitchenknife) RightGrab(kitchenknife) Close(fridge) Walk(wallphone) PlugIn(wallphone) SwitchOn(wallphone) Walk(carrot) LeftGrab(carrot) Cut(carrot)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn Close SwitchOn LeftGrab Cut
+Vital Objects: salmon fridge kitchenknife wallphone carrot
+
+19
+Environment:1
+Instruction: 
+Goals: IsOn_kitchenknife_rug & IsClean_fridge & IsIn_breadslice_oven & IsClose_oven
+Optimal Actions: Walk(rag) LeftGrab(rag) Walk(kitchenknife) RightGrab(kitchenknife) Walk(fridge) Wipe(fridge) Walk(rug) LeftPut(rag,rug) RightPut(kitchenknife,rug) Walk(breadslice) RightGrab(breadslice) Walk(oven) Open(oven) PlugIn(oven) RightPutIn(breadslice,oven) Close(oven)
+Vital Action Predicates: Walk LeftGrab RightGrab Wipe LeftPut RightPut Open PlugIn RightPutIn Close
+Vital Objects: rag kitchenknife fridge rug breadslice oven
+
+20
+Environment:1
+Instruction: 
+Goals: IsCut_plum & IsCut_bananas & IsIn_carrot_fridge & IsClose_fridge
+Optimal Actions: Walk(carrot) RightGrab(carrot) Walk(fridge) PlugIn(fridge) Open(fridge) RightPutIn(carrot,fridge) Walk(bananas) LeftGrab(bananas) Walk(kitchenknife) RightGrab(kitchenknife) Cut(bananas) LeftPutIn(bananas,fridge) Close(fridge) Walk(plum) LeftGrab(plum) Cut(plum)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn LeftGrab Cut LeftPutIn Close
+Vital Objects: carrot fridge bananas kitchenknife plum
+
+21
+Environment:1
+Instruction: 
+Goals: IsIn_carrot_bookshelf & IsIn_cereal_box & IsClose_box & IsClean_curtains
+Optimal Actions: Walk(carrot) RightGrab(carrot) Walk(rag) LeftGrab(rag) Walk(curtains) Wipe(curtains) Walk(bookshelf) LeftPut(rag,bookshelf) RightPutIn(carrot,bookshelf) Walk(cereal) RightGrab(cereal) Walk(box) Open(box) RightPutIn(cereal,box) Close(box)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut RightPutIn Open Close
+Vital Objects: carrot rag curtains bookshelf cereal box
+
+22
+Environment:1
+Instruction: 
+Goals: IsClean_keyboard & IsIn_whippedcream_kitchencabinet & IsClose_kitchencabinet & IsOn_fryingpan_kitchencounter
+Optimal Actions: Walk(fryingpan) RightGrab(fryingpan) Walk(rag) LeftGrab(rag) Walk(keyboard) Wipe(keyboard) Walk(kitchencounter) RightPut(fryingpan,kitchencounter) Walk(whippedcream) RightGrab(whippedcream) LeftPut(rag,kitchencounter) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(whippedcream,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut LeftPut Open RightPutIn Close
+Vital Objects: fryingpan rag keyboard kitchencounter whippedcream kitchencabinet
+
+23
+Environment:1
+Instruction: 
+Goals: IsCut_pie & IsIn_towel_kitchencabinet & IsClose_kitchencabinet & IsClean_closet
+Optimal Actions: Walk(towel) RightGrab(towel) Walk(rag) LeftGrab(rag) Walk(closet) Wipe(closet) Walk(kitchencabinet) LeftPut(rag,kitchencabinet) Open(kitchencabinet) RightPutIn(towel,kitchencabinet) Walk(kitchenknife) RightGrab(kitchenknife) Close(kitchencabinet) Walk(pie) LeftGrab(pie) Cut(pie)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut Open RightPutIn Close Cut
+Vital Objects: towel rag closet kitchencabinet kitchenknife pie
+
+24
+Environment:1
+Instruction: 
+Goals: IsClean_chicken & IsPlugged_microwave & IsSwitchedOn_microwave & IsCut_apple
+Optimal Actions: Walk(chicken) RightGrab(chicken) Walk(faucet) SwitchOn(faucet) Wash(chicken) Walk(microwave) Open(microwave) PlugIn(microwave) RightPutIn(chicken,microwave) Close(microwave) Walk(kitchenknife) RightGrab(kitchenknife) SwitchOn(microwave) Walk(apple) LeftGrab(apple) Cut(apple)
+Vital Action Predicates: Walk RightGrab SwitchOn Wash Open PlugIn RightPutIn Close LeftGrab Cut
+Vital Objects: chicken faucet microwave kitchenknife apple
+
+25
+Environment:1
+Instruction: 
+Goals: IsOn_sundae_coffeetable & IsIn_candle_kitchencabinet & IsClose_kitchencabinet & IsClean_sink
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(sundae) LeftGrab(sundae) Walk(sink) Wipe(sink) Walk(coffeetable) RightPut(rag,coffeetable) Walk(candle) RightGrab(candle) LeftPut(sundae,coffeetable) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(candle,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut LeftPut Open RightPutIn Close
+Vital Objects: rag sundae sink coffeetable candle kitchencabinet
+
+26
+Environment:1
+Instruction: 
+Goals: IsCut_bellpepper & IsCut_apple & IsClean_garbagecan
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(garbagecan) Open(garbagecan) Wipe(garbagecan) RightPutIn(rag,garbagecan) Walk(apple) LeftGrab(apple) Walk(kitchenknife) RightGrab(kitchenknife) Cut(apple) LeftPutIn(apple,garbagecan) Walk(bellpepper) LeftGrab(bellpepper) Cut(bellpepper)
+Vital Action Predicates: Walk RightGrab Open Wipe RightPutIn LeftGrab Cut LeftPutIn
+Vital Objects: rag garbagecan apple kitchenknife bellpepper
+
+27
+Environment:1
+Instruction: 
+Goals: IsCut_peach & IsPlugged_oven & IsSwitchedOn_oven & IsClean_dishwasher
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(dishwasher) Wipe(dishwasher) Walk(oven) Open(oven) PlugIn(oven) RightPutIn(rag,oven) Walk(peach) LeftGrab(peach) Walk(kitchenknife) RightGrab(kitchenknife) Cut(peach) LeftPutIn(peach,oven) Close(oven) SwitchOn(oven)
+Vital Action Predicates: Walk RightGrab Wipe Open PlugIn RightPutIn LeftGrab Cut LeftPutIn Close SwitchOn
+Vital Objects: rag dishwasher oven peach kitchenknife
+
+28
+Environment:1
+Instruction: 
+Goals: IsOn_candybar_radio & IsIn_barsoap_nightstand & IsClose_nightstand & IsClean_lightswitch
+Optimal Actions: Walk(candybar) RightGrab(candybar) Walk(rag) LeftGrab(rag) Walk(lightswitch) Wipe(lightswitch) Walk(radio) RightPut(candybar,radio) Walk(barsoap) RightGrab(barsoap) LeftPut(rag,radio) Walk(nightstand) Open(nightstand) RightPutIn(barsoap,nightstand) Close(nightstand)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut LeftPut Open RightPutIn Close
+Vital Objects: candybar rag lightswitch radio barsoap nightstand
+
+29
+Environment:1
+Instruction: 
+Goals: IsIn_clothespile_washingmachine & IsClose_washingmachine & IsPlugged_cellphone & IsSwitchedOn_cellphone & IsCut_bananas
+Optimal Actions: Walk(clothespile) RightGrab(clothespile) Walk(washingmachine) PlugIn(washingmachine) Open(washingmachine) RightPutIn(clothespile,washingmachine) Walk(kitchenknife) RightGrab(kitchenknife) Close(washingmachine) Walk(cellphone) PlugIn(cellphone) SwitchOn(cellphone) Walk(bananas) LeftGrab(bananas) Cut(bananas)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn Close SwitchOn LeftGrab Cut
+Vital Objects: clothespile washingmachine kitchenknife cellphone bananas
+
+30
+Environment:1
+Instruction: 
+Goals: IsPlugged_washingmachine & IsCut_lime & IsIn_radio_box & IsClose_box
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(lime) LeftGrab(lime) Cut(lime) Walk(radio) LeftPut(lime,radio) RightPut(kitchenknife,radio) RightGrab(radio) Walk(washingmachine) PlugIn(washingmachine) Walk(box) Open(box) RightPutIn(radio,box) Close(box)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut LeftPut RightPut PlugIn Open RightPutIn Close
+Vital Objects: kitchenknife lime radio washingmachine box
+
+31
+Environment:1
+Instruction: 
+Goals: IsIn_milkshake_coffeemaker & IsClose_coffeemaker & IsClean_carrot & IsClean_crackers
+Optimal Actions: Walk(coffeemaker) Open(coffeemaker) PlugIn(coffeemaker) Walk(rag) LeftGrab(rag) Walk(milkshake) RightGrab(milkshake) Walk(crackers) Wipe(crackers) RightPutIn(milkshake,coffeemaker) Walk(carrot) RightGrab(carrot) LeftPutIn(rag,coffeemaker) Close(coffeemaker) Walk(faucet) SwitchOn(faucet) Wash(carrot)
+Vital Action Predicates: Walk Open PlugIn LeftGrab RightGrab Wipe RightPutIn LeftPutIn Close SwitchOn Wash
+Vital Objects: coffeemaker rag milkshake crackers carrot faucet
+
+32
+Environment:1
+Instruction: 
+Goals: IsIn_chips_box & IsClose_box & IsCut_carrot & IsCut_apple
+Optimal Actions: Walk(chips) RightGrab(chips) Walk(box) Open(box) RightPutIn(chips,box) Walk(apple) LeftGrab(apple) Walk(kitchenknife) RightGrab(kitchenknife) Cut(apple) LeftPutIn(apple,box) Close(box) Walk(carrot) LeftGrab(carrot) Cut(carrot)
+Vital Action Predicates: Walk RightGrab Open RightPutIn LeftGrab Cut LeftPutIn Close
+Vital Objects: chips box apple kitchenknife carrot
+
+33
+Environment:1
+Instruction: 
+Goals: IsCut_cutlets & IsPlugged_coffeemaker & IsClean_hairproduct & IsSwitchedOn_computer
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(computer) SwitchOn(computer) Walk(hairproduct) Wipe(hairproduct) Walk(coffeemaker) Open(coffeemaker) PlugIn(coffeemaker) RightPutIn(rag,coffeemaker) Walk(kitchenknife) RightGrab(kitchenknife) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab SwitchOn Wipe Open PlugIn RightPutIn LeftGrab Cut
+Vital Objects: rag computer hairproduct coffeemaker kitchenknife cutlets
+
+34
+Environment:1
+Instruction: 
+Goals: IsPlugged_mouse & IsIn_pillow_desk & IsClose_desk & IsOpen_curtains & IsClean_towel
+Optimal Actions: Walk(pillow) RightGrab(pillow) Walk(curtains) Open(curtains) Walk(mouse) PlugIn(mouse) Walk(rag) LeftGrab(rag) Walk(towel) Wipe(towel) Walk(desk) LeftPut(rag,desk) Open(desk) RightPutIn(pillow,desk) Close(desk)
+Vital Action Predicates: Walk RightGrab Open PlugIn LeftGrab Wipe LeftPut RightPutIn Close
+Vital Objects: pillow curtains mouse rag towel desk
+
+35
+Environment:1
+Instruction: 
+Goals: IsCut_apple & IsCut_peach & IsIn_plum_fryingpan & IsOpen_magazine
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(peach) LeftGrab(peach) Cut(peach) Walk(fryingpan) LeftPut(peach,fryingpan) Walk(plum) LeftGrab(plum) LeftPutIn(plum,fryingpan) Walk(magazine) Open(magazine) Walk(apple) LeftGrab(apple) Cut(apple)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut LeftPut LeftPutIn Open
+Vital Objects: kitchenknife peach fryingpan plum magazine apple
+
+36
+Environment:1
+Instruction: 
+Goals: IsOn_mincedmeat_tvstand & IsCut_pear & IsClean_toothbrush & IsSwitchedOn_faucet
+Optimal Actions: Walk(faucet) SwitchOn(faucet) Walk(mincedmeat) RightGrab(mincedmeat) Walk(rag) LeftGrab(rag) Walk(toothbrush) Wipe(toothbrush) Walk(tvstand) RightPut(mincedmeat,tvstand) Walk(kitchenknife) RightGrab(kitchenknife) LeftPut(rag,tvstand) Walk(pear) LeftGrab(pear) Cut(pear)
+Vital Action Predicates: Walk SwitchOn RightGrab LeftGrab Wipe RightPut LeftPut Cut
+Vital Objects: faucet mincedmeat rag toothbrush tvstand kitchenknife pear
+
+37
+Environment:1
+Instruction: 
+Goals: IsClean_toaster & IsPlugged_coffeemaker & IsIn_papertowel_bathroomcabinet & IsClose_bathroomcabinet & IsSwitchedOn_stove
+Optimal Actions: Walk(coffeemaker) PlugIn(coffeemaker) Walk(rag) LeftGrab(rag) Walk(papertowel) RightGrab(papertowel) Walk(toaster) Wipe(toaster) Walk(stove) LeftPut(rag,stove) SwitchOn(stove) Walk(bathroomcabinet) Open(bathroomcabinet) RightPutIn(papertowel,bathroomcabinet) Close(bathroomcabinet)
+Vital Action Predicates: Walk PlugIn LeftGrab RightGrab Wipe LeftPut SwitchOn Open RightPutIn Close
+Vital Objects: coffeemaker rag papertowel toaster stove bathroomcabinet
+
+38
+Environment:1
+Instruction: 
+Goals: IsOn_kitchenknife_kitchencounter & IsCut_apple & IsCut_bananas & IsOpen_hairproduct & IsPlugged_printer
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(bananas) LeftGrab(bananas) Cut(bananas) Walk(kitchencounter) LeftPut(bananas,kitchencounter) RightPut(kitchenknife,kitchencounter) Walk(hairproduct) Open(hairproduct) Walk(printer) PlugIn(printer) Walk(apple) LeftGrab(apple) Cut(apple)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut LeftPut RightPut Open PlugIn
+Vital Objects: kitchenknife bananas kitchencounter hairproduct printer apple
+
+39
+Environment:1
+Instruction: 
+Goals: IsCut_bellpepper & IsCut_breadslice & IsPlugged_radio & IsOn_plate_kitchencabinet
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(breadslice) LeftGrab(breadslice) Cut(breadslice) Walk(plate) LeftPut(breadslice,plate) LeftGrab(plate) Walk(kitchencabinet) LeftPut(plate,kitchencabinet) Walk(radio) PlugIn(radio) Walk(bellpepper) LeftGrab(bellpepper) Cut(bellpepper)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut LeftPut PlugIn
+Vital Objects: kitchenknife breadslice plate kitchencabinet radio bellpepper
+
+41
+Environment:1
+Instruction: 
+Goals: IsClean_bench & IsCut_bananas & IsIn_carrot_fridge & IsClose_fridge
+Optimal Actions: Walk(carrot) RightGrab(carrot) Walk(rag) LeftGrab(rag) Walk(bench) Wipe(bench) LeftPut(rag,bench) Walk(fridge) PlugIn(fridge) Open(fridge) RightPutIn(carrot,fridge) Walk(kitchenknife) RightGrab(kitchenknife) Close(fridge) Walk(bananas) LeftGrab(bananas) Cut(bananas)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut PlugIn Open RightPutIn Close Cut
+Vital Objects: carrot rag bench fridge kitchenknife bananas
+
+43
+Environment:1
+Instruction: 
+Goals: IsClean_clothespile & IsSwitchedOn_wallphone & IsPlugged_wallphone & IsSwitchedOn_toaster & IsPlugged_toaster & IsCut_peach
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(wallphone) PlugIn(wallphone) SwitchOn(wallphone) Walk(clothespile) Wipe(clothespile) Walk(toaster) PlugIn(toaster) SwitchOn(toaster) Walk(peach) LeftGrab(peach) RightPutIn(rag,toaster) Walk(kitchenknife) RightGrab(kitchenknife) Cut(peach)
+Vital Action Predicates: Walk RightGrab PlugIn SwitchOn Wipe LeftGrab RightPutIn Cut
+Vital Objects: rag wallphone clothespile toaster peach kitchenknife
+
+45
+Environment:1
+Instruction: 
+Goals: IsOpen_curtains & IsSwitchedOn_printer & IsPlugged_printer & IsCut_bananas & IsOpen_curtains & IsClean_kitchentable
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(rag) LeftGrab(rag) Walk(kitchentable) Wipe(kitchentable) LeftPut(rag,kitchentable) Walk(printer) PlugIn(printer) SwitchOn(printer) Walk(curtains) Open(curtains) Walk(bananas) LeftGrab(bananas) Cut(bananas)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut PlugIn SwitchOn Open Cut
+Vital Objects: kitchenknife rag kitchentable printer curtains bananas
+
+47
+Environment:1
+Instruction: 
+Goals: IsOn_toiletpaper_bed & IsCut_apple & IsOpen_magazine & IsOn_pillow_radio & IsPlugged_washingmachine
+Optimal Actions: Walk(pillow) RightGrab(pillow) Walk(toiletpaper) LeftGrab(toiletpaper) Walk(bed) LeftPut(toiletpaper,bed) Walk(radio) RightPut(pillow,radio) Walk(kitchenknife) RightGrab(kitchenknife) Walk(magazine) Open(magazine) Walk(washingmachine) PlugIn(washingmachine) Walk(apple) LeftGrab(apple) Cut(apple)
+Vital Action Predicates: Walk RightGrab LeftGrab LeftPut RightPut Open PlugIn Cut
+Vital Objects: pillow toiletpaper bed radio kitchenknife magazine washingmachine apple
+
+51
+Environment:1
+Instruction: 
+Goals: IsCut_cutlets & IsIn_book_desk & IsClose_desk & IsCut_bellpepper
+Optimal Actions: Walk(book) RightGrab(book) Walk(desk) Open(desk) RightPutIn(book,desk) Walk(bellpepper) LeftGrab(bellpepper) Walk(kitchenknife) RightGrab(kitchenknife) Cut(bellpepper) LeftPut(bellpepper,desk) Close(desk) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab Open RightPutIn LeftGrab Cut LeftPut Close
+Vital Objects: book desk bellpepper kitchenknife cutlets
+
+52
+Environment:1
+Instruction: 
+Goals: IsCut_chicken & IsIn_cuttingboard_garbagecan & IsClose_garbagecan & IsPlugged_coffeemaker
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(chicken) LeftGrab(chicken) Cut(chicken) Walk(cuttingboard) LeftPut(chicken,cuttingboard) RightPut(kitchenknife,cuttingboard) RightGrab(cuttingboard) Walk(coffeemaker) PlugIn(coffeemaker) Walk(garbagecan) Open(garbagecan) RightPutIn(cuttingboard,garbagecan) Close(garbagecan)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut LeftPut RightPut PlugIn Open RightPutIn Close
+Vital Objects: kitchenknife chicken cuttingboard coffeemaker garbagecan
+
+53
+Environment:1
+Instruction: 
+Goals: IsClean_door & IsIn_brush_toilet & IsClose_toilet & IsCut_cutlets
+Optimal Actions: Walk(brush) RightGrab(brush) Walk(toilet) Open(toilet) RightPutIn(brush,toilet) Walk(rag) RightGrab(rag) Walk(kitchenknife) LeftGrab(kitchenknife) Walk(door) Wipe(door) LeftPutIn(kitchenknife,toilet) Close(toilet) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab Open RightPutIn LeftGrab Wipe LeftPutIn Close Cut
+Vital Objects: brush toilet rag kitchenknife door cutlets
+
+54
+Environment:1
+Instruction: 
+Goals: IsPlugged_microwave & IsClean_toothbrush & IsPlugged_mouse & IsIn_paper_kitchencabinet & IsClose_kitchencabinet
+Optimal Actions: Walk(paper) RightGrab(paper) Walk(mouse) PlugIn(mouse) Walk(microwave) PlugIn(microwave) Walk(rag) LeftGrab(rag) Walk(toothbrush) Wipe(toothbrush) Walk(kitchencabinet) LeftPut(rag,kitchencabinet) Open(kitchencabinet) RightPutIn(paper,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab PlugIn LeftGrab Wipe LeftPut Open RightPutIn Close
+Vital Objects: paper mouse microwave rag toothbrush kitchencabinet
+
+55
+Environment:1
+Instruction: 
+Goals: IsClean_papertowel & IsClean_printer & IsOpen_curtains & IsIn_dishbowl_cabinet & IsClose_cabinet
+Optimal Actions: Walk(dishbowl) RightGrab(dishbowl) Walk(curtains) Open(curtains) Walk(rag) LeftGrab(rag) Walk(printer) Wipe(printer) Walk(papertowel) Wipe(papertowel) Walk(cabinet) LeftPut(rag,cabinet) Open(cabinet) RightPutIn(dishbowl,cabinet) Close(cabinet)
+Vital Action Predicates: Walk RightGrab Open LeftGrab Wipe LeftPut RightPutIn Close
+Vital Objects: dishbowl curtains rag printer papertowel cabinet
+
+56
+Environment:1
+Instruction: 
+Goals: IsPlugged_printer & IsOpen_window & IsCut_poundcake & IsSwitchedOn_stove & IsOn_alcohol_coffeetable
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(stove) SwitchOn(stove) Walk(alcohol) LeftGrab(alcohol) Walk(coffeetable) LeftPut(alcohol,coffeetable) Walk(window) Open(window) Walk(printer) PlugIn(printer) Walk(poundcake) LeftGrab(poundcake) Cut(poundcake)
+Vital Action Predicates: Walk RightGrab SwitchOn LeftGrab LeftPut Open PlugIn Cut
+Vital Objects: kitchenknife stove alcohol coffeetable window printer poundcake
+
+58
+Environment:1
+Instruction: 
+Goals: IsClean_bellpepper & IsCut_pear & IsOn_wallphone_cuttingboard & IsOpen_hairproduct
+Optimal Actions: Walk(wallphone) RightGrab(wallphone) Walk(rag) LeftGrab(rag) Walk(bellpepper) Wipe(bellpepper) Walk(cuttingboard) LeftPut(rag,cuttingboard) RightPut(wallphone,cuttingboard) Walk(kitchenknife) RightGrab(kitchenknife) Walk(hairproduct) Open(hairproduct) Walk(pear) LeftGrab(pear) Cut(pear)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut RightPut Open Cut
+Vital Objects: wallphone rag bellpepper cuttingboard kitchenknife hairproduct pear
+
+60
+Environment:1
+Instruction: 
+Goals: IsClean_folder & IsPlugged_toaster & IsOpen_door & IsOpen_hairproduct & IsCut_plum
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(folder) Wipe(folder) Walk(door) Open(door) Walk(hairproduct) Open(hairproduct) Walk(toaster) PlugIn(toaster) RightPutIn(rag,toaster) Walk(kitchenknife) RightGrab(kitchenknife) Walk(plum) LeftGrab(plum) Cut(plum)
+Vital Action Predicates: Walk RightGrab Wipe Open PlugIn RightPutIn LeftGrab Cut
+Vital Objects: rag folder door hairproduct toaster kitchenknife plum
+
+61
+Environment:1
+Instruction: 
+Goals: IsOpen_book & IsIn_sundae_desk & IsClose_desk & IsOpen_hairproduct & IsCut_carrot
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(hairproduct) Open(hairproduct) Walk(book) Open(book) Walk(desk) Open(desk) Walk(sundae) LeftGrab(sundae) LeftPutIn(sundae,desk) Close(desk) Walk(carrot) LeftGrab(carrot) Cut(carrot)
+Vital Action Predicates: Walk RightGrab Open LeftGrab LeftPutIn Close Cut
+Vital Objects: kitchenknife hairproduct book desk sundae carrot
+
+62
+Environment:1
+Instruction: 
+Goals: IsCut_pie & IsPlugged_tv & IsOn_pillow_kitchentable & IsPlugged_lightswitch & IsPlugged_coffeemaker
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(pillow) LeftGrab(pillow) Walk(kitchentable) LeftPut(pillow,kitchentable) Walk(tv) PlugIn(tv) Walk(lightswitch) PlugIn(lightswitch) Walk(coffeemaker) PlugIn(coffeemaker) Walk(pie) LeftGrab(pie) Cut(pie)
+Vital Action Predicates: Walk RightGrab LeftGrab LeftPut PlugIn Cut
+Vital Objects: kitchenknife pillow kitchentable tv lightswitch coffeemaker pie
+
+63
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_lightswitch & IsPlugged_lightswitch & IsOn_bellpepper_mousemat & IsClean_boardgame & IsOn_clothespants_rug
+Optimal Actions: Walk(clothespants) LeftGrab(clothespants) Walk(rag) RightGrab(rag) Walk(rug) LeftPut(clothespants,rug) Walk(bellpepper) LeftGrab(bellpepper) Walk(mousemat) LeftPut(bellpepper,mousemat) Walk(boardgame) Wipe(boardgame) Walk(lightswitch) PlugIn(lightswitch) SwitchOn(lightswitch)
+Vital Action Predicates: Walk LeftGrab RightGrab LeftPut Wipe PlugIn SwitchOn
+Vital Objects: clothespants rag rug bellpepper mousemat boardgame lightswitch
+
+64
+Environment:1
+Instruction: 
+Goals: IsOpen_window & IsPlugged_dishwasher & IsOpen_hairproduct & IsClean_kitchentable & IsCut_pancake
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(rag) LeftGrab(rag) Walk(kitchentable) Wipe(kitchentable) LeftPut(rag,kitchentable) Walk(hairproduct) Open(hairproduct) Walk(window) Open(window) Walk(dishwasher) PlugIn(dishwasher) Walk(pancake) LeftGrab(pancake) Cut(pancake)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut Open PlugIn Cut
+Vital Objects: kitchenknife rag kitchentable hairproduct window dishwasher pancake
+
+65
+Environment:1
+Instruction: 
+Goals: IsOn_pear_sofa & IsSwitchedOn_stove & IsIn_rag_nightstand & IsClose_nightstand & IsOn_candybar_chair
+Optimal Actions: Walk(candybar) RightGrab(candybar) Walk(stove) SwitchOn(stove) Walk(pear) LeftGrab(pear) Walk(sofa) LeftPut(pear,sofa) Walk(chair) RightPut(candybar,chair) Walk(rag) RightGrab(rag) Walk(nightstand) Open(nightstand) RightPutIn(rag,nightstand) Close(nightstand)
+Vital Action Predicates: Walk RightGrab SwitchOn LeftGrab LeftPut RightPut Open RightPutIn Close
+Vital Objects: candybar stove pear sofa chair rag nightstand
+
+66
+Environment:1
+Instruction: 
+Goals: IsCut_pancake & IsOn_towel_tvstand & IsIn_radio_kitchencabinet & IsClose_kitchencabinet
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(towel) LeftGrab(towel) Walk(tvstand) LeftPut(towel,tvstand) Walk(pancake) LeftGrab(pancake) Cut(pancake) Walk(radio) RightPut(kitchenknife,radio) RightGrab(radio) LeftPut(pancake,tvstand) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(radio,kitchencabinet) Close(kitchencabinet)
+Vital Action Predicates: Walk RightGrab LeftGrab LeftPut Cut RightPut Open RightPutIn Close
+Vital Objects: kitchenknife towel tvstand pancake radio kitchencabinet
+
+67
+Environment:1
+Instruction: 
+Goals: IsOpen_window & IsIn_clothespants_washingmachine & IsClose_washingmachine & IsOpen_magazine & IsCut_chicken
+Optimal Actions: Walk(clothespants) RightGrab(clothespants) Walk(magazine) Open(magazine) Walk(window) Open(window) Walk(washingmachine) PlugIn(washingmachine) Open(washingmachine) RightPutIn(clothespants,washingmachine) Walk(kitchenknife) RightGrab(kitchenknife) Close(washingmachine) Walk(chicken) LeftGrab(chicken) Cut(chicken)
+Vital Action Predicates: Walk RightGrab Open PlugIn RightPutIn Close LeftGrab Cut
+Vital Objects: clothespants magazine window washingmachine kitchenknife chicken
+
+68
+Environment:1
+Instruction: 
+Goals: IsOpen_magazine & IsCut_peach & IsIn_cupcake_box & IsClose_box & IsClean_coffeetable
+Optimal Actions: Walk(magazine) Open(magazine) Walk(box) Open(box) Walk(cupcake) RightGrab(cupcake) RightPutIn(cupcake,box) Close(box) Walk(rag) LeftGrab(rag) Walk(coffeetable) Wipe(coffeetable) LeftPut(rag,coffeetable) Walk(peach) LeftGrab(peach) Walk(kitchenknife) RightGrab(kitchenknife) Cut(peach)
+Vital Action Predicates: Walk Open RightGrab RightPutIn Close LeftGrab Wipe LeftPut Cut
+Vital Objects: magazine box cupcake rag coffeetable peach kitchenknife
+
+69
+Environment:1
+Instruction: 
+Goals: IsCut_pear & IsClean_barsoap & IsPlugged_wallphone & IsOpen_curtains & IsOn_kitchenknife_bathroomcabinet
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(kitchenknife) LeftGrab(kitchenknife) Walk(bathroomcabinet) LeftPut(kitchenknife,bathroomcabinet) Walk(barsoap) Wipe(barsoap) Walk(curtains) Open(curtains) Walk(wallphone) PlugIn(wallphone) Walk(pear) LeftGrab(pear) Cut(pear)
+Vital Action Predicates: Walk RightGrab LeftGrab LeftPut Wipe Open PlugIn Cut
+Vital Objects: rag kitchenknife bathroomcabinet barsoap curtains wallphone pear
+
+71
+Environment:1
+Instruction: 
+Goals: IsOpen_magazine & IsIn_wallpictureframe_toilet & IsClose_toilet & IsCut_pancake & IsPlugged_coffeemaker
+Optimal Actions: Walk(wallpictureframe) RightGrab(wallpictureframe) Walk(magazine) Open(magazine) Walk(toilet) Open(toilet) RightPutIn(wallpictureframe,toilet) Walk(kitchenknife) RightGrab(kitchenknife) Close(toilet) Walk(coffeemaker) PlugIn(coffeemaker) Walk(pancake) LeftGrab(pancake) Cut(pancake)
+Vital Action Predicates: Walk RightGrab Open RightPutIn Close PlugIn LeftGrab Cut
+Vital Objects: wallpictureframe magazine toilet kitchenknife coffeemaker pancake
+
+72
+Environment:1
+Instruction: 
+Goals: IsOpen_hairproduct & IsOn_washingsponge_kitchencabinet & IsCut_pancake & IsClean_lightswitch
+Optimal Actions: Walk(washingsponge) RightGrab(washingsponge) Walk(rag) LeftGrab(rag) Walk(lightswitch) Wipe(lightswitch) Walk(kitchencabinet) LeftPut(rag,kitchencabinet) RightPut(washingsponge,kitchencabinet) Walk(kitchenknife) RightGrab(kitchenknife) Walk(hairproduct) Open(hairproduct) Walk(pancake) LeftGrab(pancake) Cut(pancake)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut RightPut Open Cut
+Vital Objects: washingsponge rag lightswitch kitchencabinet kitchenknife hairproduct pancake
+
+73
+Environment:1
+Instruction: 
+Goals: IsCut_cutlets & IsOn_washingsponge_coffeetable & IsPlugged_fridge & IsOn_juice_radio
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(washingsponge) LeftGrab(washingsponge) Walk(coffeetable) LeftPut(washingsponge,coffeetable) Walk(juice) LeftGrab(juice) Walk(radio) LeftPut(juice,radio) Walk(fridge) PlugIn(fridge) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab LeftGrab LeftPut PlugIn Cut
+Vital Objects: kitchenknife washingsponge coffeetable juice radio fridge cutlets
+
+74
+Environment:1
+Instruction: 
+Goals: IsClean_kitchenknife & IsIn_chicken_nightstand & IsClose_nightstand & IsOn_apple_rug
+Optimal Actions: Walk(apple) RightGrab(apple) Walk(rag) LeftGrab(rag) Walk(kitchenknife) Wipe(kitchenknife) Walk(rug) RightPut(apple,rug) Walk(chicken) RightGrab(chicken) LeftPut(rag,rug) Walk(nightstand) Open(nightstand) RightPutIn(chicken,nightstand) Close(nightstand)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe RightPut LeftPut Open RightPutIn Close
+Vital Objects: apple rag kitchenknife rug chicken nightstand
+
+75
+Environment:1
+Instruction: 
+Goals: IsIn_oventray_kitchencabinet & IsClose_bathroomcabinet & IsCut_pancake & IsOn_remotecontrol_stove
+Optimal Actions: Walk(remotecontrol) LeftGrab(remotecontrol) Walk(stove) LeftPut(remotecontrol,stove) Walk(pancake) LeftGrab(pancake) Walk(kitchenknife) RightGrab(kitchenknife) Cut(pancake) Walk(oventray) RightPut(kitchenknife,oventray) RightGrab(oventray) LeftPut(pancake,oventray) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(oventray,kitchencabinet)
+Vital Action Predicates: Walk LeftGrab LeftPut RightGrab Cut RightPut Open RightPutIn
+Vital Objects: remotecontrol stove pancake kitchenknife oventray kitchencabinet
+
+77
+Environment:1
+Instruction: 
+Goals: IsCut_plum & IsSwitchedOn_computer & IsPlugged_coffeemaker & IsIn_paper_nightstand & IsClose_nightstand
+Optimal Actions: Walk(coffeemaker) PlugIn(coffeemaker) Walk(kitchenknife) RightGrab(kitchenknife) Walk(computer) SwitchOn(computer) Walk(nightstand) Open(nightstand) Walk(paper) LeftGrab(paper) LeftPutIn(paper,nightstand) Close(nightstand) Walk(plum) LeftGrab(plum) Cut(plum)
+Vital Action Predicates: Walk PlugIn RightGrab SwitchOn Open LeftGrab LeftPutIn Close Cut
+Vital Objects: coffeemaker kitchenknife computer nightstand paper plum
+
+78
+Environment:1
+Instruction: 
+Goals: IsIn_duster_cabinet & IsClose_cookingpot & IsOpen_magazine & IsOn_cookingpot_bed & IsIn_cookingpot_bathroomcabinet & IsClose_bathroomcabinet
+Optimal Actions: Walk(magazine) Open(magazine) Walk(duster) RightGrab(duster) Walk(cabinet) Open(cabinet) RightPutIn(duster,cabinet) Walk(cookingpot) LeftGrab(cookingpot) RightGrab(cookingpot) Walk(bed) LeftPut(cookingpot,bed) Walk(bathroomcabinet) Open(bathroomcabinet) RightPutIn(cookingpot,bathroomcabinet) Close(bathroomcabinet)
+Vital Action Predicates: Walk Open RightGrab RightPutIn LeftGrab LeftPut Close
+Vital Objects: magazine duster cabinet cookingpot bed bathroomcabinet
+
+79
+Environment:1
+Instruction: 
+Goals: IsOpen_door & IsClean_lime & IsIn_fryingpan_kitchencabinet & IsClose_oven & IsPlugged_tablelamp
+Optimal Actions: Walk(door) Open(door) Walk(tablelamp) PlugIn(tablelamp) Walk(fryingpan) RightGrab(fryingpan) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(fryingpan,kitchencabinet) Walk(lime) RightGrab(lime) Walk(faucet) SwitchOn(faucet) Wash(lime)
+Vital Action Predicates: Walk Open PlugIn RightGrab RightPutIn SwitchOn Wash
+Vital Objects: door tablelamp fryingpan kitchencabinet lime faucet
+
+80
+Environment:1
+Instruction: 
+Goals: IsIn_toiletpaper_garbagecan & IsClose_garbagecan & IsClean_plum & IsClean_candle
+Optimal Actions: Walk(plum) RightGrab(plum) Walk(faucet) SwitchOn(faucet) Wash(plum) Walk(garbagecan) Open(garbagecan) Walk(toiletpaper) LeftGrab(toiletpaper) LeftPutIn(toiletpaper,garbagecan) Close(garbagecan) Walk(rag) LeftGrab(rag) Walk(candle) Wipe(candle)
+Vital Action Predicates: Walk RightGrab SwitchOn Wash Open LeftGrab LeftPutIn Close Wipe
+Vital Objects: plum faucet garbagecan toiletpaper rag candle
+
+81
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_clock & IsPlugged_clock & IsClean_keyboard & IsIn_book_desk & IsClose_desk & IsSwitchedOn_computer
+Optimal Actions: Walk(rag) LeftGrab(rag) Walk(keyboard) Wipe(keyboard) Walk(cuttingboard) LeftPut(rag,cuttingboard) Walk(clock) PlugIn(clock) SwitchOn(clock) Walk(computer) SwitchOn(computer) Walk(book) RightGrab(book) Walk(desk) Open(desk) RightPutIn(book,desk) Close(desk)
+Vital Action Predicates: Walk LeftGrab Wipe LeftPut PlugIn SwitchOn RightGrab Open RightPutIn Close
+Vital Objects: rag keyboard cuttingboard clock computer book desk
+
+82
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_faucet & IsCut_peach & IsOpen_book & IsIn_cutlets_fridge & IsClose_coffeemaker
+Optimal Actions: Walk(book) Open(book) Walk(cutlets) RightGrab(cutlets) Walk(faucet) SwitchOn(faucet) Walk(fridge) Open(fridge) PlugIn(fridge) RightPutIn(cutlets,fridge) Walk(peach) LeftGrab(peach) Walk(kitchenknife) RightGrab(kitchenknife) Cut(peach)
+Vital Action Predicates: Walk Open RightGrab SwitchOn PlugIn RightPutIn LeftGrab Cut
+Vital Objects: book cutlets faucet fridge peach kitchenknife
+
+83
+Environment:1
+Instruction: 
+Goals: IsOpen_magazine & IsIn_remotecontrol_box & IsClose_box & IsCut_chicken & IsOn_chicken_kitchentable
+Optimal Actions: Walk(magazine) Open(magazine) Walk(chicken) LeftGrab(chicken) Walk(kitchenknife) RightGrab(kitchenknife) Walk(kitchentable) RightPut(kitchenknife,kitchentable) Cut(chicken) LeftPut(chicken,kitchentable) Walk(remotecontrol) RightGrab(remotecontrol) Walk(box) Open(box) RightPutIn(remotecontrol,box) Close(box)
+Vital Action Predicates: Walk Open LeftGrab RightGrab RightPut Cut LeftPut RightPutIn Close
+Vital Objects: magazine chicken kitchenknife kitchentable remotecontrol box
+
+84
+Environment:1
+Instruction: 
+Goals: IsClean_kitchencounter & IsClean_stove & IsOn_wine_mousemat & IsIn_candybar_nightstand & IsClose_nightstand
+Optimal Actions: Walk(wine) LeftGrab(wine) Walk(mousemat) LeftPut(wine,mousemat) Walk(rag) RightGrab(rag) Walk(kitchencounter) Wipe(kitchencounter) Walk(stove) Wipe(stove) RightPut(rag,stove) Walk(candybar) RightGrab(candybar) Walk(nightstand) Open(nightstand) RightPutIn(candybar,nightstand) Close(nightstand)
+Vital Action Predicates: Walk LeftGrab LeftPut RightGrab Wipe RightPut Open RightPutIn Close
+Vital Objects: wine mousemat rag kitchencounter stove candybar nightstand
+
+86
+Environment:1
+Instruction: 
+Goals: IsIn_facecream_bathroomcabinet & IsClose_bathroomcabinet & IsPlugged_printer & IsSwitchedOn_printer & IsCut_poundcake
+Optimal Actions: Walk(facecream) RightGrab(facecream) Walk(printer) PlugIn(printer) SwitchOn(printer) Walk(bathroomcabinet) Open(bathroomcabinet) RightPutIn(facecream,bathroomcabinet) Close(bathroomcabinet) Walk(poundcake) LeftGrab(poundcake) Walk(kitchenknife) RightGrab(kitchenknife) Cut(poundcake)
+Vital Action Predicates: Walk RightGrab PlugIn SwitchOn Open RightPutIn Close LeftGrab Cut
+Vital Objects: facecream printer bathroomcabinet poundcake kitchenknife
+
+87
+Environment:1
+Instruction: 
+Goals: IsCut_poundcake & IsIn_cutlets_cookingpot & IsClose_cookingpot & IsClean_kitchentable
+Optimal Actions: Walk(rag) LeftGrab(rag) Walk(kitchentable) Wipe(kitchentable) LeftPut(rag,kitchentable) Walk(cutlets) RightGrab(cutlets) Walk(cookingpot) Open(cookingpot) RightPutIn(cutlets,cookingpot) Close(cookingpot) Walk(poundcake) LeftGrab(poundcake) Walk(kitchenknife) RightGrab(kitchenknife) Cut(poundcake)
+Vital Action Predicates: Walk LeftGrab Wipe LeftPut RightGrab Open RightPutIn Close Cut
+Vital Objects: rag kitchentable cutlets cookingpot poundcake kitchenknife
+
+88
+Environment:1
+Instruction: 
+Goals: IsOn_keyboard_chair & IsIn_sundae_fridge & IsClose_fridge & IsOn_mug_floor
+Optimal Actions: Walk(keyboard) RightGrab(keyboard) Walk(chair) RightPut(keyboard,chair) Walk(sundae) RightGrab(sundae) Walk(fridge) Open(fridge) PlugIn(fridge) RightPutIn(sundae,fridge) Close(fridge) Walk(mug) LeftGrab(mug) Walk(floor) LeftPut(mug,floor)
+Vital Action Predicates: Walk RightGrab RightPut Open PlugIn RightPutIn Close LeftGrab LeftPut
+Vital Objects: keyboard chair sundae fridge mug floor
+
+89
+Environment:1
+Instruction: 
+Goals: IsOn_milkshake_floor & IsPlugged_dishwasher & IsClean_keyboard & IsIn_hairproduct_bathroomcabinet & IsClose_toilet
+Optimal Actions: Walk(dishwasher) PlugIn(dishwasher) Walk(rag) LeftGrab(rag) Walk(milkshake) RightGrab(milkshake) Walk(keyboard) Wipe(keyboard) Walk(floor) LeftPut(rag,floor) RightPut(milkshake,floor) Walk(hairproduct) RightGrab(hairproduct) Walk(bathroomcabinet) Open(bathroomcabinet) RightPutIn(hairproduct,bathroomcabinet)
+Vital Action Predicates: Walk PlugIn LeftGrab RightGrab Wipe LeftPut RightPut Open RightPutIn
+Vital Objects: dishwasher rag milkshake keyboard floor hairproduct bathroomcabinet
+
+90
+Environment:1
+Instruction: 
+Goals: IsOn_candle_radio & IsIn_towel_nightstand & IsCut_bellpepper & IsPlugged_oven
+Optimal Actions: Walk(towel) RightGrab(towel) Walk(nightstand) Open(nightstand) RightPutIn(towel,nightstand) Walk(oven) PlugIn(oven) Walk(bellpepper) LeftGrab(bellpepper) Walk(candle) RightGrab(candle) Walk(radio) RightPut(candle,radio) Walk(kitchenknife) RightGrab(kitchenknife) Cut(bellpepper)
+Vital Action Predicates: Walk RightGrab Open RightPutIn PlugIn LeftGrab RightPut Cut
+Vital Objects: towel nightstand oven bellpepper candle radio kitchenknife
+
+91
+Environment:1
+Instruction: 
+Goals: IsUnplugged_printer & IsIn_plate_garbagecan & IsClose_garbagecan & IsClean_printer & IsCut_carrot
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(garbagecan) Open(garbagecan) Walk(carrot) LeftGrab(carrot) Cut(carrot) Walk(plate) LeftPut(carrot,plate) LeftGrab(plate) LeftPutIn(plate,garbagecan) Close(garbagecan) Walk(rag) LeftGrab(rag) Walk(printer) Wipe(printer)
+Vital Action Predicates: Walk RightGrab Open LeftGrab Cut LeftPut LeftPutIn Close Wipe
+Vital Objects: kitchenknife garbagecan carrot plate rag printer
+
+92
+Environment:1
+Instruction: 
+Goals: IsCut_carrot & IsClean_kitchentable & IsUnplugged_oven & IsSwitchedOff_cellphone & IsPlugged_tablelamp & IsSwitchedOn_tablelamp & IsOpen_curtains
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(rag) LeftGrab(rag) Walk(kitchentable) Wipe(kitchentable) LeftPut(rag,kitchentable) Walk(tablelamp) PlugIn(tablelamp) SwitchOn(tablelamp) Walk(curtains) Open(curtains) Walk(carrot) LeftGrab(carrot) Cut(carrot)
+Vital Action Predicates: Walk RightGrab LeftGrab Wipe LeftPut PlugIn SwitchOn Open Cut
+Vital Objects: kitchenknife rag kitchentable tablelamp curtains carrot
+
+93
+Environment:1
+Instruction: 
+Goals: IsCut_pancake & IsClean_chips & IsPlugged_microwave & IsSwitchedOn_microwave & IsClose_book
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(microwave) Open(microwave) PlugIn(microwave) Walk(pancake) LeftGrab(pancake) Cut(pancake) LeftPutIn(pancake,microwave) Close(microwave) SwitchOn(microwave) Walk(rag) LeftGrab(rag) Walk(chips) Wipe(chips)
+Vital Action Predicates: Walk RightGrab Open PlugIn LeftGrab Cut LeftPutIn Close SwitchOn Wipe
+Vital Objects: kitchenknife microwave pancake rag chips
+
+94
+Environment:1
+Instruction: 
+Goals: IsIn_cereal_cabinet & IsClose_cabinet & IsPlugged_tv & IsSwitchedOn_tv & IsCut_apple
+Optimal Actions: Walk(cereal) RightGrab(cereal) Walk(tv) PlugIn(tv) SwitchOn(tv) Walk(cabinet) Open(cabinet) RightPutIn(cereal,cabinet) Walk(kitchenknife) RightGrab(kitchenknife) Close(cabinet) Walk(apple) LeftGrab(apple) Cut(apple)
+Vital Action Predicates: Walk RightGrab PlugIn SwitchOn Open RightPutIn Close LeftGrab Cut
+Vital Objects: cereal tv cabinet kitchenknife apple
+
+95
+Environment:1
+Instruction: 
+Goals: IsOn_towelrack_radio & IsPlugged_toaster & IsSwitchedOn_toaster & IsOn_mouse_mousemat & IsCut_apple
+Optimal Actions: Walk(mouse) RightGrab(mouse) Walk(mousemat) RightPut(mouse,mousemat) Walk(towelrack) RightGrab(towelrack) Walk(radio) RightPut(towelrack,radio) Walk(kitchenknife) RightGrab(kitchenknife) Walk(toaster) PlugIn(toaster) SwitchOn(toaster) Walk(apple) LeftGrab(apple) Cut(apple)
+Vital Action Predicates: Walk RightGrab RightPut PlugIn SwitchOn LeftGrab Cut
+Vital Objects: mouse mousemat towelrack radio kitchenknife toaster apple
+
+96
+Environment:1
+Instruction: 
+Goals: IsCut_pear & IsClean_nightstand & IsPlugged_wallphone & IsSwitchedOn_wallphone & IsOpen_window
+Optimal Actions: Walk(kitchenknife) LeftGrab(kitchenknife) Walk(rag) RightGrab(rag) Walk(nightstand) LeftPut(kitchenknife,nightstand) Wipe(nightstand) Walk(wallphone) PlugIn(wallphone) SwitchOn(wallphone) Walk(window) Open(window) Walk(pear) LeftGrab(pear) Cut(pear)
+Vital Action Predicates: Walk LeftGrab RightGrab LeftPut Wipe PlugIn SwitchOn Open Cut
+Vital Objects: kitchenknife rag nightstand wallphone window pear
+
+97
+Environment:1
+Instruction: 
+Goals: IsClean_plum & IsSwitchedOff_faucet & IsOn_apple_coffeetable & IsOpen_curtains & IsPlugged_cellphone & IsSwitchedOn_cellphone
+Optimal Actions: Walk(curtains) Open(curtains) Walk(apple) RightGrab(apple) Walk(coffeetable) RightPut(apple,coffeetable) Walk(plum) RightGrab(plum) Walk(cellphone) PlugIn(cellphone) SwitchOn(cellphone) Walk(faucet) SwitchOn(faucet) Wash(plum) SwitchOff(faucet)
+Vital Action Predicates: Walk Open RightGrab RightPut PlugIn SwitchOn Wash SwitchOff
+Vital Objects: curtains apple coffeetable plum cellphone faucet
+
+99
+Environment:1
+Instruction: 
+Goals: IsClean_peach & IsUnplugged_oven & IsCut_bananas & IsOn_cereal_boardgame
+Optimal Actions: Walk(faucet) SwitchOn(faucet) Walk(cereal) LeftGrab(cereal) Walk(peach) RightGrab(peach) Wash(peach) Walk(boardgame) RightPut(peach,boardgame) Walk(kitchenknife) RightGrab(kitchenknife) LeftPut(cereal,boardgame) Walk(bananas) LeftGrab(bananas) Cut(bananas)
+Vital Action Predicates: Walk SwitchOn LeftGrab RightGrab Wash RightPut LeftPut Cut
+Vital Objects: faucet cereal peach boardgame kitchenknife bananas
+
+100
+Environment:1
+Instruction: 
+Goals: IsPlugged_printer & IsSwitchedOn_printer & IsOn_cupcake_sofa & IsIn_salad_kitchencabinet & IsClose_kitchencabinet & IsOpen_window
+Optimal Actions: Walk(printer) PlugIn(printer) Walk(salad) RightGrab(salad) Walk(kitchencabinet) Open(kitchencabinet) RightPutIn(salad,kitchencabinet) SwitchOn(printer) Walk(window) Open(window) Close(kitchencabinet) Walk(cupcake) LeftGrab(cupcake) Walk(sofa) LeftPut(cupcake,sofa)
+Vital Action Predicates: Walk PlugIn RightGrab Open RightPutIn SwitchOn Close LeftGrab LeftPut
+Vital Objects: printer salad kitchencabinet window cupcake sofa
+
+104
+Environment:1
+Instruction: Put the bag of chips on the corner of my desk.
+Goals: IsOn_chips_desk
+Optimal Actions: Walk(chips) RightGrab(chips) Walk(desk) RightPut(chips,desk)
+Vital Action Predicates: Walk RightGrab RightPut
+Vital Objects: chips desk
+
+105
+Environment:1
+Instruction: Place the magazine on the coffee table before you sit down to relax.
+Goals: IsOn_magazine_coffeetable
+Optimal Actions: Walk(magazine) RightGrab(magazine) Walk(coffeetable) RightPut(magazine,coffeetable)
+Vital Action Predicates: Walk RightGrab RightPut
+Vital Objects: magazine coffeetable
+
+106
+Environment:1
+Instruction: Ensure the milk is refrigerated before you go to bed.
+Goals: IsIn_milk_fridge
+Optimal Actions: Walk(milk) RightGrab(milk) Walk(fridge) PlugIn(fridge) Open(fridge) RightPutIn(milk,fridge)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn
+Vital Objects: milk fridge
+
+107
+Environment:1
+Instruction: Make sure the light in the bathroom is turned on.
+Goals: IsSwitchedOn_lightswitch
+Optimal Actions: Walk(lightswitch) PlugIn(lightswitch) SwitchOn(lightswitch)
+Vital Action Predicates: Walk PlugIn SwitchOn
+Vital Objects: lightswitch
+
+108
+Environment:1
+Instruction: Check that the pie is in the oven for tonight's dessert.
+Goals: IsIn_pie_oven
+Optimal Actions: Walk(pie) RightGrab(pie) Walk(oven) PlugIn(oven) Open(oven) RightPutIn(pie,oven)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn
+Vital Objects: pie oven
+
+109
+Environment:1
+Instruction: 
+Goals: IsOpen_hairproduct
+Optimal Actions: Walk(hairproduct) Open(hairproduct)
+Vital Action Predicates: Walk Open
+Vital Objects: hairproduct
+
+110
+Environment:1
+Instruction: 
+Goals: IsPlugged_washingmachine
+Optimal Actions: Walk(washingmachine) PlugIn(washingmachine)
+Vital Action Predicates: Walk PlugIn
+Vital Objects: washingmachine
+
+111
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_candle
+Optimal Actions: Walk(candle) SwitchOn(candle)
+Vital Action Predicates: Walk SwitchOn
+Vital Objects: candle
+
+112
+Environment:1
+Instruction: 
+Goals: IsOpen_window & IsPlugged_dishwasher
+Optimal Actions: Walk(dishwasher) PlugIn(dishwasher) Walk(window) Open(window)
+Vital Action Predicates: Walk PlugIn Open
+Vital Objects: dishwasher window
+
+113
+Environment:1
+Instruction: 
+Goals: IsPlugged_microwave & IsOn_dishbowl_sofa
+Optimal Actions: Walk(microwave) PlugIn(microwave) Walk(dishbowl) RightGrab(dishbowl) Walk(sofa) RightPut(dishbowl,sofa)
+Vital Action Predicates: Walk PlugIn RightGrab RightPut
+Vital Objects: microwave dishbowl sofa
+
+114
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_computer & IsPlugged_microwave
+Optimal Actions: Walk(computer) SwitchOn(computer) Walk(microwave) PlugIn(microwave)
+Vital Action Predicates: Walk SwitchOn PlugIn
+Vital Objects: computer microwave
+
+115
+Environment:1
+Instruction: 
+Goals: IsPlugged_toaster & IsOpen_window
+Optimal Actions: Walk(toaster) PlugIn(toaster) Walk(window) Open(window)
+Vital Action Predicates: Walk PlugIn Open
+Vital Objects: toaster window
+
+116
+Environment:1
+Instruction: 
+Goals: IsClean_window
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(window) Wipe(window)
+Vital Action Predicates: Walk RightGrab Wipe
+Vital Objects: rag window
+
+117
+Environment:1
+Instruction: 
+Goals: IsClean_peach & IsIn_plate_fridge & IsClose_fridge
+Optimal Actions: Walk(plate) RightGrab(plate) Walk(fridge) PlugIn(fridge) Open(fridge) RightPutIn(plate,fridge) Close(fridge) Walk(peach) RightGrab(peach) Walk(faucet) SwitchOn(faucet) Wash(peach)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn Close SwitchOn Wash
+Vital Objects: plate fridge peach faucet
+
+118
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_washingmachine & IsPlugged_washingmachine
+Optimal Actions: Walk(washingmachine) PlugIn(washingmachine) SwitchOn(washingmachine)
+Vital Action Predicates: Walk PlugIn SwitchOn
+Vital Objects: washingmachine
+
+119
+Environment:1
+Instruction: 
+Goals: IsOn_waterglass_sofa
+Optimal Actions: Walk(waterglass) RightGrab(waterglass) Walk(sofa) RightPut(waterglass,sofa)
+Vital Action Predicates: Walk RightGrab RightPut
+Vital Objects: waterglass sofa
+
+120
+Environment:1
+Instruction: 
+Goals: IsOpen_window & IsPlugged_mouse
+Optimal Actions: Walk(mouse) PlugIn(mouse) Walk(window) Open(window)
+Vital Action Predicates: Walk PlugIn Open
+Vital Objects: mouse window
+
+121
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_dishwasher & IsPlugged_dishwasher
+Optimal Actions: Walk(dishwasher) PlugIn(dishwasher) SwitchOn(dishwasher)
+Vital Action Predicates: Walk PlugIn SwitchOn
+Vital Objects: dishwasher
+
+122
+Environment:1
+Instruction: 
+Goals: IsIn_waterglass_garbagecan
+Optimal Actions: Walk(waterglass) RightGrab(waterglass) Walk(garbagecan) Open(garbagecan) RightPutIn(waterglass,garbagecan)
+Vital Action Predicates: Walk RightGrab Open RightPutIn
+Vital Objects: waterglass garbagecan
+
+123
+Environment:1
+Instruction: 
+Goals: IsOpen_book
+Optimal Actions: Walk(book) Open(book)
+Vital Action Predicates: Walk Open
+Vital Objects: book
+
+124
+Environment:1
+Instruction: 
+Goals: IsPlugged_mouse & IsSwitchedOn_candle
+Optimal Actions: Walk(candle) SwitchOn(candle) Walk(mouse) PlugIn(mouse)
+Vital Action Predicates: Walk SwitchOn PlugIn
+Vital Objects: candle mouse
+
+125
+Environment:1
+Instruction: 
+Goals: IsIn_plate_microwave & IsClose_microwave
+Optimal Actions: Walk(plate) RightGrab(plate) Walk(microwave) Open(microwave) PlugIn(microwave) RightPutIn(plate,microwave) Close(microwave)
+Vital Action Predicates: Walk RightGrab Open PlugIn RightPutIn Close
+Vital Objects: plate microwave
+
+126
+Environment:1
+Instruction: 
+Goals: IsCut_apple & IsIn_plate_dishwasher & IsClose_dishwasher
+Optimal Actions: Walk(plate) RightGrab(plate) Walk(dishwasher) PlugIn(dishwasher) Open(dishwasher) RightPutIn(plate,dishwasher) Close(dishwasher) Walk(apple) LeftGrab(apple) Walk(kitchenknife) RightGrab(kitchenknife) Cut(apple)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn Close LeftGrab Cut
+Vital Objects: plate dishwasher apple kitchenknife
+
+127
+Environment:1
+Instruction: 
+Goals: IsClean_rag
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(faucet) SwitchOn(faucet) Wash(rag)
+Vital Action Predicates: Walk RightGrab SwitchOn Wash
+Vital Objects: rag faucet
+
+128
+Environment:1
+Instruction: 
+Goals: IsPlugged_microwave & IsPlugged_dishwasher
+Optimal Actions: Walk(microwave) PlugIn(microwave) Walk(dishwasher) PlugIn(dishwasher)
+Vital Action Predicates: Walk PlugIn
+Vital Objects: microwave dishwasher
+
+129
+Environment:1
+Instruction: 
+Goals: IsPlugged_washingmachine & IsOpen_hairproduct & IsPlugged_coffeemaker
+Optimal Actions: Walk(washingmachine) PlugIn(washingmachine) Walk(coffeemaker) PlugIn(coffeemaker) Walk(hairproduct) Open(hairproduct)
+Vital Action Predicates: Walk PlugIn Open
+Vital Objects: washingmachine coffeemaker hairproduct
+
+130
+Environment:1
+Instruction: 
+Goals: IsClean_peach
+Optimal Actions: Walk(peach) RightGrab(peach) Walk(faucet) SwitchOn(faucet) Wash(peach)
+Vital Action Predicates: Walk RightGrab SwitchOn Wash
+Vital Objects: peach faucet
+
+131
+Environment:1
+Instruction: 
+Goals: IsOpen_hairproduct & IsClean_fryingpan
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(fryingpan) Wipe(fryingpan) Walk(hairproduct) Open(hairproduct)
+Vital Action Predicates: Walk RightGrab Wipe Open
+Vital Objects: rag fryingpan hairproduct
+
+132
+Environment:1
+Instruction: 
+Goals: IsClean_fridge & IsCut_chicken
+Optimal Actions: Walk(fridge) Open(fridge) PlugIn(fridge) Walk(chicken) LeftGrab(chicken) Walk(kitchenknife) RightGrab(kitchenknife) Cut(chicken) LeftPutIn(chicken,fridge) Walk(rag) LeftGrab(rag) Wipe(fridge)
+Vital Action Predicates: Walk Open PlugIn LeftGrab RightGrab Cut LeftPutIn Wipe
+Vital Objects: fridge chicken kitchenknife rag
+
+133
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_microwave & IsPlugged_microwave
+Optimal Actions: Walk(microwave) PlugIn(microwave) SwitchOn(microwave)
+Vital Action Predicates: Walk PlugIn SwitchOn
+Vital Objects: microwave
+
+134
+Environment:1
+Instruction: 
+Goals: IsCut_cutlets
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut
+Vital Objects: kitchenknife cutlets
+
+135
+Environment:1
+Instruction: 
+Goals: IsOpen_magazine & IsSwitchedOn_tv & IsPlugged_tv
+Optimal Actions: Walk(magazine) Open(magazine) Walk(tv) PlugIn(tv) SwitchOn(tv)
+Vital Action Predicates: Walk Open PlugIn SwitchOn
+Vital Objects: magazine tv
+
+136
+Environment:1
+Instruction: 
+Goals: IsOpen_door & IsCut_peach
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(door) Open(door) Walk(peach) LeftGrab(peach) Cut(peach)
+Vital Action Predicates: Walk RightGrab Open LeftGrab Cut
+Vital Objects: kitchenknife door peach
+
+137
+Environment:1
+Instruction: 
+Goals: IsOpen_window
+Optimal Actions: Walk(window) Open(window)
+Vital Action Predicates: Walk Open
+Vital Objects: window
+
+138
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_dishwasher & IsPlugged_dishwasher & IsCut_chicken
+Optimal Actions: Walk(dishwasher) PlugIn(dishwasher) SwitchOn(dishwasher) Walk(chicken) LeftGrab(chicken) Walk(kitchenknife) RightGrab(kitchenknife) Cut(chicken)
+Vital Action Predicates: Walk PlugIn SwitchOn LeftGrab RightGrab Cut
+Vital Objects: dishwasher chicken kitchenknife
+
+139
+Environment:1
+Instruction: 
+Goals: IsClean_desk
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(desk) Wipe(desk)
+Vital Action Predicates: Walk RightGrab Wipe
+Vital Objects: rag desk
+
+140
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_coffeemaker & IsPlugged_coffeemaker
+Optimal Actions: Walk(coffeemaker) PlugIn(coffeemaker) SwitchOn(coffeemaker)
+Vital Action Predicates: Walk PlugIn SwitchOn
+Vital Objects: coffeemaker
+
+141
+Environment:1
+Instruction: 
+Goals: IsOn_kitchenknife_desk & IsOpen_door
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(desk) RightPut(kitchenknife,desk) Walk(door) Open(door)
+Vital Action Predicates: Walk RightGrab RightPut Open
+Vital Objects: kitchenknife desk door
+
+142
+Environment:1
+Instruction: 
+Goals: IsPlugged_dishwasher & IsIn_peach_fridge & IsClose_fridge
+Optimal Actions: Walk(peach) RightGrab(peach) Walk(fridge) PlugIn(fridge) Open(fridge) RightPutIn(peach,fridge) Close(fridge) Walk(dishwasher) PlugIn(dishwasher)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn Close
+Vital Objects: peach fridge dishwasher
+
+143
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_dishwasher & IsPlugged_dishwasher
+Optimal Actions: Walk(dishwasher) PlugIn(dishwasher) SwitchOn(dishwasher)
+Vital Action Predicates: Walk PlugIn SwitchOn
+Vital Objects: dishwasher
+
+144
+Environment:1
+Instruction: 
+Goals: IsCut_bananas
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(bananas) LeftGrab(bananas) Cut(bananas)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut
+Vital Objects: kitchenknife bananas
+
+145
+Environment:1
+Instruction: 
+Goals: IsPlugged_clock
+Optimal Actions: Walk(clock) PlugIn(clock)
+Vital Action Predicates: Walk PlugIn
+Vital Objects: clock
+
+146
+Environment:1
+Instruction: 
+Goals: IsOpen_curtains & IsOpen_hairproduct
+Optimal Actions: Walk(hairproduct) Open(hairproduct) Walk(curtains) Open(curtains)
+Vital Action Predicates: Walk Open
+Vital Objects: hairproduct curtains
+
+147
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_tablelamp & IsPlugged_tablelamp
+Optimal Actions: Walk(tablelamp) PlugIn(tablelamp) SwitchOn(tablelamp)
+Vital Action Predicates: Walk PlugIn SwitchOn
+Vital Objects: tablelamp
+
+148
+Environment:1
+Instruction: 
+Goals: IsOn_kitchenknife_bathroomcounter
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(bathroomcounter) RightPut(kitchenknife,bathroomcounter)
+Vital Action Predicates: Walk RightGrab RightPut
+Vital Objects: kitchenknife bathroomcounter
+
+149
+Environment:1
+Instruction: 
+Goals: IsOn_peach_nightstand
+Optimal Actions: Walk(peach) RightGrab(peach) Walk(nightstand) RightPut(peach,nightstand)
+Vital Action Predicates: Walk RightGrab RightPut
+Vital Objects: peach nightstand
+
+150
+Environment:1
+Instruction: 
+Goals: IsOn_cutlets_nightstand & IsCut_apple
+Optimal Actions: Walk(cutlets) RightGrab(cutlets) Walk(apple) LeftGrab(apple) Walk(nightstand) RightPut(cutlets,nightstand) Walk(kitchenknife) RightGrab(kitchenknife) Cut(apple)
+Vital Action Predicates: Walk RightGrab LeftGrab RightPut Cut
+Vital Objects: cutlets apple nightstand kitchenknife
+
+151
+Environment:1
+Instruction: 
+Goals: IsClean_tablelamp
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(tablelamp) Wipe(tablelamp)
+Vital Action Predicates: Walk RightGrab Wipe
+Vital Objects: rag tablelamp
+
+152
+Environment:1
+Instruction: 
+Goals: IsClean_bathroomcounter
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(bathroomcounter) Wipe(bathroomcounter)
+Vital Action Predicates: Walk RightGrab Wipe
+Vital Objects: rag bathroomcounter
+
+153
+Environment:1
+Instruction: 
+Goals: IsIn_milk_microwave & IsClose_microwave & IsClean_bookshelf
+Optimal Actions: Walk(milk) RightGrab(milk) Walk(microwave) PlugIn(microwave) Open(microwave) RightPutIn(milk,microwave) Close(microwave) Walk(rag) LeftGrab(rag) Walk(bookshelf) Wipe(bookshelf)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn Close LeftGrab Wipe
+Vital Objects: milk microwave rag bookshelf
+
+154
+Environment:1
+Instruction: 
+Goals: IsOn_chocolatesyrup_bookshelf & IsCut_breadslice
+Optimal Actions: Walk(chocolatesyrup) LeftGrab(chocolatesyrup) Walk(bookshelf) LeftPut(chocolatesyrup,bookshelf) Walk(breadslice) LeftGrab(breadslice) Walk(kitchenknife) RightGrab(kitchenknife) Cut(breadslice)
+Vital Action Predicates: Walk LeftGrab LeftPut RightGrab Cut
+Vital Objects: chocolatesyrup bookshelf breadslice kitchenknife
+
+155
+Environment:1
+Instruction: 
+Goals: IsIn_waterglass_coffeemaker & IsUnplugged_dishwasher
+Optimal Actions: Walk(waterglass) RightGrab(waterglass) Walk(coffeemaker) PlugIn(coffeemaker) Open(coffeemaker) RightPutIn(waterglass,coffeemaker)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn
+Vital Objects: waterglass coffeemaker
+
+156
+Environment:1
+Instruction: 
+Goals: IsOn_clothesshirt_bathroomcounter & IsClean_lightswitch
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(lightswitch) Wipe(lightswitch) Walk(clothesshirt) LeftGrab(clothesshirt) Walk(bathroomcounter) LeftPut(clothesshirt,bathroomcounter)
+Vital Action Predicates: Walk RightGrab Wipe LeftGrab LeftPut
+Vital Objects: rag lightswitch clothesshirt bathroomcounter
+
+157
+Environment:1
+Instruction: 
+Goals: IsClean_bathroomcounter & IsClean_plate
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(plate) Wipe(plate) Walk(bathroomcounter) Wipe(bathroomcounter)
+Vital Action Predicates: Walk RightGrab Wipe
+Vital Objects: rag plate bathroomcounter
+
+158
+Environment:1
+Instruction: 
+Goals: IsOpen_magazine & IsClean_chips & IsSwitchedOn_candle
+Optimal Actions: Walk(candle) SwitchOn(candle) Walk(magazine) Open(magazine) Walk(rag) RightGrab(rag) Walk(chips) Wipe(chips)
+Vital Action Predicates: Walk SwitchOn Open RightGrab Wipe
+Vital Objects: candle magazine rag chips
+
+159
+Environment:1
+Instruction: 
+Goals: IsOpen_book & IsSwitchedOn_faucet & IsUnplugged_mouse
+Optimal Actions: Walk(faucet) SwitchOn(faucet) Walk(book) Open(book)
+Vital Action Predicates: Walk SwitchOn Open
+Vital Objects: faucet book
+
+160
+Environment:1
+Instruction: 
+Goals: IsOn_peach_desk & IsOn_apple_plate
+Optimal Actions: Walk(peach) LeftGrab(peach) Walk(apple) RightGrab(apple) Walk(plate) RightPut(apple,plate) Walk(desk) LeftPut(peach,desk)
+Vital Action Predicates: Walk LeftGrab RightGrab RightPut LeftPut
+Vital Objects: peach apple plate desk
+
+161
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_lightswitch & IsUnplugged_fridge & IsOn_rag_sofa
+Optimal Actions: Walk(lightswitch) PlugIn(lightswitch) SwitchOn(lightswitch) Walk(rag) LeftGrab(rag) Walk(sofa) LeftPut(rag,sofa)
+Vital Action Predicates: Walk PlugIn SwitchOn LeftGrab LeftPut
+Vital Objects: lightswitch rag sofa
+
+162
+Environment:1
+Instruction: 
+Goals: IsPlugged_toaster & IsPlugged_tv & IsClose_microwave
+Optimal Actions: Walk(tv) PlugIn(tv) Walk(toaster) PlugIn(toaster)
+Vital Action Predicates: Walk PlugIn
+Vital Objects: tv toaster
+
+163
+Environment:1
+Instruction: 
+Goals: IsPlugged_clock & IsClean_dishwasher & IsClose_washingmachine
+Optimal Actions: Walk(clock) PlugIn(clock) Walk(rag) RightGrab(rag) Walk(dishwasher) Wipe(dishwasher)
+Vital Action Predicates: Walk PlugIn RightGrab Wipe
+Vital Objects: clock rag dishwasher
+
+164
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_candle & IsClean_rag
+Optimal Actions: Walk(candle) SwitchOn(candle) Walk(rag) RightGrab(rag) Walk(faucet) SwitchOn(faucet) Wash(rag)
+Vital Action Predicates: Walk SwitchOn RightGrab Wash
+Vital Objects: candle rag faucet
+
+165
+Environment:1
+Instruction: 
+Goals: IsPlugged_coffeemaker & IsSwitchedOn_coffeemaker & IsCut_peach & IsPlugged_clock
+Optimal Actions: Walk(clock) PlugIn(clock) Walk(kitchenknife) RightGrab(kitchenknife) Walk(coffeemaker) PlugIn(coffeemaker) SwitchOn(coffeemaker) Walk(peach) LeftGrab(peach) Cut(peach)
+Vital Action Predicates: Walk PlugIn RightGrab SwitchOn LeftGrab Cut
+Vital Objects: clock kitchenknife coffeemaker peach
+
+166
+Environment:1
+Instruction: 
+Goals: IsPlugged_coffeemaker & IsOn_milk_cabinet
+Optimal Actions: Walk(coffeemaker) PlugIn(coffeemaker) Walk(milk) LeftGrab(milk) Walk(cabinet) LeftPut(milk,cabinet)
+Vital Action Predicates: Walk PlugIn LeftGrab LeftPut
+Vital Objects: coffeemaker milk cabinet
+
+167
+Environment:1
+Instruction: 
+Goals: IsPlugged_mouse & IsSwitchedOff_washingmachine & IsOpen_book
+Optimal Actions: Walk(mouse) PlugIn(mouse) Walk(book) Open(book)
+Vital Action Predicates: Walk PlugIn Open
+Vital Objects: mouse book
+
+168
+Environment:1
+Instruction: 
+Goals: IsIn_hairproduct_toaster & IsSwitchedOff_faucet & IsCut_apple
+Optimal Actions: Walk(hairproduct) RightGrab(hairproduct) Walk(toaster) PlugIn(toaster) RightPutIn(hairproduct,toaster) Walk(apple) LeftGrab(apple) Walk(kitchenknife) RightGrab(kitchenknife) Cut(apple)
+Vital Action Predicates: Walk RightGrab PlugIn RightPutIn LeftGrab Cut
+Vital Objects: hairproduct toaster apple kitchenknife
+
+169
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_candle & IsIn_towel_coffeemaker & IsClose_microwave
+Optimal Actions: Walk(towel) RightGrab(towel) Walk(coffeemaker) Open(coffeemaker) PlugIn(coffeemaker) RightPutIn(towel,coffeemaker) Walk(candle) SwitchOn(candle)
+Vital Action Predicates: Walk RightGrab Open PlugIn RightPutIn SwitchOn
+Vital Objects: towel coffeemaker candle
+
+170
+Environment:1
+Instruction: 
+Goals: IsPlugged_toaster & IsSwitchedOn_tablelamp & IsOn_cupcake_bookshelf
+Optimal Actions: Walk(tablelamp) PlugIn(tablelamp) SwitchOn(tablelamp) Walk(cupcake) LeftGrab(cupcake) Walk(bookshelf) LeftPut(cupcake,bookshelf) Walk(toaster) PlugIn(toaster)
+Vital Action Predicates: Walk PlugIn SwitchOn LeftGrab LeftPut
+Vital Objects: tablelamp cupcake bookshelf toaster
+
+171
+Environment:1
+Instruction: 
+Goals: IsPlugged_fridge & IsPlugged_microwave & IsSwitchedOn_microwave
+Optimal Actions: Walk(fridge) PlugIn(fridge) Walk(microwave) PlugIn(microwave) SwitchOn(microwave)
+Vital Action Predicates: Walk PlugIn SwitchOn
+Vital Objects: fridge microwave
+
+172
+Environment:1
+Instruction: 
+Goals: IsClean_coffeemaker & IsOn_plate_desk
+Optimal Actions: Walk(plate) LeftGrab(plate) Walk(rag) RightGrab(rag) Walk(desk) LeftPut(plate,desk) Walk(coffeemaker) Wipe(coffeemaker)
+Vital Action Predicates: Walk LeftGrab RightGrab LeftPut Wipe
+Vital Objects: plate rag desk coffeemaker
+
+173
+Environment:1
+Instruction: 
+Goals: IsPlugged_washingmachine & IsSwitchedOn_washingmachine
+Optimal Actions: Walk(washingmachine) PlugIn(washingmachine) SwitchOn(washingmachine)
+Vital Action Predicates: Walk PlugIn SwitchOn
+Vital Objects: washingmachine
+
+174
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_faucet & IsPlugged_clock
+Optimal Actions: Walk(faucet) SwitchOn(faucet) Walk(clock) PlugIn(clock)
+Vital Action Predicates: Walk SwitchOn PlugIn
+Vital Objects: faucet clock
+
+175
+Environment:1
+Instruction: 
+Goals: IsPlugged_dishwasher & IsUnplugged_toaster & IsCut_cutlets
+Optimal Actions: Walk(dishwasher) PlugIn(dishwasher) Walk(kitchenknife) RightGrab(kitchenknife) Walk(cutlets) LeftGrab(cutlets) Cut(cutlets)
+Vital Action Predicates: Walk PlugIn RightGrab LeftGrab Cut
+Vital Objects: dishwasher kitchenknife cutlets
+
+176
+Environment:1
+Instruction: 
+Goals: IsIn_wine_garbagecan & IsPlugged_coffeemaker
+Optimal Actions: Walk(wine) RightGrab(wine) Walk(coffeemaker) PlugIn(coffeemaker) Walk(garbagecan) Open(garbagecan) RightPutIn(wine,garbagecan)
+Vital Action Predicates: Walk RightGrab PlugIn Open RightPutIn
+Vital Objects: wine coffeemaker garbagecan
+
+177
+Environment:1
+Instruction: 
+Goals: IsIn_wallphone_bookshelf & IsOn_bananas_tvstand
+Optimal Actions: Walk(bananas) RightGrab(bananas) Walk(wallphone) LeftGrab(wallphone) Walk(bookshelf) LeftPutIn(wallphone,bookshelf) Walk(tvstand) RightPut(bananas,tvstand)
+Vital Action Predicates: Walk RightGrab LeftGrab LeftPutIn RightPut
+Vital Objects: bananas wallphone bookshelf tvstand
+
+178
+Environment:1
+Instruction: 
+Goals: IsPlugged_washingmachine & IsSwitchedOn_washingmachine & IsPlugged_washingmachine & IsSwitchedOn_washingmachine & IsOpen_door
+Optimal Actions: Walk(door) Open(door) Walk(washingmachine) PlugIn(washingmachine) SwitchOn(washingmachine)
+Vital Action Predicates: Walk Open PlugIn SwitchOn
+Vital Objects: door washingmachine
+
+179
+Environment:1
+Instruction: 
+Goals: IsPlugged_tv & IsSwitchedOn_tv & IsSwitchedOn_faucet & IsOn_plate_nightstand
+Optimal Actions: Walk(plate) LeftGrab(plate) Walk(nightstand) LeftPut(plate,nightstand) Walk(faucet) SwitchOn(faucet) Walk(tv) PlugIn(tv) SwitchOn(tv)
+Vital Action Predicates: Walk LeftGrab LeftPut SwitchOn PlugIn
+Vital Objects: plate nightstand faucet tv
+
+180
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_computer & IsSwitchedOff_microwave
+Optimal Actions: Walk(computer) SwitchOn(computer)
+Vital Action Predicates: Walk SwitchOn
+Vital Objects: computer
+
+181
+Environment:1
+Instruction: 
+Goals: IsOpen_magazine & IsUnplugged_microwave & IsOpen_book
+Optimal Actions: Walk(magazine) Open(magazine) Walk(book) Open(book)
+Vital Action Predicates: Walk Open
+Vital Objects: magazine book
+
+182
+Environment:1
+Instruction: 
+Goals: IsPlugged_washingmachine & IsUnplugged_toaster
+Optimal Actions: Walk(washingmachine) PlugIn(washingmachine)
+Vital Action Predicates: Walk PlugIn
+Vital Objects: washingmachine
+
+183
+Environment:1
+Instruction: 
+Goals: IsPlugged_tv & IsSwitchedOn_tv & IsPlugged_fridge
+Optimal Actions: Walk(tv) PlugIn(tv) SwitchOn(tv) Walk(fridge) PlugIn(fridge)
+Vital Action Predicates: Walk PlugIn SwitchOn
+Vital Objects: tv fridge
+
+184
+Environment:1
+Instruction: 
+Goals: IsClean_bathroomcounter & IsPlugged_washingmachine & IsSwitchedOn_washingmachine
+Optimal Actions: Walk(washingmachine) PlugIn(washingmachine) SwitchOn(washingmachine) Walk(rag) RightGrab(rag) Walk(bathroomcounter) Wipe(bathroomcounter)
+Vital Action Predicates: Walk PlugIn SwitchOn RightGrab Wipe
+Vital Objects: washingmachine rag bathroomcounter
+
+185
+Environment:1
+Instruction: 
+Goals: IsOn_fryingpan_sofa & IsUnplugged_washingmachine
+Optimal Actions: Walk(fryingpan) LeftGrab(fryingpan) Walk(sofa) LeftPut(fryingpan,sofa)
+Vital Action Predicates: Walk LeftGrab LeftPut
+Vital Objects: fryingpan sofa
+
+186
+Environment:1
+Instruction: 
+Goals: IsIn_wallpictureframe_toaster & IsClose_dishwasher & IsClean_sofa
+Optimal Actions: Walk(wallpictureframe) RightGrab(wallpictureframe) Walk(toaster) PlugIn(toaster) RightPutIn(wallpictureframe,toaster) Walk(rag) RightGrab(rag) Walk(sofa) Wipe(sofa)
+Vital Action Predicates: Walk RightGrab PlugIn RightPutIn Wipe
+Vital Objects: wallpictureframe toaster rag sofa
+
+187
+Environment:1
+Instruction: 
+Goals: IsPlugged_washingmachine & IsCut_bananas
+Optimal Actions: Walk(washingmachine) PlugIn(washingmachine) Walk(kitchenknife) RightGrab(kitchenknife) Walk(bananas) LeftGrab(bananas) Cut(bananas)
+Vital Action Predicates: Walk PlugIn RightGrab LeftGrab Cut
+Vital Objects: washingmachine kitchenknife bananas
+
+188
+Environment:1
+Instruction: 
+Goals: IsOn_milk_fryingpan & IsOn_cutlets_bookshelf & IsUnplugged_washingmachine
+Optimal Actions: Walk(cutlets) RightGrab(cutlets) Walk(bookshelf) RightPut(cutlets,bookshelf) Walk(milk) LeftGrab(milk) Walk(fryingpan) LeftPut(milk,fryingpan)
+Vital Action Predicates: Walk RightGrab RightPut LeftGrab LeftPut
+Vital Objects: cutlets bookshelf milk fryingpan
+
+189
+Environment:1
+Instruction: 
+Goals: IsSwitchedOn_computer & IsCut_bananas
+Optimal Actions: Walk(computer) SwitchOn(computer) Walk(kitchenknife) RightGrab(kitchenknife) Walk(bananas) LeftGrab(bananas) Cut(bananas)
+Vital Action Predicates: Walk SwitchOn RightGrab LeftGrab Cut
+Vital Objects: computer kitchenknife bananas
+
+190
+Environment:1
+Instruction: 
+Goals: IsCut_peach & IsClose_dishwasher
+Optimal Actions: Walk(kitchenknife) RightGrab(kitchenknife) Walk(peach) LeftGrab(peach) Cut(peach)
+Vital Action Predicates: Walk RightGrab LeftGrab Cut
+Vital Objects: kitchenknife peach
+
+191
+Environment:1
+Instruction: 
+Goals: IsOn_fryingpan_sofa & IsIn_barsoap_nightstand
+Optimal Actions: Walk(fryingpan) LeftGrab(fryingpan) Walk(barsoap) RightGrab(barsoap) Walk(sofa) LeftPut(fryingpan,sofa) Walk(nightstand) Open(nightstand) RightPutIn(barsoap,nightstand)
+Vital Action Predicates: Walk LeftGrab RightGrab LeftPut Open RightPutIn
+Vital Objects: fryingpan barsoap sofa nightstand
+
+192
+Environment:1
+Instruction: 
+Goals: IsCut_apple & IsPlugged_coffeemaker
+Optimal Actions: Walk(coffeemaker) PlugIn(coffeemaker) Walk(kitchenknife) RightGrab(kitchenknife) Walk(apple) LeftGrab(apple) Cut(apple)
+Vital Action Predicates: Walk PlugIn RightGrab LeftGrab Cut
+Vital Objects: coffeemaker kitchenknife apple
+
+193
+Environment:1
+Instruction: 
+Goals: IsOn_clothesshirt_sofa & IsPlugged_toaster & IsUnplugged_dishwasher
+Optimal Actions: Walk(toaster) PlugIn(toaster) Walk(clothesshirt) LeftGrab(clothesshirt) Walk(sofa) LeftPut(clothesshirt,sofa)
+Vital Action Predicates: Walk PlugIn LeftGrab LeftPut
+Vital Objects: toaster clothesshirt sofa
+
+194
+Environment:1
+Instruction: 
+Goals: IsOn_wine_tvstand & IsSwitchedOn_tablelamp
+Optimal Actions: Walk(tablelamp) PlugIn(tablelamp) SwitchOn(tablelamp) Walk(wine) LeftGrab(wine) Walk(tvstand) LeftPut(wine,tvstand)
+Vital Action Predicates: Walk PlugIn SwitchOn LeftGrab LeftPut
+Vital Objects: tablelamp wine tvstand
+
+195
+Environment:1
+Instruction: 
+Goals: IsClean_book & IsOn_book_kitchencounter
+Optimal Actions: Walk(rag) RightGrab(rag) Walk(book) Wipe(book) LeftGrab(book) Walk(kitchencounter) LeftPut(book,kitchencounter)
+Vital Action Predicates: Walk RightGrab Wipe LeftGrab LeftPut
+Vital Objects: rag book kitchencounter
+
+196
+Environment:1
+Instruction: 
+Goals: IsOn_chicken_plate & IsPlugged_fridge & IsOpen_door
+Optimal Actions: Walk(fridge) PlugIn(fridge) Walk(door) Open(door) Walk(chicken) LeftGrab(chicken) Walk(plate) LeftPut(chicken,plate)
+Vital Action Predicates: Walk PlugIn Open LeftGrab LeftPut
+Vital Objects: fridge door chicken plate
+
+197
+Environment:1
+Instruction: 
+Goals: IsOn_waterglass_tvstand & IsPlugged_dishwasher & IsPlugged_tv & IsSwitchedOn_tv
+Optimal Actions: Walk(tv) PlugIn(tv) SwitchOn(tv) Walk(waterglass) LeftGrab(waterglass) Walk(tvstand) LeftPut(waterglass,tvstand) Walk(dishwasher) PlugIn(dishwasher)
+Vital Action Predicates: Walk PlugIn SwitchOn LeftGrab LeftPut
+Vital Objects: tv waterglass tvstand dishwasher
+
+198
+Environment:1
+Instruction: 
+Goals: IsOn_clothesshirt_cabinet & IsSwitchedOff_computer
+Optimal Actions: Walk(clothesshirt) LeftGrab(clothesshirt) Walk(cabinet) LeftPut(clothesshirt,cabinet)
+Vital Action Predicates: Walk LeftGrab LeftPut
+Vital Objects: clothesshirt cabinet
+
+199
+Environment:1
+Instruction: 
+Goals: IsOpen_door & IsClose_window
+Optimal Actions: Walk(door) Open(door)
+Vital Action Predicates: Walk Open
+Vital Objects: door
+
+200
+Environment:1
+Instruction: 
+Goals: IsIn_crayons_box & IsPlugged_keyboard
+Optimal Actions: Walk(crayons) RightGrab(crayons) Walk(box) Open(box) RightPutIn(crayons,box) Walk(keyboard) PlugIn(keyboard)
+Vital Action Predicates: Walk RightGrab Open RightPutIn PlugIn
+Vital Objects: crayons box keyboard
+
+201
+Environment:1
+Instruction: 
+Goals: IsOpen_curtains & IsIn_bellpepper_box
+Optimal Actions: Walk(bellpepper) RightGrab(bellpepper) Walk(box) Open(box) RightPutIn(bellpepper,box) Walk(curtains) Open(curtains)
+Vital Action Predicates: Walk RightGrab Open RightPutIn
+Vital Objects: bellpepper box curtains
+
+202
+Environment:1
+Instruction: 
+Goals: IsIn_cutlets_box & IsCut_cutlets
+Optimal Actions: Walk(box) Open(box) Walk(cutlets) RightGrab(cutlets) LeftGrab(cutlets) RightPutIn(cutlets,box) Walk(kitchenknife) RightGrab(kitchenknife) Cut(cutlets)
+Vital Action Predicates: Walk Open RightGrab LeftGrab RightPutIn Cut
+Vital Objects: box cutlets kitchenknife
+
+203
+Environment:1
+Instruction: 
+Goals: IsPlugged_coffeemaker & IsOpen_magazine & IsUnplugged_fridge
+Optimal Actions: Walk(coffeemaker) PlugIn(coffeemaker) Walk(magazine) Open(magazine)
+Vital Action Predicates: Walk PlugIn Open
+Vital Objects: coffeemaker magazine
+

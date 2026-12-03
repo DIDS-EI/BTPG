@@ -1,0 +1,113 @@
+selector
+    selector
+        cond IsIn(radio,bookshelf)
+        cond IsClean(bookshelf)
+        sequence
+            cond IsIn(radio,bookshelf)
+            selector
+                selector
+                    selector
+                        selector
+                            sequence
+                                cond IsHoldingCleaningTool(self)
+                                selector
+                                    sequence
+                                        cond IsNear(self,bookshelf)
+                                        act Wipe(bookshelf)
+                                    sequence
+                                        cond IsStanding(self)
+                                        act Walk(bookshelf)
+                            sequence
+                                cond IsLeftHandEmpty(self)
+                                cond IsStanding(self)
+                                cond IsNear(self,rag)
+                                act LeftGrab(rag)
+                        sequence
+                            cond IsLeftHandEmpty(self)
+                            cond IsStanding(self)
+                            act Walk(rag)
+                    sequence
+                        cond IsLeftHolding(self,clock)
+                        cond IsStanding(self)
+                        cond IsNear(self,bookshelf)
+                        act LeftPutIn(clock,bookshelf)
+                sequence
+                    cond IsLeftHolding(self,clock)
+                    cond IsStanding(self)
+                    act Walk(bookshelf)
+    selector
+        cond IsClean(bookshelf)
+        cond IsOn(clock,bookshelf)
+        sequence
+            cond IsRightHolding(self,clock)
+            selector
+                sequence
+                    cond IsNear(self,bookshelf)
+                    selector
+                        sequence
+                            cond IsClean(bookshelf)
+                            act RightPut(clock,bookshelf)
+                        sequence
+                            cond IsHoldingCleaningTool(self)
+                            act Wipe(bookshelf)
+                sequence
+                    cond IsStanding(self)
+                    cond IsHoldingCleaningTool(self)
+                    act Walk(bookshelf)
+        sequence
+            cond IsRightHandEmpty(self)
+            cond IsStanding(self)
+            selector
+                selector
+                    sequence
+                        cond IsHoldingCleaningTool(self)
+                        selector
+                            sequence
+                                cond IsNear(self,clock)
+                                act RightGrab(clock)
+                            act Walk(clock)
+                    sequence
+                        cond IsLeftHandEmpty(self)
+                        cond IsNear(self,rag)
+                        act LeftGrab(rag)
+                sequence
+                    cond IsLeftHandEmpty(self)
+                    act Walk(rag)
+    selector
+        cond IsClean(bookshelf)
+        cond IsIn(clock,bookshelf)
+        sequence
+            cond IsRightHolding(self,clock)
+            selector
+                sequence
+                    cond IsNear(self,bookshelf)
+                    selector
+                        sequence
+                            cond IsClean(bookshelf)
+                            act RightPutIn(clock,bookshelf)
+                        sequence
+                            cond IsHoldingCleaningTool(self)
+                            act Wipe(bookshelf)
+                sequence
+                    cond IsStanding(self)
+                    cond IsHoldingCleaningTool(self)
+                    act Walk(bookshelf)
+        sequence
+            cond IsRightHandEmpty(self)
+            cond IsStanding(self)
+            selector
+                selector
+                    sequence
+                        cond IsHoldingCleaningTool(self)
+                        selector
+                            sequence
+                                cond IsNear(self,clock)
+                                act RightGrab(clock)
+                            act Walk(clock)
+                    sequence
+                        cond IsLeftHandEmpty(self)
+                        cond IsNear(self,rag)
+                        act LeftGrab(rag)
+                sequence
+                    cond IsLeftHandEmpty(self)
+                    act Walk(rag)

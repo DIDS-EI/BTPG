@@ -1,0 +1,17 @@
+arg):
+        info = {}
+        info["pre"] = {f"IsHolding(self,{arg[0]})", f"IsNear(self,{arg[1]})"}
+        # ★ 新增：可开合容器必须先打开（fridge/microwave/cabinet...）
+        if arg[1] in cls.OPENABLE:
+            info["pre"] |= {f"IsOpen({arg[1]})"}
+        info["add"] = {"IsHandEmpty(self)", f"IsIn({arg[0]},{arg[1]})"}
+        info["del_set"] = {f"IsHolding(self,{arg[0]})"}
+        info["del_set"] |= {f"IsOn({arg[0]},{p})" for p in cls.SURFACES}
+        info["cost"] = 10
+        return info﻿from btgym.envs.AI2Thor.exec_lib._base.ATAction import ATAction
+
+
+class PutIn(ATAction):
+    """Put object INTO a container (Fridge / Microwave / Cabinet / ...)."""
+    can_be_expanded = True
+    num_args
