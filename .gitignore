@@ -299,3 +299,8 @@ simulators/robowaiter/CafeSimulator/Manifest_DebugFiles_Win64.txt
 simulators/robowaiter/CafeSimulator/Manifest_NonUFSFiles_Win64.txt
 simulators/robowaiter/CafeSimulator/Manifest_UFSFiles_Win64.txt
 /simulators
+# 打包产物与大体积历史存档(磁盘保留, 不入版本库)
+test/AI2_EXP_*.zip
+z_benchmark/
+btpg_20250506/
+test/LLM_EXP/DATABASE/
