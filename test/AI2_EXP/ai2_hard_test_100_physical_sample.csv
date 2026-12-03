@@ -12,5 +12,4 @@ id,cat,goals,symbolic,verdict,ticks,visible0
 96,开合,IsClose_kettle,True,✅ 物理落地,1,False
 44,开合,IsOpen_kettle,True,✅ 物理落地,2,False
 63,走近,IsNear_self_papertowelroll,True,✅ 物理落地(距离0.82m),1,False
-50,走近,IsNear_self_apple & IsSwitchedOn_coffeemachine & IsSwitchedOn_faucet,True,✅ 物理落地,5,False
 41,走近,IsNear_self_mug & IsOn_potato_toaster,False,❌ 几何不匹配(物体放不进目标),25,False
