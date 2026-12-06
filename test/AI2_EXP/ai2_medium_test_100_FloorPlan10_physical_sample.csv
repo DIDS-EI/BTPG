@@ -1,0 +1,19 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+25,IsIn-容器,IsIn_dishsponge_drawer & IsClose_drawer & IsOpen_fridge,False,❌ 几何不匹配(物体放不进目标),25,False
+64,IsIn-容器,IsIn_potato_cabinet & IsClose_cabinet,True,❌ 偏离目标,6,False
+24,IsIn-容器,IsIn_butterknife_fridge & IsClose_fridge,True,❌ 仍在手中,3,False
+85,IsIn-表面,IsIn_butterknife_garbagecan,True,✅ 物理落地,4,False
+28,IsIn-表面,IsIn_potato_pot & IsOpen_fridge,True,✅ 物理落地,6,False
+21,IsIn-表面,IsIn_lettuce_mug,False,❌ 几何不匹配(物体放不进目标),25,False
+92,IsOn-叠放,IsOn_mug_shelf & IsOpen_cabinet,False,❌ 感知缺失(目标初始不可见),25,False
+37,IsOn-叠放,IsOn_spoon_pan,True,✅ 物理落地,4,False
+18,IsOn-叠放,IsOn_fork_garbagecan,True,✅ 物理落地,4,False
+46,开关,IsSwitchedOff_faucet,True,✅ 物理落地,1,False
+66,开关,IsSwitchedOff_toaster & IsSwitchedOff_faucet,True,✅ 物理落地,1,False
+96,开关,IsSwitchedOn_stoveknob,True,✅ 物理落地,2,False
+9,开合,IsClose_cabinet,True,✅ 物理落地,1,False
+68,开合,IsClose_microwave,True,✅ 物理落地,1,True
+70,开合,IsOpen_cabinet,True,✅ 物理落地,2,False
+65,走近,IsNear_self_drawer,True,✅ 物理落地(距离0.40m),1,False
+55,走近,IsNear_self_spoon,True,✅ 物理落地(距离0.79m),1,False
+15,走近,IsNear_self_pan,True,✅ 物理落地(距离0.60m),1,True

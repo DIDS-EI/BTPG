@@ -1,0 +1,16 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+29,IsIn-容器,IsIn_bottle_drawer & IsClose_drawer,False,❌ 几何不匹配(物体放不进目标),25,False
+92,IsIn-容器,IsIn_egg_microwave & IsClose_microwave,True,✅ 物理落地,6,False
+60,IsIn-容器,IsIn_bottle_microwave & IsClose_microwave,False,❌ 几何不匹配(物体放不进目标),25,False
+3,IsIn-表面,IsIn_knife_countertop,True,✅ 物理落地,4,False
+37,IsIn-表面,IsIn_winebottle_mug,False,❌ 几何不匹配(物体放不进目标),25,False
+44,IsIn-表面,IsIn_apple_plate,True,✅ 物理落地,4,False
+50,IsOn-叠放,IsOn_bottle_bowl,False,❌ 几何不匹配(物体放不进目标),25,False
+7,IsOn-叠放,IsOn_spatula_pan,True,✅ 物理落地,4,False
+43,IsOn-叠放,IsOn_peppershaker_cup,False,❌ 几何不匹配(物体放不进目标),25,False
+8,开合,IsOpen_cabinet,True,✅ 物理落地,2,False
+69,开合,IsOpen_drawer,True,✅ 物理落地,2,False
+79,开合,IsOpen_fridge,True,✅ 物理落地,2,False
+40,走近,IsNear_self_bowl,True,✅ 物理落地(距离0.67m),1,False
+17,走近,IsNear_self_knife,True,✅ 物理落地(距离0.53m),1,False
+87,走近,IsNear_self_spatula,True,✅ 物理落地(距离0.70m),1,False

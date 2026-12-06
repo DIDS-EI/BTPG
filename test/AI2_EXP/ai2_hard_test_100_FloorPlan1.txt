@@ -1,0 +1,800 @@
+1
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_toaster
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+2
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_faucet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+3
+Environment:1
+Instruction:
+Goals: IsOpen_microwave & IsOpen_cabinet & IsOpen_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+4
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_faucet & IsIn_statue_bowl
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+5
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_toaster & IsOn_statue_countertop
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+6
+Environment:1
+Instruction:
+Goals: IsNear_self_saltshaker
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+7
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_faucet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+8
+Environment:1
+Instruction:
+Goals: IsOpen_kettle & IsSwitchedOn_faucet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+9
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_coffeemachine
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+10
+Environment:1
+Instruction:
+Goals: IsClose_drawer & IsOn_cup_plate
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+11
+Environment:1
+Instruction:
+Goals: IsClose_microwave & IsClose_kettle & IsOpen_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+12
+Environment:1
+Instruction:
+Goals: IsIn_pot_plate & IsSwitchedOff_faucet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+13
+Environment:1
+Instruction:
+Goals: IsClose_book & IsIn_book_mug
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+14
+Environment:1
+Instruction:
+Goals: IsNear_self_plate & IsSwitchedOff_toaster
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+15
+Environment:1
+Instruction:
+Goals: IsOpen_microwave & IsIn_egg_bowl
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+16
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_coffeemachine & IsSwitchedOff_toaster & IsIn_kettle_bowl
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+17
+Environment:1
+Instruction:
+Goals: IsOn_apple_cup & IsOn_apple_cup & IsSwitchedOff_lightswitch
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+18
+Environment:1
+Instruction:
+Goals: IsOpen_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+19
+Environment:1
+Instruction:
+Goals: IsIn_mug_pot
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+20
+Environment:1
+Instruction:
+Goals: IsOpen_cabinet & IsSwitchedOff_lightswitch
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+21
+Environment:1
+Instruction:
+Goals: IsOn_lettuce_floor & IsSwitchedOn_stoveknob
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+22
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_coffeemachine
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+23
+Environment:1
+Instruction:
+Goals: IsIn_pot_stoveburner
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+24
+Environment:1
+Instruction:
+Goals: IsOpen_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+25
+Environment:1
+Instruction:
+Goals: IsOn_statue_countertop
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+26
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_coffeemachine & IsSwitchedOn_toaster
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+27
+Environment:1
+Instruction:
+Goals: IsIn_pot_cabinet & IsClose_cabinet & IsOpen_drawer & IsNear_self_mug
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+28
+Environment:1
+Instruction:
+Goals: IsOpen_drawer & IsSwitchedOff_faucet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+29
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_lightswitch
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+30
+Environment:1
+Instruction:
+Goals: IsOpen_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+31
+Environment:1
+Instruction:
+Goals: IsClose_book & IsNear_self_spatula & IsSwitchedOn_stoveknob
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+32
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_coffeemachine & IsClose_drawer
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+33
+Environment:1
+Instruction:
+Goals: IsOn_dishsponge_stool
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+34
+Environment:1
+Instruction:
+Goals: IsIn_bowl_mug & IsNear_self_floor
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+35
+Environment:1
+Instruction:
+Goals: IsNear_self_creditcard
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+36
+Environment:1
+Instruction:
+Goals: IsNear_self_apple & IsSwitchedOn_coffeemachine & IsSwitchedOn_faucet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+37
+Environment:1
+Instruction:
+Goals: IsOpen_microwave & IsOpen_drawer
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+38
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_microwave & IsIn_apple_cup
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+39
+Environment:1
+Instruction:
+Goals: IsIn_fork_bowl & IsSwitchedOff_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+40
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_faucet & IsOn_peppershaker_mug & IsOpen_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+41
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_toaster
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+42
+Environment:1
+Instruction:
+Goals: IsOn_papertowelroll_shelf & IsNear_self_spatula & IsSwitchedOn_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+43
+Environment:1
+Instruction:
+Goals: IsOpen_drawer
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+44
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_stoveknob & IsSwitchedOn_lightswitch
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+45
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+46
+Environment:1
+Instruction:
+Goals: IsNear_self_shelf
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+47
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_stoveknob & IsClose_drawer & IsClose_book
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+48
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_faucet & IsOn_kettle_plate & IsIn_saltshaker_floor
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+49
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_microwave & IsOn_spatula_stool & IsIn_plate_fridge & IsClose_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+50
+Environment:1
+Instruction:
+Goals: IsNear_self_papertowelroll
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+51
+Environment:1
+Instruction:
+Goals: IsClose_cabinet & IsSwitchedOff_toaster & IsClose_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+52
+Environment:1
+Instruction:
+Goals: IsIn_mug_coffeemachine
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+53
+Environment:1
+Instruction:
+Goals: IsClose_drawer & IsOpen_fridge & IsNear_self_lightswitch
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+54
+Environment:1
+Instruction:
+Goals: IsOpen_book
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+55
+Environment:1
+Instruction:
+Goals: IsNear_self_fork
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+56
+Environment:1
+Instruction:
+Goals: IsClose_fridge & IsNear_self_toaster
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+57
+Environment:1
+Instruction:
+Goals: IsNear_self_bottle & IsSwitchedOn_microwave & IsOpen_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+58
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_lightswitch & IsOpen_book & IsClose_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+59
+Environment:1
+Instruction:
+Goals: IsOn_bottle_cup & IsSwitchedOff_coffeemachine
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+60
+Environment:1
+Instruction:
+Goals: IsOpen_book
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+61
+Environment:1
+Instruction:
+Goals: IsIn_spoon_garbagecan & IsClose_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+62
+Environment:1
+Instruction:
+Goals: IsIn_knife_microwave & IsClose_microwave & IsSwitchedOn_coffeemachine & IsIn_bread_cup
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+63
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_toaster & IsNear_self_bottle & IsSwitchedOff_stoveknob
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+64
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_toaster & IsSwitchedOff_toaster & IsClose_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+65
+Environment:1
+Instruction:
+Goals: IsOpen_microwave & IsSwitchedOff_lightswitch
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+66
+Environment:1
+Instruction:
+Goals: IsClose_cabinet & IsNear_self_plate & IsSwitchedOn_faucet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+67
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_faucet & IsSwitchedOff_stoveknob
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+68
+Environment:1
+Instruction:
+Goals: IsIn_potato_shelf
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+69
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_faucet & IsSwitchedOff_lightswitch
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+70
+Environment:1
+Instruction:
+Goals: IsNear_self_spoon
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+71
+Environment:1
+Instruction:
+Goals: IsNear_self_butterknife
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+72
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_lightswitch & IsSwitchedOn_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+73
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_lightswitch & IsNear_self_toaster
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+74
+Environment:1
+Instruction:
+Goals: IsOpen_book
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+75
+Environment:1
+Instruction:
+Goals: IsIn_apple_mug & IsSwitchedOn_faucet & IsOn_lettuce_shelf
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+76
+Environment:1
+Instruction:
+Goals: IsOpen_fridge & IsOn_pot_stoveburner & IsNear_self_cup
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+77
+Environment:1
+Instruction:
+Goals: IsClose_book
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+78
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_stoveknob & IsNear_self_fork
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+79
+Environment:1
+Instruction:
+Goals: IsNear_self_pot & IsClose_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+80
+Environment:1
+Instruction:
+Goals: IsClose_book
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+81
+Environment:1
+Instruction:
+Goals: IsOn_apple_garbagecan
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+82
+Environment:1
+Instruction:
+Goals: IsClose_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+83
+Environment:1
+Instruction:
+Goals: IsClose_kettle & IsSwitchedOff_toaster
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+84
+Environment:1
+Instruction:
+Goals: IsOn_vase_bowl & IsSwitchedOn_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+85
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_stoveknob
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+86
+Environment:1
+Instruction:
+Goals: IsOpen_drawer
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+87
+Environment:1
+Instruction:
+Goals: IsOn_bread_plate & IsSwitchedOff_lightswitch
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+88
+Environment:1
+Instruction:
+Goals: IsClose_drawer
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+89
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_faucet & IsIn_butterknife_drawer & IsClose_drawer & IsSwitchedOff_toaster
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+90
+Environment:1
+Instruction:
+Goals: IsOpen_book & IsClose_microwave & IsSwitchedOff_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+91
+Environment:1
+Instruction:
+Goals: IsIn_potato_microwave & IsClose_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+92
+Environment:1
+Instruction:
+Goals: IsIn_kettle_fridge & IsClose_fridge
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+93
+Environment:1
+Instruction:
+Goals: IsClose_drawer & IsSwitchedOn_faucet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+94
+Environment:1
+Instruction:
+Goals: IsNear_self_apple & IsIn_plate_bowl & IsSwitchedOff_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+95
+Environment:1
+Instruction:
+Goals: IsOn_book_bowl & IsNear_self_coffeemachine & IsSwitchedOn_stoveknob
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+96
+Environment:1
+Instruction:
+Goals: IsSwitchedOff_microwave
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+97
+Environment:1
+Instruction:
+Goals: IsClose_kettle & IsSwitchedOff_lightswitch
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+98
+Environment:1
+Instruction:
+Goals: IsOpen_kettle
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+99
+Environment:1
+Instruction:
+Goals: IsClose_cabinet & IsClose_cabinet
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+
+100
+Environment:1
+Instruction:
+Goals: IsSwitchedOn_coffeemachine & IsNear_self_fork
+Optimal Actions:
+Vital Action Predicates:
+Vital Objects:
+

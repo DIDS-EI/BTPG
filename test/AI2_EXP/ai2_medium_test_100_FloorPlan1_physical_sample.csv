@@ -1,0 +1,16 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+32,IsIn-表面,IsIn_plate_pot & IsOpen_microwave,False,❌ 几何不匹配(物体放不进目标),25,False
+89,IsIn-表面,IsIn_mug_coffeemachine,True,✅ 物理落地,4,False
+36,IsIn-表面,IsIn_statue_countertop & IsOpen_book,False,❌ 几何不匹配(物体放不进目标),25,False
+51,IsOn-叠放,IsOn_lettuce_shelf,False,❌ 几何不匹配(物体放不进目标),25,False
+99,IsOn-叠放,IsOn_knife_shelf & IsOpen_book,False,❌ 几何不匹配(物体放不进目标),25,False
+25,IsOn-叠放,IsOn_creditcard_garbagecan & IsOpen_fridge,True,✅ 物理落地,5,False
+50,开关,IsSwitchedOn_faucet & IsSwitchedOn_stoveknob,True,✅ 物理落地,4,False
+49,开关,IsSwitchedOn_lightswitch,True,✅ 物理落地,1,False
+96,开关,IsSwitchedOff_microwave,True,✅ 物理落地,1,False
+57,开合,IsOpen_cabinet,True,✅ 物理落地,2,False
+74,开合,IsClose_fridge & IsOn_potato_stool,True,✅ 物理落地,4,False
+38,开合,IsClose_cabinet,True,✅ 物理落地,1,False
+59,走近,IsNear_self_soapbottle,True,✅ 物理落地(距离0.79m),1,False
+90,走近,IsNear_self_pan & IsOn_butterknife_cup,False,❌ 感知缺失(目标初始不可见),25,False
+42,走近,IsNear_self_plate & IsSwitchedOn_microwave,True,✅ 物理落地(距离0.86m),3,False

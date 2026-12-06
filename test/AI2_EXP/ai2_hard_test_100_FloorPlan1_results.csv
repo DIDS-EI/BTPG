@@ -1,0 +1,101 @@
+id,goals,success,expanded,time_s,cost,status
+0,IsSwitchedOff_toaster,True,1,0.0,0,OK
+1,IsSwitchedOff_faucet,True,1,0.0,0,OK
+2,IsOpen_microwave & IsOpen_cabinet & IsOpen_microwave,True,8,0.009,36,OK
+3,IsSwitchedOn_faucet & IsIn_statue_bowl,False,2309,10.002,55,unsolvable
+4,IsSwitchedOn_toaster & IsOn_statue_countertop,False,2202,10.023,55,unsolvable
+5,IsNear_self_saltshaker,True,2,0.001,15,OK
+6,IsSwitchedOff_faucet,True,1,0.0,0,OK
+7,IsOpen_kettle & IsSwitchedOn_faucet,True,1110,2.443,41,OK
+8,IsSwitchedOn_coffeemachine,True,61,0.068,23,OK
+9,IsClose_drawer & IsOn_cup_plate,True,67,0.083,45,OK
+10,IsClose_microwave & IsClose_kettle & IsOpen_microwave,False,1,0.001,0,unsolvable
+11,IsIn_pot_plate & IsSwitchedOff_faucet,True,1188,2.912,45,OK
+12,IsClose_book & IsIn_book_mug,True,13,0.018,45,OK
+13,IsNear_self_plate & IsSwitchedOff_toaster,True,2,0.001,15,OK
+14,IsOpen_microwave & IsIn_egg_bowl,True,1079,2.327,63,OK
+15,IsSwitchedOn_coffeemachine & IsSwitchedOff_toaster & IsIn_kettle_bowl,False,2446,10.005,43,unsolvable
+16,IsOn_apple_cup & IsOn_apple_cup & IsSwitchedOff_lightswitch,False,2310,10.019,55,unsolvable
+17,IsOpen_microwave,True,3,0.002,18,OK
+18,IsIn_mug_pot,True,61,0.078,45,OK
+19,IsOpen_cabinet & IsSwitchedOff_lightswitch,True,1110,2.924,41,OK
+20,IsOn_lettuce_floor & IsSwitchedOn_stoveknob,False,2305,10.01,55,unsolvable
+21,IsSwitchedOn_coffeemachine,True,61,0.069,23,OK
+22,IsIn_pot_stoveburner,True,61,0.064,45,OK
+23,IsOpen_cabinet,True,3,0.002,18,OK
+24,IsOn_statue_countertop,True,5,0.006,45,OK
+25,IsSwitchedOn_coffeemachine & IsSwitchedOn_toaster,True,2340,8.141,46,OK
+26,IsIn_pot_cabinet & IsClose_cabinet & IsOpen_drawer & IsNear_self_mug,False,2025,10.009,76,unsolvable
+27,IsOpen_drawer & IsSwitchedOff_faucet,True,4,0.007,18,OK
+28,IsSwitchedOn_lightswitch,True,1,0.0,0,OK
+29,IsOpen_kettle,True,3,0.002,18,OK
+30,IsClose_book & IsNear_self_spatula & IsSwitchedOn_stoveknob,True,6,0.008,38,OK
+31,IsSwitchedOff_coffeemachine & IsClose_drawer,True,1,0.0,0,OK
+32,IsOn_dishsponge_stool,True,5,0.009,45,OK
+33,IsIn_bowl_mug & IsNear_self_floor,True,62,0.073,60,OK
+34,IsNear_self_creditcard,True,2,0.001,15,OK
+35,IsNear_self_apple & IsSwitchedOn_coffeemachine & IsSwitchedOn_faucet,True,2263,8.639,61,OK
+36,IsOpen_microwave & IsOpen_drawer,True,8,0.008,36,OK
+37,IsSwitchedOn_microwave & IsIn_apple_cup,False,2164,10.001,48,unsolvable
+38,IsIn_fork_bowl & IsSwitchedOff_microwave,True,1254,3.59,45,OK
+39,IsSwitchedOn_faucet & IsOn_peppershaker_mug & IsOpen_cabinet,False,2020,10.009,48,unsolvable
+40,IsSwitchedOff_toaster,True,1,0.0,0,OK
+41,IsOn_papertowelroll_shelf & IsNear_self_spatula & IsSwitchedOn_microwave,False,2247,10.006,63,unsolvable
+42,IsOpen_drawer,True,3,0.002,18,OK
+43,IsSwitchedOn_stoveknob & IsSwitchedOn_lightswitch,True,5,0.03,23,OK
+44,IsSwitchedOff_microwave,True,1,0.0,0,OK
+45,IsNear_self_shelf,True,2,0.001,15,OK
+46,IsSwitchedOff_stoveknob & IsClose_drawer & IsClose_book,True,1,0.0,0,OK
+47,IsSwitchedOn_faucet & IsOn_kettle_plate & IsIn_saltshaker_floor,False,2265,10.006,51,unsolvable
+48,IsSwitchedOff_microwave & IsOn_spatula_stool & IsIn_plate_fridge & IsClose_fridge,False,2087,10.002,48,unsolvable
+49,IsNear_self_papertowelroll,True,2,0.001,15,OK
+50,IsClose_cabinet & IsSwitchedOff_toaster & IsClose_kettle,True,1,0.0,0,OK
+51,IsIn_mug_coffeemachine,True,61,0.066,45,OK
+52,IsClose_drawer & IsOpen_fridge & IsNear_self_lightswitch,True,6,0.006,33,OK
+53,IsOpen_book,True,3,0.002,18,OK
+54,IsNear_self_fork,True,2,0.001,15,OK
+55,IsClose_fridge & IsNear_self_toaster,True,2,0.002,15,OK
+56,IsNear_self_bottle & IsSwitchedOn_microwave & IsOpen_kettle,True,1285,3.529,56,OK
+57,IsSwitchedOff_lightswitch & IsOpen_book & IsClose_fridge,True,1119,2.897,41,OK
+58,IsOn_bottle_cup & IsSwitchedOff_coffeemachine,True,1218,3.15,45,OK
+59,IsOpen_book,True,3,0.002,18,OK
+60,IsIn_spoon_garbagecan & IsClose_microwave,True,11,0.015,45,OK
+61,IsIn_knife_microwave & IsClose_microwave & IsSwitchedOn_coffeemachine & IsIn_bread_cup,False,1918,10.008,51,unsolvable
+62,IsSwitchedOff_toaster & IsNear_self_bottle & IsSwitchedOff_stoveknob,True,2,0.001,15,OK
+63,IsSwitchedOff_toaster & IsSwitchedOff_toaster & IsClose_cabinet,True,1,0.0,0,OK
+64,IsOpen_microwave & IsSwitchedOff_lightswitch,True,1110,2.835,41,OK
+65,IsClose_cabinet & IsNear_self_plate & IsSwitchedOn_faucet,True,6,0.009,38,OK
+66,IsSwitchedOn_faucet & IsSwitchedOff_stoveknob,True,5,0.025,23,OK
+67,IsIn_potato_shelf,True,5,0.006,45,OK
+68,IsSwitchedOn_faucet & IsSwitchedOff_lightswitch,True,2212,6.901,46,OK
+69,IsNear_self_spoon,True,2,0.001,15,OK
+70,IsNear_self_butterknife,True,2,0.001,15,OK
+71,IsSwitchedOn_lightswitch & IsSwitchedOn_microwave,True,62,0.076,23,OK
+72,IsSwitchedOn_lightswitch & IsNear_self_toaster,True,2,0.001,15,OK
+73,IsOpen_book,True,3,0.002,18,OK
+74,IsIn_apple_mug & IsSwitchedOn_faucet & IsOn_lettuce_shelf,False,2264,10.004,55,unsolvable
+75,IsOpen_fridge & IsOn_pot_stoveburner & IsNear_self_cup,True,1249,3.049,78,OK
+76,IsClose_book,True,1,0.0,0,OK
+77,IsSwitchedOn_stoveknob & IsNear_self_fork,True,4,0.006,38,OK
+78,IsNear_self_pot & IsClose_cabinet,True,2,0.001,15,OK
+79,IsClose_book,True,1,0.0,0,OK
+80,IsOn_apple_garbagecan,True,5,0.006,45,OK
+81,IsClose_kettle,True,1,0.0,0,OK
+82,IsClose_kettle & IsSwitchedOff_toaster,True,1,0.0,0,OK
+83,IsOn_vase_bowl & IsSwitchedOn_microwave,False,2202,10.006,51,unsolvable
+84,IsSwitchedOff_stoveknob,True,1,0.0,0,OK
+85,IsOpen_drawer,True,3,0.002,18,OK
+86,IsOn_bread_plate & IsSwitchedOff_lightswitch,False,2285,10.009,55,unsolvable
+87,IsClose_drawer,True,1,0.0,0,OK
+88,IsSwitchedOff_faucet & IsIn_butterknife_drawer & IsClose_drawer & IsSwitchedOff_toaster,False,2355,10.003,41,unsolvable
+89,IsOpen_book & IsClose_microwave & IsSwitchedOff_microwave,True,7,0.024,18,OK
+90,IsIn_potato_microwave & IsClose_microwave,True,11,0.031,51,OK
+91,IsIn_kettle_fridge & IsClose_fridge,True,11,0.033,51,OK
+92,IsClose_drawer & IsSwitchedOn_faucet,True,5,0.007,23,OK
+93,IsNear_self_apple & IsIn_plate_bowl & IsSwitchedOff_microwave,True,1287,3.704,60,OK
+94,IsOn_book_bowl & IsNear_self_coffeemachine & IsSwitchedOn_stoveknob,False,2297,10.004,70,unsolvable
+95,IsSwitchedOff_microwave,True,1,0.0,0,OK
+96,IsClose_kettle & IsSwitchedOff_lightswitch,True,5,0.008,23,OK
+97,IsOpen_kettle,True,3,0.002,18,OK
+98,IsClose_cabinet & IsClose_cabinet,True,1,0.0,0,OK
+99,IsSwitchedOn_coffeemachine & IsNear_self_fork,True,62,0.08,38,OK

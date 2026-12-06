@@ -9,6 +9,10 @@ from btgym.algos.bt_autogen.main_interface import BTExpInterface
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CSV  = sys.argv[1]
+SCENE = None
+if ":" in CSV:                       # 用法: ai2_xxx_FloorPlan23.txt:23
+    CSV, SCENE = CSV.rsplit(":", 1)
+    CSV = CSV.rsplit("/", 1)[-1]
 PERC = int(sys.argv[2]) if len(sys.argv) > 2 else 3
 SLOW = float(sys.argv[3]) if len(sys.argv) > 3 else 0.5
 EVID = os.path.join(HERE, "evidence", "batch")
@@ -114,7 +118,11 @@ for cat, grp in df.groupby("cat"):
         sample.append((cat, r))
 print("抽样 %d 条, 类别分布: %s" % (len(sample), df["cat"].value_counts().to_dict()))
 
-env = btgym.make("AI-PutAppleInFridge")
+if SCENE:
+    from btgym.envs.AI2Thor.envs.put_apple_env import PutAppleInFridgeEnv
+    env = PutAppleInFridgeEnv(scene="FloorPlan" + SCENE)
+else:
+    env = btgym.make("AI-PutAppleInFridge")
 ctrl = env.controller if hasattr(env, "controller") else env.sim
 try:
     ctrl.step(action="ChangeResolution", x=1280, y=720, raise_for_failure=True)

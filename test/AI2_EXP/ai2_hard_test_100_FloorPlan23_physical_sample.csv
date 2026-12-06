@@ -1,0 +1,16 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+99,IsIn-容器,IsIn_cup_fridge & IsClose_fridge,True,✅ 物理落地,6,False
+59,IsIn-表面,IsIn_apple_mug,False,❌ 几何不匹配(物体放不进目标),25,False
+23,IsIn-表面,IsIn_bread_mug & IsNear_self_fridge,False,❌ 几何不匹配(物体放不进目标),25,False
+47,IsOn-叠放,IsOn_soapbottle_garbagecan,True,✅ 物理落地,4,False
+3,IsOn-叠放,IsOn_egg_plate & IsSwitchedOff_faucet,True,✅ 物理落地,4,False
+22,IsOn-叠放,IsOn_plate_mug & IsSwitchedOff_coffeemachine & IsClose_fridge,False,❌ 几何不匹配(物体放不进目标),25,False
+28,开关,IsSwitchedOff_microwave,True,✅ 物理落地,1,False
+89,开关,IsSwitchedOff_microwave,True,✅ 物理落地,1,False
+63,开关,IsSwitchedOn_stoveknob & IsNear_self_garbagecan,True,✅ 物理落地,3,False
+87,开合,IsOpen_cabinet,True,✅ 物理落地,2,False
+60,开合,IsClose_cabinet,True,✅ 物理落地,1,False
+45,开合,IsClose_fridge & IsNear_self_winebottle & IsIn_soapbottle_garbagecan,True,✅ 物理落地,5,False
+43,走近,IsNear_self_garbagecan,True,✅ 物理落地(距离0.52m),1,False
+68,走近,IsNear_self_tomato & IsSwitchedOff_toaster,True,✅ 物理落地,1,False
+25,走近,IsNear_self_apple & IsSwitchedOn_coffeemachine & IsSwitchedOn_faucet,True,✅ 物理落地,5,False

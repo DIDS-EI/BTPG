@@ -1,0 +1,101 @@
+id,goals,success,expanded,time_s,cost,status
+0,IsOn_egg_plate,True,5,0.006,45,OK
+1,IsOpen_microwave,True,3,0.002,18,OK
+2,IsIn_plate_cup,True,61,0.065,45,OK
+3,IsIn_fork_countertop,True,5,0.006,45,OK
+4,IsOpen_microwave,True,3,0.002,18,OK
+5,IsNear_self_lightswitch,True,2,0.001,15,OK
+6,IsNear_self_potato,True,2,0.001,15,OK
+7,IsOn_saltshaker_pan,True,5,0.006,45,OK
+8,IsOpen_cabinet,True,3,0.002,18,OK
+9,IsIn_dishsponge_cup,True,5,0.006,45,OK
+10,IsOn_knife_plate,True,5,0.007,45,OK
+11,IsOpen_fridge,True,3,0.002,18,OK
+12,IsOpen_drawer,True,3,0.002,18,OK
+13,IsIn_fork_drawer & IsClose_drawer,True,1,0.0,0,OK
+14,IsOn_saltshaker_shelf,True,5,0.006,45,OK
+15,IsOn_bowl_shelf,True,61,0.066,45,OK
+16,IsOpen_drawer,True,3,0.002,18,OK
+17,IsNear_self_toaster,True,2,0.001,15,OK
+18,IsNear_self_mug,True,2,0.001,15,OK
+19,IsOn_peppershaker_pot,True,5,0.006,45,OK
+20,IsIn_apple_garbagecan,True,5,0.006,45,OK
+21,IsIn_lettuce_drawer & IsClose_drawer,True,11,0.029,51,OK
+22,IsIn_saltshaker_countertop,True,1,0.0,0,OK
+23,IsOpen_cabinet,True,3,0.002,18,OK
+24,IsOn_cup_countertop,True,61,0.065,45,OK
+25,IsIn_statue_cabinet & IsClose_cabinet,True,11,0.028,51,OK
+26,IsNear_self_vase,True,2,0.001,15,OK
+27,IsNear_self_drawer,True,2,0.001,15,OK
+28,IsNear_self_bowl,True,2,0.001,15,OK
+29,IsNear_self_egg,True,2,0.001,15,OK
+30,IsNear_self_stoveknob,True,2,0.001,15,OK
+31,IsIn_tomato_cabinet & IsClose_cabinet,True,11,0.028,51,OK
+32,IsOpen_fridge,True,3,0.002,18,OK
+33,IsNear_self_drawer,True,2,0.001,15,OK
+34,IsNear_self_stoveknob,True,2,0.001,15,OK
+35,IsOpen_microwave,True,3,0.002,18,OK
+36,IsOn_pot_floor,True,61,0.065,45,OK
+37,IsNear_self_mug,True,2,0.001,15,OK
+38,IsOpen_drawer,True,3,0.004,18,OK
+39,IsNear_self_cabinet,True,2,0.001,15,OK
+40,IsIn_spoon_mug,True,5,0.006,45,OK
+41,IsIn_soapbottle_shelf,True,5,0.006,45,OK
+42,IsNear_self_bowl,True,2,0.001,15,OK
+43,IsNear_self_bowl,True,2,0.001,15,OK
+44,IsNear_self_stoveburner,True,2,0.001,15,OK
+45,IsNear_self_lightswitch,True,2,0.001,15,OK
+46,IsOn_statue_countertop,True,5,0.006,45,OK
+47,IsNear_self_lightswitch,True,2,0.001,15,OK
+48,IsOpen_drawer,True,3,0.002,18,OK
+49,IsNear_self_cabinet,True,2,0.002,15,OK
+50,IsNear_self_countertop,True,2,0.003,15,OK
+51,IsOpen_cabinet,True,3,0.002,18,OK
+52,IsOn_bottle_bowl,True,5,0.007,45,OK
+53,IsOpen_fridge,True,3,0.002,18,OK
+54,IsNear_self_pot,True,2,0.001,15,OK
+55,IsIn_cup_plate,True,61,0.065,45,OK
+56,IsIn_butterknife_garbagecan,True,5,0.007,45,OK
+57,IsOpen_cabinet,True,3,0.002,18,OK
+58,IsOn_bottle_floor,True,5,0.006,45,OK
+59,IsOpen_fridge,True,3,0.002,18,OK
+60,IsIn_fork_countertop,True,5,0.006,45,OK
+61,IsIn_bottle_microwave & IsClose_microwave,True,11,0.091,51,OK
+62,IsOn_fork_mug,True,5,0.006,45,OK
+63,IsNear_self_coffeemachine,True,2,0.001,15,OK
+64,IsNear_self_shelf,True,2,0.001,15,OK
+65,IsOn_fork_garbagecan,True,5,0.006,45,OK
+66,IsNear_self_cabinet,True,2,0.001,15,OK
+67,IsIn_statue_fridge & IsClose_fridge,True,11,0.03,51,OK
+68,IsOn_bread_mug,True,5,0.006,45,OK
+69,IsNear_self_toaster,True,2,0.001,15,OK
+70,IsOn_lettuce_cup,True,5,0.006,45,OK
+71,IsIn_pan_floor,True,61,0.067,45,OK
+72,IsOn_spoon_bowl,True,5,0.006,45,OK
+73,IsIn_soapbottle_cabinet & IsClose_cabinet,True,11,0.028,51,OK
+74,IsIn_bread_floor,True,5,0.006,45,OK
+75,IsOpen_drawer,True,3,0.002,18,OK
+76,IsNear_self_cup,True,2,0.001,15,OK
+77,IsNear_self_spoon,True,2,0.001,15,OK
+78,IsOpen_microwave,True,3,0.002,18,OK
+79,IsIn_pot_fridge & IsClose_fridge,True,123,0.201,51,OK
+80,IsOpen_fridge,True,3,0.002,18,OK
+81,IsIn_egg_cup,True,5,0.006,45,OK
+82,IsOpen_microwave,True,3,0.002,18,OK
+83,IsOn_bowl_cup,True,61,0.065,45,OK
+84,IsOpen_cabinet,True,3,0.002,18,OK
+85,IsIn_vase_cup,True,5,0.009,45,OK
+86,IsNear_self_spoon,True,2,0.002,15,OK
+87,IsNear_self_faucet,True,2,0.001,15,OK
+88,IsNear_self_shelf,True,2,0.001,15,OK
+89,IsIn_vase_bowl,True,5,0.006,45,OK
+90,IsOn_peppershaker_floor,True,5,0.006,45,OK
+91,IsNear_self_papertowelroll,True,2,0.001,15,OK
+92,IsIn_dishsponge_microwave & IsClose_microwave,True,11,0.03,51,OK
+93,IsOn_peppershaker_mug,True,5,0.006,45,OK
+94,IsNear_self_bowl,True,2,0.001,15,OK
+95,IsNear_self_bread,True,2,0.001,15,OK
+96,IsIn_apple_cabinet & IsClose_cabinet,True,11,0.028,51,OK
+97,IsOpen_cabinet,True,3,0.002,18,OK
+98,IsNear_self_soapbottle,True,2,0.001,15,OK
+99,IsNear_self_vase,True,2,0.001,15,OK

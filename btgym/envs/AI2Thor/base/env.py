@@ -24,7 +24,9 @@ class ATEnv(object):
     render_image = False
     agent_distance = 0.9   # how close the agent teleports to a target object
 
-    def __init__(self):
+    def __init__(self, scene=None):
+        if scene:
+            self.scene_id = scene   # 实例属性覆盖类属性, 其余逻辑不变
         from ai2thor.controller import Controller
 
         self.controller = Controller(

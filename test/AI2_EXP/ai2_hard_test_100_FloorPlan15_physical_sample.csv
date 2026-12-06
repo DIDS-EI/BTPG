@@ -1,0 +1,15 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+63,IsIn-表面,IsIn_apple_mug,False,❌ 几何不匹配(物体放不进目标),25,False
+27,IsIn-表面,IsIn_butterknife_mug & IsNear_self_garbagecan,False,❌ 几何不匹配(物体放不进目标),25,False
+90,IsOn-叠放,IsOn_spatula_garbagecan & IsNear_self_pot,False,❌ 感知缺失(目标初始不可见),25,False
+51,IsOn-叠放,IsOn_soapbottle_garbagecan,True,✅ 物理落地,4,False
+26,IsOn-叠放,IsOn_kettle_stoveburner,False,❌ 几何不匹配(物体放不进目标),25,False
+6,开关,IsSwitchedOn_microwave,True,✅ 物理落地,2,False
+82,开关,IsSwitchedOn_coffeemachine,True,✅ 物理落地,2,False
+58,开关,IsSwitchedOff_stoveknob,True,✅ 物理落地,1,False
+59,开合,IsOpen_drawer & IsClose_microwave,True,✅ 物理落地,2,False
+77,开合,IsClose_fridge,True,✅ 物理落地,1,False
+45,开合,IsClose_fridge & IsOpen_kettle & IsNear_self_pan,True,✅ 物理落地(距离0.63m),3,False
+39,走近,IsNear_self_stoveburner,True,✅ 物理落地(距离0.66m),1,False
+68,走近,IsNear_self_spatula & IsClose_drawer,True,✅ 物理落地,1,False
+28,走近,IsNear_self_drawer,True,✅ 物理落地(距离0.39m),1,False

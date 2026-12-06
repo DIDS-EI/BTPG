@@ -1,0 +1,16 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+25,IsIn-容器,IsIn_statue_cabinet & IsClose_cabinet,True,❌ 偏离目标,6,False
+92,IsIn-容器,IsIn_dishsponge_microwave & IsClose_microwave,False,❌ 几何不匹配(物体放不进目标),25,False
+61,IsIn-容器,IsIn_bottle_microwave & IsClose_microwave,False,❌ 几何不匹配(物体放不进目标),25,False
+3,IsIn-表面,IsIn_fork_countertop,True,✅ 物理落地,1,False
+41,IsIn-表面,IsIn_soapbottle_shelf,False,❌ 几何不匹配(物体放不进目标),25,False
+56,IsIn-表面,IsIn_butterknife_garbagecan,True,✅ 物理落地,4,False
+58,IsOn-叠放,IsOn_bottle_floor,True,✅ 物理落地,4,False
+7,IsOn-叠放,IsOn_saltshaker_pan,True,✅ 物理落地,4,True
+46,IsOn-叠放,IsOn_statue_countertop,False,❌ 几何不匹配(物体放不进目标),25,False
+35,开合,IsOpen_microwave,True,✅ 物理落地,2,True
+57,开合,IsOpen_cabinet,True,✅ 物理落地,2,False
+97,开合,IsOpen_cabinet,True,✅ 物理落地,2,False
+88,走近,IsNear_self_shelf,True,✅ 物理落地(距离0.48m),1,False
+54,走近,IsNear_self_pot,True,✅ 物理落地(距离0.78m),1,False
+45,走近,IsNear_self_lightswitch,True,✅ 物理落地(距离0.33m),1,False

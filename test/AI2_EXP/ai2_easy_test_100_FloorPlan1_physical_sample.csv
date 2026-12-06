@@ -1,0 +1,16 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+86,IsIn-容器,IsIn_peppershaker_fridge & IsClose_fridge,True,✅ 物理落地,6,False
+28,IsIn-容器,IsIn_spatula_cabinet & IsClose_cabinet,False,❌ 几何不匹配(物体放不进目标),25,False
+25,IsIn-容器,IsIn_kettle_drawer & IsClose_drawer,False,❌ 几何不匹配(物体放不进目标),25,False
+4,IsIn-表面,IsIn_egg_countertop,True,✅ 物理落地,4,False
+58,IsIn-表面,IsIn_saltshaker_garbagecan,True,✅ 物理落地,4,False
+62,IsIn-表面,IsIn_bread_garbagecan,True,✅ 物理落地,4,False
+73,IsOn-叠放,IsOn_creditcard_stool,True,✅ 物理落地,4,False
+3,IsOn-叠放,IsOn_pot_stoveburner,True,✅ 物理落地,4,False
+78,IsOn-叠放,IsOn_winebottle_plate,True,✅ 物理落地,4,False
+10,开合,IsOpen_microwave,True,✅ 物理落地,2,False
+76,开合,IsOpen_kettle,True,✅ 物理落地,2,False
+44,开合,IsOpen_fridge,True,✅ 物理落地,1,True
+15,走近,IsNear_self_knife,True,✅ 物理落地(距离0.45m),1,False
+91,走近,IsNear_self_lettuce,True,✅ 物理落地(距离0.56m),1,False
+55,走近,IsNear_self_pan,True,✅ 物理落地(距离0.67m),1,False

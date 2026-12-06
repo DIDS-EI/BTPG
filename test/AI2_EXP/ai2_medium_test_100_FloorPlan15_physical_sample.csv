@@ -1,0 +1,18 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+63,IsIn-容器,IsIn_soapbottle_cabinet & IsClose_cabinet,True,❌ 偏离目标,6,False
+18,IsIn-容器,IsIn_cup_drawer & IsClose_drawer,False,❌ 几何不匹配(物体放不进目标),25,False
+86,IsIn-表面,IsIn_kettle_pan & IsOpen_kettle,False,❌ 感知缺失(目标初始不可见),25,False
+36,IsIn-表面,IsIn_knife_countertop & IsNear_self_lightswitch,True,✅ 物理落地,5,True
+26,IsIn-表面,IsIn_soapbottle_pot & IsOpen_fridge,True,✅ 物理落地,6,False
+93,IsOn-叠放,IsOn_pan_stool & IsOpen_cabinet,False,❌ 几何不匹配(物体放不进目标),25,False
+41,IsOn-叠放,IsOn_kettle_garbagecan & IsOpen_drawer,True,✅ 物理落地,6,False
+21,IsOn-叠放,IsOn_butterknife_plate,True,✅ 物理落地,4,False
+56,开关,IsSwitchedOff_lightswitch & IsSwitchedOff_faucet,True,✅ 物理落地,2,False
+6,开关,IsSwitchedOff_stoveknob,True,✅ 物理落地,1,False
+48,开关,IsSwitchedOff_faucet & IsIn_butterknife_countertop,True,✅ 物理落地,4,False
+60,开合,IsClose_drawer & IsSwitchedOn_lightswitch,True,✅ 物理落地,1,False
+76,开合,IsOpen_cabinet & IsSwitchedOn_coffeemachine,True,✅ 物理落地,4,False
+57,开合,IsOpen_drawer,True,✅ 物理落地,2,False
+9,走近,IsNear_self_drawer,True,✅ 物理落地(距离0.39m),1,False
+47,走近,IsNear_self_knife & IsOpen_kettle,True,✅ 物理落地(距离0.86m),3,True
+62,走近,IsNear_self_stool & IsClose_drawer,True,✅ 物理落地,1,False

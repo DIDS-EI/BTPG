@@ -1,0 +1,18 @@
+id,cat,goals,symbolic,verdict,ticks,visible0
+91,IsIn-容器,IsIn_kettle_fridge & IsClose_fridge,True,✅ 物理落地,6,False
+90,IsIn-容器,IsIn_potato_microwave & IsClose_microwave,True,✅ 物理落地,6,False
+60,IsIn-表面,IsIn_spoon_garbagecan & IsClose_microwave,True,✅ 物理落地,4,False
+22,IsIn-表面,IsIn_pot_stoveburner,True,✅ 物理落地,4,False
+18,IsIn-表面,IsIn_mug_pot,False,❌ 几何不匹配(物体放不进目标),25,False
+58,IsOn-叠放,IsOn_bottle_cup & IsSwitchedOff_coffeemachine,False,❌ 几何不匹配(物体放不进目标),25,False
+80,IsOn-叠放,IsOn_apple_garbagecan,True,✅ 物理落地,4,False
+32,IsOn-叠放,IsOn_dishsponge_stool,True,✅ 物理落地,4,False
+46,开关,IsSwitchedOff_stoveknob & IsClose_drawer & IsClose_book,True,✅ 物理落地,1,False
+44,开关,IsSwitchedOff_microwave,True,✅ 物理落地,1,False
+95,开关,IsSwitchedOff_microwave,True,✅ 物理落地,1,False
+36,开合,IsOpen_microwave & IsOpen_drawer,True,✅ 物理落地,4,False
+73,开合,IsOpen_book,True,✅ 物理落地,2,False
+81,开合,IsClose_kettle,True,✅ 物理落地,1,False
+54,走近,IsNear_self_fork,True,✅ 物理落地(距离0.62m),1,False
+93,走近,IsNear_self_apple & IsIn_plate_bowl & IsSwitchedOff_microwave,False,❌ 几何不匹配(物体放不进目标),25,False
+45,走近,IsNear_self_shelf,True,✅ 物理落地(距离0.56m),1,False
