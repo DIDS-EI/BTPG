@@ -32,9 +32,7 @@ class VHAction(Action):
     SITTABLE = SittablePlaces
     CAN_OPEN = CanOpenPlaces
 
-    # Optional floor-plane coordinates {place: (x, y)} enabling distance-based
-    # walking; see Action/WalkFromTo.py. Empty by default, which leaves Walk
-    # and the rest of the model unchanged.
+    # Shared by Walk classes loaded through the package and the behavior library.
     PLACE_COORD = {}
     CONTAINERS = CanPutInPlaces
     GRABBABLE = Objects

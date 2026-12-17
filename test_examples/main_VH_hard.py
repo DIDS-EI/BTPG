@@ -100,28 +100,6 @@ key_objects = ["clothespile","bed","bed","book","desk","toaster","condimentshake
 
 
 
-priority_act_ls = [
-    'Walk(clothespile)',
-    'LeftGrab(clothespile)',
-    'Walk(bed)',
-    'LeftPut(clothespile,bed)',
-
-    'Walk(book)',
-    'RightGrab(book)',
-    'Walk(desk)',
-    'RightPut(book,desk)',
-
-    'Walk(condimentshaker)',
-    'RightGrab(condimentshaker)',
-    'Walk(kitchencabinet)',
-    "Open(kitchencabinet)"
-    'RightPutIn(condimentshaker,kitchencabinet)',
-    "Close(kitchencabinet)"
-    
-    'Walk(toaster)',
-    'SwitchOn(toaster)'
-
-]
 
 
 
@@ -133,7 +111,7 @@ algo = BTPlannerInterface(env.behavior_lib, cur_cond_set=cur_cond_set,
                       key_objects=key_objects,
                       selected_algorithm="hbtp", mode="small-objs",
                       time_limit=60,
-                      heuristic_choice=0,output_just_best=True,use_priority_act=priority_act_ls) #
+                      heuristic_choice=0,output_just_best=True,use_priority_act=[]) #
 
 goal_set = goal_transfer_str(goal_str)
 

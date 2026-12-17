@@ -1,34 +1,43 @@
+from itertools import permutations
+
 from btpg.envs.virtualhome.exec_lib._base.vh_action import VHAction
+
+
 class Walk(VHAction):
+    """Move between two fixed places, with optional Manhattan distance cost."""
+
     can_be_expanded = True
-    num_args = 1
-    # obj1 is reachable (not inside some closed container) or obj1 is a room.
-    valid_args = VHAction.SurfacePlaces | VHAction.SittablePlaces | VHAction.Objects | \
-                 VHAction.CanPutInPlaces | VHAction.HasSwitchObjects | VHAction.SittablePlaces
-    # valid_args = VHAction.HasSwitchObjects
+    num_args = 2
+    valid_args = list(permutations(sorted(VHAction.Places), 2))
 
+    def __init__(self, origin, destination):
+        super().__init__(origin, destination)
+        self.target_obj = destination
 
-    def __init__(self, *args):
-        super().__init__(*args)
-        self.target_obj = self.args[0]
+    @property
+    def script_args(self):
+        return self.args[1:]
 
     @classmethod
-    def get_info(cls,*arg):
-        info = {}
-        info["pre"]={"IsStanding(self)"}
-        info["add"]={f"IsNear(self,{arg[0]})"}
-        info["del_set"] = {f'IsNear(self,{place})' for place in cls.valid_args if place != arg[0]}
-        info["cost"] = 15
-        return info
+    def configure_coordinates(cls, coordinates=None):
+        """Set floor-plane coordinates. Missing endpoints use fixed cost."""
+        VHAction.PLACE_COORD = {} if coordinates is None else dict(coordinates)
+
+    @classmethod
+    def get_info(cls, origin, destination):
+        cost = 15
+        coordinates = VHAction.PLACE_COORD
+        if origin in coordinates and destination in coordinates:
+            ox, oy = coordinates[origin]
+            dx, dy = coordinates[destination]
+            cost = abs(ox - dx) + abs(oy - dy)
+        return {
+            "pre": {"IsStanding(self)", f"IsNear(self,{origin})"},
+            "add": {f"IsNear(self,{destination})"},
+            "del_set": {f"IsNear(self,{origin})"},
+            "cost": cost,
+        }
 
     def change_condition_set(self):
-        # del_list = []
-        # for c in self.agent.condition_set:
-        #     if "IsNear" in c:
-        #         del_list.append(c)
-        # for c in del_list:
-        #     self.agent.condition_set.remove(c)
-        #
-        # self.agent.condition_set.add(f"IsNear(self,{self.args[0]})")
-        self.agent.condition_set |= (self.info["add"]) #self.agent.condition_set.update(self.info["add"])
-        self.agent.condition_set -= self.info["del_set"] #self.agent.condition_set.difference_update(self.info["del_set"])
+        self.agent.condition_set |= self.info["add"]
+        self.agent.condition_set -= self.info["del_set"]

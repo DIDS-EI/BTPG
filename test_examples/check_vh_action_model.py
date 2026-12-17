@@ -211,6 +211,36 @@ def check_cabinet_and_hand_transitions(classes):
     return bad, ", ".join(bad)
 
 
+def check_walk_modes(classes):
+    """Both cost modes use the same grounded action and simulator command."""
+    walk = classes["Walk"]
+    args = ("desk", "kitchentable")
+    fixed = walk.get_info(*args)
+    node = walk.__new__(walk)
+    node.args = args
+    walk.configure_coordinates({"desk": (0, 20), "kitchentable": (0, 0)})
+    try:
+        distance = walk.get_info(*args)
+        partial = walk.get_info("desk", "fridge")
+    finally:
+        walk.configure_coordinates()
+    valid = (
+        walk.num_args == 2 and args in walk.valid_args
+        and fixed == {
+            "pre": {"IsStanding(self)", "IsNear(self,desk)"},
+            "add": {"IsNear(self,kitchentable)"},
+            "del_set": {"IsNear(self,desk)"},
+            "cost": 15,
+        }
+        and distance == {**fixed, "cost": 20}
+        and partial["cost"] == 15
+        and node.action_class_name == "Walk"
+        and node.script_args == ("kitchentable",)
+    )
+    bad = [] if valid else ["incorrect walk grounding, cost or script arguments"]
+    return bad, ", ".join(bad)
+
+
 def main():
     classes = _load_action_classes()
     grounded = ground(classes, expandable_only=False)
@@ -227,6 +257,7 @@ def main():
          check_switchon_keeps_base_preconditions(classes)),
         ('cabinet top and interior preserve hand status',
          check_cabinet_and_hand_transitions(classes)),
+        ('Walk uses two places in both cost modes', check_walk_modes(classes)),
         ('small scene has no impossible reachable state',
          check_small_scene_reachable_states(classes)),
     ]
