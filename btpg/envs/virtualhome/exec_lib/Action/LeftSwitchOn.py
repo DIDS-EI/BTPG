@@ -16,7 +16,7 @@ class LeftSwitchOn(SwitchOn):
     @classmethod
     def get_info(cls,*arg):
         info = {}
-        info["pre"]={"IsLeftHandEmpty(self)",f"IsNear(self,{arg[0]})",f"IsSwitchedOff({arg[0]})"}
+        info["pre"]={"IsLeftHandEmpty(self)","IsRightHandFull(self)",f"IsNear(self,{arg[0]})",f"IsSwitchedOff({arg[0]})"}
         if arg[0] in cls.CAN_OPEN:
             info["pre"]|={f"IsClose({arg[0]})"}
         info["add"]={f"IsSwitchedOn({arg[0]})"}

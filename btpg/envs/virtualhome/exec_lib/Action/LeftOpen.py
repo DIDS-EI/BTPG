@@ -16,7 +16,7 @@ class LeftOpen(Open):
     @classmethod
     def get_info(cls,*arg):
         info = {}
-        info["pre"]={f"IsClose({arg[0]})",f"IsNear(self,{arg[0]})","IsLeftHandEmpty(self)"}
+        info["pre"]={f"IsClose({arg[0]})",f"IsNear(self,{arg[0]})","IsLeftHandEmpty(self)","IsRightHandFull(self)"}
         info["add"]={f"IsOpen({arg[0]})"}
         info["del_set"] = {f"IsClose({arg[0]})"}
         info["cost"] = 3

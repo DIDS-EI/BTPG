@@ -20,9 +20,9 @@ class RightPut(Put):
     def get_info(cls,*arg):
         info = {}
         if arg[0] != 'Anything':
-            info["pre"] = {f'IsRightHolding(self,{arg[0]})',f'IsNear(self,{arg[1]})'}
+            info["pre"] = {"IsRightHandFull(self)", f'IsRightHolding(self,{arg[0]})',f'IsNear(self,{arg[1]})'}
             info["add"] = {f'IsRightHandEmpty(self)',f'IsOn({arg[0]},{arg[1]})'}
-            info["del_set"] = {f'IsRightHolding(self,{arg[0]})'}
+            info["del_set"] = {"IsRightHandFull(self)", f'IsRightHolding(self,{arg[0]})'}
             info["cost"] = 6
         return info
 

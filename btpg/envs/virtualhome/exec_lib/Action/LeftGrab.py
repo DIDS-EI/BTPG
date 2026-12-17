@@ -1,31 +1,16 @@
 from btpg.envs.virtualhome.exec_lib._base.vh_action import VHAction
+import itertools
 from btpg.envs.virtualhome.exec_lib.Action.Grab import Grab
 
+
 class LeftGrab(Grab):
-    can_be_expanded = False
-    num_args = 1
-
-    def __init__(self, *args):
-        super().__init__(*args)
-        self.target_obj = self.args[0]
-
-    @property
-    def action_class_name(self):
-        return Grab.__name__
+    """Take an object from the top of a surface with the left hand."""
+    can_be_expanded = True
+    num_args = 2
+    valid_args = list(itertools.product(VHAction.Objects, sorted(VHAction.SurfacePlaces)))
 
     @classmethod
-    def get_info(cls,*arg):
-        info = {}
-        info["pre"]={"IsLeftHandEmpty(self)",f"IsNear(self,{arg[0]})"} # 至少有一只手是空闲的
-        info["add"]={f"IsLeftHolding(self,{arg[0]})"}
-        info["del_set"] = {f"IsLeftHandEmpty(self)"}
-        info["del_set"] |= {f'IsOn({arg[0]},{place})' for place in cls.SurfacePlaces}
-        info["del_set"] |= {f'IsIn({arg[0]},{place})' for place in cls.CanOpenPlaces}
-        info["cost"] = 5
-        return info
-
-
-
-    def change_condition_set(self):
-        self.agent.condition_set |= (self.info["add"])
-        self.agent.condition_set -= self.info["del_set"]
+    def get_info(cls, *arg):
+        if len(arg) == 1:
+            return cls.legacy_grab_info("Left", arg[0])
+        return cls.grab_info("Left", arg[0], arg[1], inside=False)

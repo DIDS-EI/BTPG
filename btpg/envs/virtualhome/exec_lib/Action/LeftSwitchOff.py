@@ -16,7 +16,7 @@ class LeftSwitchOff(SwitchOff):
     @classmethod
     def get_info(cls,*arg):
         info = {}
-        info["pre"]={"IsLeftHandEmpty(self)",f"IsNear(self,{arg[0]})",f"IsSwitchedOn({arg[0]})"}
+        info["pre"]={"IsLeftHandEmpty(self)","IsRightHandFull(self)",f"IsNear(self,{arg[0]})",f"IsSwitchedOn({arg[0]})"}
         info["add"]={f"IsSwitchedOff({arg[0]})"}
         info["del_set"] = {f"IsSwitchedOn({arg[0]})"}
         info["cost"] = 8

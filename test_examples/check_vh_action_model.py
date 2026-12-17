@@ -186,6 +186,31 @@ def check_small_scene_reachable_states(classes, cap=500000):
     return bad, detail
 
 
+def check_cabinet_and_hand_transitions(classes):
+    """A cabinet supports both sources, and grab/put preserve hand status."""
+    bad = []
+    for hand in ("Left", "Right"):
+        for grab, put, source in (
+            ("Grab", "Put", "IsOn(milk,cabinet)"),
+            ("GrabFrom", "PutIn", "IsIn(milk,cabinet)"),
+        ):
+            take = classes[hand + grab].get_info("milk", "cabinet")
+            place = classes[hand + put].get_info("milk", "cabinet")
+            full = f"Is{hand}HandFull(self)"
+            empty = f"Is{hand}HandEmpty(self)"
+            inside = grab == "GrabFrom"
+            if (source not in take["pre"] or source not in take["del_set"]
+                    or source not in place["add"]
+                    or ("IsOpen(cabinet)" in take["pre"]) != inside
+                    or ("IsOpen(cabinet)" in place["pre"]) != inside
+                    or ("IsRightHandFull(self)" in take["pre"]) != (hand == "Left")
+                    or full not in take["add"] or empty not in take["del_set"]
+                    or full not in place["pre"] or full not in place["del_set"]
+                    or empty not in place["add"]):
+                bad.append(f"{hand}{grab}/{hand}{put} on cabinet")
+    return bad, ", ".join(bad)
+
+
 def main():
     classes = _load_action_classes()
     grounded = ground(classes, expandable_only=False)
@@ -200,6 +225,8 @@ def main():
          check_addable_atoms_have_condition(grounded)),
         ('SwitchOn keeps its base preconditions',
          check_switchon_keeps_base_preconditions(classes)),
+        ('cabinet top and interior preserve hand status',
+         check_cabinet_and_hand_transitions(classes)),
         ('small scene has no impossible reachable state',
          check_small_scene_reachable_states(classes)),
     ]
