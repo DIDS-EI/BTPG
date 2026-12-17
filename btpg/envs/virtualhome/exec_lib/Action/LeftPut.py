@@ -20,9 +20,9 @@ class LeftPut(Put):
     def get_info(cls,*arg):
         info = {}
         if arg[0] != 'Anything':
-            info["pre"] = {f'IsLeftHolding(self,{arg[0]})',f'IsNear(self,{arg[1]})'}
+            info["pre"] = {"IsLeftHandFull(self)", f'IsLeftHolding(self,{arg[0]})',f'IsNear(self,{arg[1]})'}
             info["add"] = {f'IsLeftHandEmpty(self)',f'IsOn({arg[0]},{arg[1]})'}
-            info["del_set"] = {f'IsLeftHolding(self,{arg[0]})'}
+            info["del_set"] = {"IsLeftHandFull(self)", f'IsLeftHolding(self,{arg[0]})'}
             info["cost"] = 6
         return info
 

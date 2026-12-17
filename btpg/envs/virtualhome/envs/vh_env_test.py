@@ -3,6 +3,7 @@ from btpg.envs.virtualhome.base.vh_env import VHEnv
 class VHEnvTest(VHEnv):
     agent_num = 1
     print_ticks = True
+    initial_place = "kitchentable"
 
     def __init__(self):
         super().__init__()
@@ -13,6 +14,13 @@ class VHEnvTest(VHEnv):
         # self.comm.add_character('Chars/male1')
         # self.comm.add_character('Chars/male1')
         self.comm.add_character('Chars/Female1')
+        success, message = self.comm.render_script(
+            [f"<char0> [walk] <{self.initial_place}> (1)"],
+            find_solution=True,
+            skip_animation=True,
+        )
+        if not success:
+            raise RuntimeError(f"Cannot reach VirtualHome starting place {self.initial_place}: {message}")
         # self.comm.add_character('Chars/male6') # micai
 
     def task_finished(self):

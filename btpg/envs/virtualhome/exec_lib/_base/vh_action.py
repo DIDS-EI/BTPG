@@ -6,34 +6,25 @@ class VHAction(Action):
     num_args = 1
 
 
-    SurfacePlaces = {"kitchentable","plate","nightstand","desk","cabinet","bathroomcounter","stove","bed","sink","kitchencabinet"} # put
-    SittablePlaces =  {"bed","sofa","chair","Bench"}  # sit
-    CanOpenPlaces= {"fridge","dishwasher","microwave","stove","cabinet","garbagecan","kitchencabinet"}  # open
-    CanPutInPlaces={"fridge","dishwasher","microwave","stove","cabinet","sink","garbagecan","kitchencabinet"}  # put in
+    # Capabilities selected using VirtualHome v2.3.0 interaction probes.
+    SurfacePlaces = {"kitchentable","nightstand","desk","cabinet","bathroomcounter","stove","bed","kitchencabinet",
+                     "bench","sofa"} # put
+    SittablePlaces =  {"bed","sofa","bench"}  # sit
+    CanOpenPlaces= {"fridge","dishwasher","microwave","stove","cabinet","kitchencabinet"}  # open
+    CanPutInPlaces={"fridge","dishwasher","microwave","stove","cabinet","kitchencabinet"}  # put in
     Objects={"bananas",'chicken', 'cutlets','breadslice','chips','chocolatesyrup',"poundcake","clothespile",
              'cupcake','milk','juice','wine',"magazine",
              'cutleryknife','fryingpan','dishbowl','plate',
-             'book',"waterglass","pillow","paper","cereal","condimentshaker","notes","clock"
+             'book',"waterglass","pillow","paper","cereal","condimentshaker","notes","clock","chair"
              }  # grab
     HasSwitchObjects = {"tv","faucet","lightswitch","dishwasher","coffeemaker","toaster","microwave","stove",
-                        "tablelamp","computer"}  # switch on #candle  cellphone wallphone washingmachine不行# faucet 浴室龙头
-
-
-    # SurfacePlaces = {"kitchentable","plate","nightstand","desk","cabinet","bathroomcounter","stove"} # put
-    # SittablePlaces =  {"bed","sofa","chair","Bench"}  # sit
-    # CanOpenPlaces= {"fridge","dishwasher","microwave","stove","cabinet"}  # open
-    # CanPutInPlaces={"fridge","dishwasher","microwave","stove","cabinet"}  # put in
-    # Objects={"bananas",'chicken', 'cutlets','breadslice','chips','chocolatesyrup',
-    #          'cupcake','milk','juice','wine',
-    #          'cutleryknife','fryingpan','dishbowl','plate',
-    #          'book',"waterglass"
-    #          }  # grab
-    # HasSwitchObjects = {"tv","faucet","lightswitch","dishwasher","coffeemaker","toaster","microwave",
-    #                     "tablelamp","computer"}  # switch on #candle  cellphone wallphone washingmachine不行# faucet 浴室龙头
+                        "tablelamp","computer"}  # switch on #candle  cellphone wallphone washingmachine doesn't work # faucet = bathroom faucet
 
 
     AllObject = SurfacePlaces | SittablePlaces | CanOpenPlaces | CanPutInPlaces | Objects |\
                  HasSwitchObjects
+    Places = SurfacePlaces | SittablePlaces | CanOpenPlaces | CanPutInPlaces | HasSwitchObjects
+    assert not Places & Objects, f"names used both as object and place: {sorted(Places & Objects)}"
 
 
     # ===================
@@ -41,9 +32,7 @@ class VHAction(Action):
     SITTABLE = SittablePlaces
     CAN_OPEN = CanOpenPlaces
 
-    # Optional floor-plane coordinates {place: (x, y)} enabling distance-based
-    # walking; see Action/WalkFromTo.py. Empty by default, which leaves Walk
-    # and the rest of the model unchanged.
+    # Shared by Walk classes loaded through the package and the behavior library.
     PLACE_COORD = {}
     CONTAINERS = CanPutInPlaces
     GRABBABLE = Objects

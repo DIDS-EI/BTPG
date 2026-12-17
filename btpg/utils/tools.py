@@ -138,7 +138,7 @@ def setup_environment(scene):
         from btpg.envs.virtualhome.exec_lib._base.vh_action import VHAction
         env = btpg.make("VH")
         cur_cond_set = env.agents[0].condition_set = {"IsRightHandEmpty(self)", "IsLeftHandEmpty(self)",
-                                                      "IsStanding(self)"}
+                                                      "IsStanding(self)", f"IsNear(self,{env.initial_place})"}
         cur_cond_set |= {f'IsClose({arg})' for arg in VHAction.CanOpenPlaces}
         cur_cond_set |= {f'IsSwitchedOff({arg})' for arg in VHAction.HasSwitchObjects}
         big_actions = collect_action_nodes(env.behavior_lib)

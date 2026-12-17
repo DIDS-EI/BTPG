@@ -33,23 +33,6 @@ env, cur_cond_set = setup_environment(scene)
 
 goal_str = 'IsIn_chicken_stove & IsIn_poundcake_stove & IsClose_stove & IsSwitchedOn_stove'
 key_objects = ["chicken","poundcake","stove","clothespile","bathroomcounter"]
-priority_act_ls = [
-    "Walk(chicken)",
-    "RightGrab(chicken)",
-    "Walk(stove)",
-    "RightPutIn(chicken, stove)",
-    "Walk(poundcake)",
-    "LeftGrab(poundcake)",
-    "Walk(stove)",
-    "LeftPutIn(poundcake, stove)",
-    "Walk(clothespile)",
-    "RightGrab(clothespile)",
-    "Walk(bathroomcounter)",
-    "RightPutOn(clothespile, bathroomcounter)",
-    "Walk(stove)",
-    "Close(stove)",
-    "SwitchOn(stove)"
-]
 # & e & IsOn_breadslice_kitchentable & IsSwitchedOn_toaster
 #  'IsIn_plate_dishwasher & IsClose(dishwasher)'
 # goal_str =  'IsIn_mlik_fridge'
@@ -133,7 +116,7 @@ algo = BTPlannerInterface(env.behavior_lib, cur_cond_set=cur_cond_set,
                       key_objects=key_objects,
                       selected_algorithm="hbtp", mode="small-objs",
                       time_limit=60,
-                      heuristic_choice=0,output_just_best=True,use_priority_act=priority_act_ls) #
+                      heuristic_choice=0,output_just_best=True,use_priority_act=[]) #
 
 goal_set = goal_transfer_str(goal_str)
 
