@@ -1,0 +1,10 @@
+LICENSE
+README.md
+setup.py
+btgym/__init__.py
+btgym.egg-info/PKG-INFO
+btgym.egg-info/SOURCES.txt
+btgym.egg-info/dependency_links.txt
+btgym.egg-info/requires.txt
+btgym.egg-info/top_level.txt
+test/test.py

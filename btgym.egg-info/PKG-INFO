@@ -1,0 +1,16 @@
+Metadata-Version: 2.1
+Name: btgym
+Version: 0.1.0
+Summary: A Platform for Behavior Tree Generation and Evaluation
+Home-page: https://github.com/HPCL-EI/BTGym
+Author: HPCL-EI
+Author-email: hpcl_ei@163.com
+License: UNKNOWN
+Platform: UNKNOWN
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+License-File: LICENSE
+
+UNKNOWN
+
